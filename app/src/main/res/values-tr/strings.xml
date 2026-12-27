@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_screen">Ana ekran</string>
+    <string name="all_apps">Tüm uygulamalar</string>
+    <string name="t9">T9 araması</string>
+    <string name="search">Ara</string>
+    <string name="search_hint">Uygulama ve web’de ara</string>
+    <string name="search_web">Web’de “%1$s” ara</string>
+    <string name="edit_home">Ana ekranı düzenle</string>
+    <string name="menu">Menü</string>
+    <string name="lock_screen">Ekranı kilitle</string>
+    <string name="notifications">Bildirimler</string>
+    <string name="panel">Kontrol paneli</string>
+    <string name="fan">Yelpaze menü</string>
+    <string name="hidden_apps">Gizli uygulamalar</string>
+    <string name="settings">Ayarlar</string>
+    <string name="no_action">İşlem yok</string>
+    <string name="open_app">Uygulama aç</string>
+    <string name="folder">Klasör</string>
+    <string name="folders">Klasörler</string>
+    <string name="clock">Saat</string>
+    <string name="app_missing">Uygulama bulunamadı</string>
+    <string name="not_allowed">Android buna izin vermiyor</string>
+    <string name="widget_missing">Widget kullanılamıyor. Kaldırıp yeniden ekle.</string>
+    <string name="hidden_empty">Henüz gizli uygulaman yok</string>
+    <string name="hidden_done">Gizlendi. Görmek için iki parmakla yukarı kaydır.</string>
+    <string name="remove">Kaldır</string>
+    <string name="uninstall">Yüklemeyi kaldır</string>
+    <string name="app_info">Uygulama bilgileri</string>
+    <string name="change_icon">Simgeyi değiştir</string>
+    <string name="hide">Gizle</string>
+    <string name="unhide">Yeniden göster</string>
+    <string name="to_home">Ana ekrana ekle</string>
+    <string name="added">Ana ekrana eklendi</string>
+    <string name="dissolve">Klasörü dağıt</string>
+    <string name="resize">Boyutlandır</string>
+    <string name="configure">Yapılandır</string>
+    <string name="pin_shortcut">Simge olarak ekle</string>
+    <string name="no_room">Burada yer yok</string>
+    <string name="close">Kapat</string>
+    <string name="delete">Sil</string>
+    <string name="done">Bitti</string>
+    <string name="back">Geri</string>
+    <string name="manage">Uygulama seç</string>
+    <string name="hide_apps">Uygulamaları gizle</string>
+    <string name="nothing_found">Uygulama bulunamadı</string>
+    <string name="recent">Son kullanılanlar</string>
+    <string name="favorites">Favoriler</string>
+    <string name="tools">Araçlar</string>
+    <string name="apps">Uygulamalar</string>
+    <string name="fan_empty">Önce birkaç uygulama aç</string>
+    <string name="fan_rotation">Döndür</string>
+    <string name="fan_brightness">Parlaklık</string>
+    <string name="fan_lock">Kilitle</string>
+    <string name="fan_torch">Işık</string>
+    <string name="torch">El feneri</string>
+    <string name="rotation">Otomatik döndür</string>
+    <string name="auto_brightness">Otomatik parlaklık</string>
+    <string name="brightness">Parlaklık</string>
+    <string name="camera">Kamera</string>
+    <string name="alarm">Alarm</string>
+    <string name="no_torch">El feneri bulunamadı</string>
+    <string name="torch_busy">Kamera şu anda kullanılıyor</string>
+    <string name="allow_write">Önce “Sistem ayarlarını değiştirme” izni ver</string>
+    <string name="launcher_settings">Launcher</string>
+    <string name="system_settings">Sistem</string>
+    <string name="on">Açık</string>
+    <string name="off">Kapalı</string>
+    <string name="add_apps">Uygulama seç</string>
+    <string name="sort">Sırala</string>
+    <string name="rename">Yeniden adlandır</string>
+    <string name="sort_name">Ada göre</string>
+    <string name="sort_usage">Kullanıma göre</string>
+    <string name="widgets">Widget’lar</string>
+    <string name="shortcuts">Kısayollar</string>
+    <string name="wallpaper">Duvar kâğıdı</string>
+    <string name="effects">Efektler</string>
+    <string name="system_widgets">Uygulama widget’ları</string>
+    <string name="app_shortcuts">Uygulamalardan</string>
+    <string name="shortcuts_none">Hiçbir uygulaman kısayol sunmuyor. Bunun için launcher varsayılan olmalı.</string>
+    <string name="own_picture">Kendi resmin</string>
+    <string name="system_wallpaper">Sistem ve canlı</string>
+    <string name="make_main">Ana sayfa yap</string>
+    <string name="main_set">Artık ana sayfan bu</string>
+    <string name="add_page">Sayfa ekle</string>
+    <string name="delete_page">Sayfayı sil</string>
+    <string name="delete_page_text">Bu sayfadaki her şey ana ekrandan kaybolur. Uygulamalar yüklü kalır.</string>
+    <string name="welcome_title">Senpu’ya hoş geldin</string>
+    <string name="welcome_text">Ana ekran tuşuyla açılması için Senpu’yu varsayılan yap. Bunu istediğin zaman değiştirebilirsin.\n\nUygulamanın internet erişimi yok: reklam yok, takip yok.</string>
+    <string name="set_default">Varsayılan yap</string>
+    <string name="set_default_text">Ana ekran tuşuyla açılır</string>
+    <string name="later">Daha sonra</string>
+    <string name="default_later">Bunu daha sonra ayarlardan da yapabilirsin</string>
+    <string name="lock_title">Çift dokunuşla kilitle</string>
+    <string name="lock_text">Android, ekranı yalnızca bir erişilebilirlik hizmetinin kilitlemesine izin verir. Orada bir kez “Senpu”yu aç.\n\nHizmet yalnızca ekranı kilitler ve bildirimleri açar. Ekranını okuyamaz.\n\nAnahtar griyse Senpu’nun uygulama bilgilerini aç, üç noktaya dokun ve “Kısıtlanmış ayarlara izin ver”i seç.</string>
+    <string name="open_settings">Ayarları aç</string>
+    <string name="notifications_fail">Bildirimler açılamadı</string>
+    <string name="service_text">Hareketi kullandığında ekranı kilitler ve bildirimleri açar. Ekran içeriğini okumaz.</string>
+    <string name="badge_service">Senpu: simge sayacı</string>
+    <string name="auth_text">Sen olduğunu onayla</string>
+    <string name="auth_missing">Önce telefonunda bir ekran kilidi ayarla</string>
+    <string name="grid">Izgara</string>
+    <string name="custom">Özel</string>
+    <string name="columns">Sütunlar</string>
+    <string name="rows">Satırlar</string>
+    <string name="effect">Geçiş efekti</string>
+    <string name="loop">Sonsuz kaydırma</string>
+    <string name="loop_text">Son sayfadan sonra ilk sayfa gelir</string>
+    <string name="lock_icons">Simgeleri sabitle</string>
+    <string name="lock_icons_text">Yanlışlıkla taşımayı önler</string>
+    <string name="search_bar">Arama çubuğu</string>
+    <string name="dock_slots">Dock yerleri</string>
+    <string name="dock_labels">Dock’ta adlar</string>
+    <string name="icons">Simgeler</string>
+    <string name="icon_size">Simge boyutu</string>
+    <string name="label_size">Ad boyutu</string>
+    <string name="icon_pack">Simge paketi</string>
+    <string name="pack_none">Yok</string>
+    <string name="themed_icons">Temalı simgeler</string>
+    <string name="themed_icons_text">Uygulama destekliyorsa duvar kâğıdı renklerinde</string>
+    <string name="label_color">Ad rengi</string>
+    <string name="badges">Okunmamış sayacı</string>
+    <string name="badges_text">Simgede bildirim sayısı</string>
+    <string name="badges_permission">Bildirim erişimi gerekir, izin vermek için dokun</string>
+    <string name="folder_preview">Klasör önizlemesi</string>
+    <string name="blur">Bulanık arka plan</string>
+    <string name="blur_text">Klasörlerin ve uygulama listesinin arkasında</string>
+    <string name="blur_missing">Bu telefonda kapalı veya desteklenmiyor. Bunun yerine karartılır.</string>
+    <string name="drawer_style">Stil</string>
+    <string name="folder_loop">Klasörlerde sonsuz geçiş</string>
+    <string name="folder_loop_text">Son klasörden sonra ilk klasör gelir</string>
+    <string name="hidden_lock">Gizli uygulamaları koru</string>
+    <string name="hidden_lock_text">Parmak izi veya cihaz PIN’i ile</string>
+    <string name="hidden_in_drawer">Gizlileri “Tüm uygulamalar”da göster</string>
+    <string name="hidden_in_search">Gizlileri aramada göster</string>
+    <string name="gestures">Hareketler</string>
+    <string name="swipe_up">Yukarı kaydırma</string>
+    <string name="swipe_down">Aşağı kaydırma</string>
+    <string name="double_tap">Çift dokunma</string>
+    <string name="long_press">Uzun basma</string>
+    <string name="two_finger">İki parmakla yukarı</string>
+    <string name="two_finger_text">Gizli uygulamaları açar</string>
+    <string name="fan_text">Alt köşeden içeri doğru kaydır</string>
+    <string name="lock_permission">Ekran kilidi izni</string>
+    <string name="lock_permission_text">Kapalı. Çift dokunuşla kilitlemek için gerekli</string>
+    <string name="change_wallpaper">Duvar kâğıdını değiştir</string>
+    <string name="change_wallpaper_text">Kendi resmini seç ve kırp</string>
+    <string name="wallpaper_scroll">Duvar kâğıdını kaydır</string>
+    <string name="backup">Yedekle</string>
+    <string name="backup_text">Düzeni ve ayarları dosyaya kaydeder</string>
+    <string name="restore">Geri yükle</string>
+    <string name="restore_text">Yedek dosyasından</string>
+    <string name="restore_warning">Mevcut düzenin ve tüm ayarlar değiştirilecek.</string>
+    <string name="backup_done">Yedek kaydedildi</string>
+    <string name="backup_failed">Yedek kaydedilemedi</string>
+    <string name="restore_done">Yedek geri yüklendi</string>
+    <string name="restore_failed">Bu dosya geçerli bir yedek değil. Hiçbir şey değişmedi.</string>
+    <string name="language">Dil</string>
+    <string name="about_text">Sürüm %1$s. İnternet erişimi yok, reklam yok, takip yok.</string>
+    <string name="original">Orijinal</string>
+    <string name="packs_missing">Simge paketi yüklü değil. ADW, GO veya Nova paketleri çalışır.</string>
+    <string name="pack_broken">Bu simge paketi okunamıyor</string>
+    <string name="picture_failed">Bu resim kullanılamıyor</string>
+    <string name="crop_fixed">Sabit</string>
+    <string name="crop_wide">Birlikte kayar</string>
+    <string name="other_picture">Başka resim</string>
+    <string name="apply">Uygula</string>
+    <string name="wallpaper_done">Duvar kâğıdı ayarlandı</string>
+    <string name="pin_title">Ana ekrana eklensin mi?</string>
+    <string name="pin_text">%1$s, “%2$s” eklemek istiyor.</string>
+    <string name="add">Ekle</string>
+    <string name="new_folder">Yeni klasör</string>
+    <string name="folder_name">Klasör adı</string>
+    <string name="pick_hint">Öneri seç veya uygulamalara dokun</string>
+    <string name="picked">%1$d seçildi</string>
+    <string name="pick_two">En az iki uygulama seç</string>
+    <string name="page_full">Sayfa doluydu. Klasör %1$d. sayfada.</string>
+    <string name="search_apps">Uygulama ara</string>
+    <string name="t9_text">Uygulamaları telefon tuşlarıyla bul</string>
+    <string name="dock">Dock</string>
+    <string name="look">Görünüm</string>
+    <string name="look_text">Koyu, OLED siyahı, renkler</string>
+    <string name="home_text">Izgara, arama çubuğu, dock, taşıma</string>
+    <string name="clock_text">Yazı tipi ve kalınlık</string>
+    <string name="icons_text">Boyut, simge paketi, sayaç</string>
+    <string name="apps_title">Uygulamalar ve klasörler</string>
+    <string name="apps_text">Uygulama listesi, klasörler, gizli uygulamalar</string>
+    <string name="gestures_text">Kaydırma, çift dokunma, yelpaze menü</string>
+    <string name="wallpaper_text">Resim seçme ve kaydırma</string>
+    <string name="system_title">Yedek ve sistem</string>
+    <string name="system_text">Yedekle, eski launcher’a dön</string>
+    <string name="theme">Tema</string>
+    <string name="oled">OLED siyahı</string>
+    <string name="oled_text">Koyu temada gerçek siyah, pil tasarrufu sağlar</string>
+    <string name="dynamic_colors">Dinamik renkler</string>
+    <string name="dynamic_colors_text">Android’deki renk seçimini izler</string>
+    <string name="move">Taşıma</string>
+    <string name="start_import">Düzenimi aktar</string>
+    <string name="import_title">Düzenimi aktar</string>
+    <string name="start_import_text">“%1$s” içindeki uygulama, klasör ve sayfaları yeniden kurar</string>
+    <string name="start_clean">Boş başla</string>
+    <string name="start_clean_text">Sade bir ana ekran, her şeyi sen eklersin</string>
+    <string name="welcome_choice">İnternet erişimi yok, reklam yok, takip yok.\n\nNasıl başlamak istersin?</string>
+    <string name="fan_page_text">Favoriler, etkinleştirme alanı, mesafe</string>
+    <string name="fan_favorites_left">Sol yelpazedeki favoriler</string>
+    <string name="fan_favorites_right">Sağ yelpazedeki favoriler</string>
+    <string name="fan_favorites_none">Henüz seçilmedi</string>
+    <string name="fan_favorites_tap">Dokun ve uygulama seç</string>
+    <string name="fan_pick_text">%1$d / %2$d seçildi. Sayı, yelpazedeki yeridir.</string>
+    <string name="fan_full">Yelpazede 9 uygulamalık yer var</string>
+    <string name="fan_area">Etkinleştirme yarıçapı</string>
+    <string name="fan_area_text">Hareketin köşeden ne kadar uzakta başlayabileceği</string>
+    <string name="fan_travel">Kaydırma mesafesi</string>
+    <string name="fan_travel_text">Yelpazenin açılması için ne kadar kaydırman gerektiği</string>
+    <string name="own_wallpaper">Senpu duvar kâğıdı</string>
+    <string name="own_wallpaper_text">Logoya uygun koyu girdap</string>
+    <string name="import_from">Hangi launcher’dan?</string>
+    <string name="import_text">Senpu “%1$s” içinde bir kez gezinir; uygulamaları, klasörleri ve yerlerini not eder. Mevcut düzenin değiştirilir, sonrasında geri alabilirsin. Android widget’ların aktarılmasına izin vermez.\n\nErişilebilirlik ayarlarında “Senpu: Taşıma”yı aç. Sonra Senpu geri gelene kadar hiçbir şeye dokunma. Erişim ardından kendiliğinden kapanır.\n\nAnahtar griyse Senpu’nun uygulama bilgilerini aç, üç noktaya dokun ve “Kısıtlanmış ayarlara izin ver”i seç.</string>
+    <string name="import_service">Senpu: Taşıma</string>
+    <string name="import_service_text">Uygulama ve klasörleri yeniden kurmak için eski ana ekranını bir kez okur. Sonra kendiliğinden kapanır.</string>
+    <string name="import_running">Düzen aktarılıyor, lütfen dokunma</string>
+    <string name="import_done">Taşıma tamamlandı</string>
+    <string name="import_done_text">Aktarılan: %1$d uygulama, %2$d klasör, %3$d sayfa.\n\nGerekirse widget’ları yeniden ekle.</string>
+    <string name="import_failed">Taşıma başarısız</string>
+    <string name="import_failed_text">Eski ana ekran okunamadı. Düzenin değişmedi.</string>
+    <string name="keep">Koru</string>
+    <string name="undo">Geri al</string>
+    <string name="default_launcher">Varsayılan launcher</string>
+    <string name="switch_back">Eski launcher’a dön</string>
+    <string name="switch_back_text">Android bir liste gösterecek. Orada “%1$s” seçeneğine dokun.</string>
+    <string name="app_info_text">İzinler ve kaldırma</string>
+    <string name="backup_title">Yedek</string>
+    <string name="language_system">Sistemle aynı</string>
+    <string name="clock_look">Yazı tipini değiştir</string>
+    <string name="clock_time">Saat</string>
+    <string name="clock_date">Tarih</string>
+    <string name="font">Yazı tipi</string>
+    <string name="font_weight">Kalınlık</string>
+    <string name="font_note">Her yazı tipi her kalınlıkta bulunmaz. Android en yakınını kullanır.</string>
+    <string-array name="effects">
+        <item>Klasik</item>
+        <item>Küp</item>
+        <item>Yığın</item>
+        <item>Tekerlek</item>
+        <item>Ekstrüzyon</item>
+        <item>Çevirme</item>
+        <item>Koleksiyon</item>
+        <item>Akor</item>
+        <item>Yılan</item>
+        <item>Silindir</item>
+        <item>Küre</item>
+        <item>Rastgele</item>
+    </string-array>
+    <string-array name="label_colors">
+        <item>Otomatik</item>
+        <item>Siyah</item>
+        <item>Beyaz</item>
+    </string-array>
+    <string-array name="drawer_styles">
+        <item>Harfe göre</item>
+        <item>Sade ızgara</item>
+    </string-array>
+    <string-array name="wallpaper_modes">
+        <item>Sabit</item>
+        <item>Birlikte kayar</item>
+        <item>Resme göre</item>
+    </string-array>
+    <string-array name="wallpaper_targets">
+        <item>Ana ekran</item>
+        <item>Kilit ekranı</item>
+        <item>İkisi de</item>
+    </string-array>
+    <string-array name="topics">
+        <item>Medya</item>
+        <item>Oyunlar</item>
+        <item>Araçlar</item>
+        <item>İletişim</item>
+        <item>Sosyal medya</item>
+        <item>Fotoğraf ve kamera</item>
+        <item>Ofis</item>
+        <item>Alışveriş</item>
+        <item>Finans</item>
+        <item>Harita ve seyahat</item>
+        <item>Haber ve okuma</item>
+        <item>Sağlık</item>
+        <item>Akıllı ev</item>
+        <item>Öğrenme</item>
+    </string-array>
+    <string-array name="themes">
+        <item>Sistemle aynı</item>
+        <item>Açık</item>
+        <item>Koyu</item>
+    </string-array>
+    <string-array name="clock_fonts">
+        <item>Standart</item>
+        <item>Dar</item>
+        <item>Tırnaklı</item>
+        <item>Eş aralıklı</item>
+        <item>Daktilo</item>
+        <item>Rahat</item>
+        <item>El yazısı</item>
+    </string-array>
+    <string-array name="font_weights">
+        <item>İnce</item>
+        <item>Hafif</item>
+        <item>Normal</item>
+        <item>Orta</item>
+        <item>Kalın</item>
+        <item>Çok kalın</item>
+    </string-array>
+    <plurals name="badge_description">
+        <item quantity="one">%1$s, %2$d bildirim</item>
+        <item quantity="other">%1$s, %2$d bildirim</item>
+    </plurals>
+    <plurals name="hidden_count">
+        <item quantity="one">%1$d uygulama gizli</item>
+        <item quantity="other">%1$d uygulama gizli</item>
+    </plurals>
+</resources>

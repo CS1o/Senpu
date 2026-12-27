@@ -1,0 +1,17 @@
+.gradle/
+build/
+.idea/
+local.properties
+*.iml
+.kotlin/
+*.jks
+*.keystore
+# Fremdes Icon-Pack nur zum Testen
+/app/src/androidTest/assets/
+
+# Schlüssel und fertige APKs gehören nicht in den Quelltext
+*.p12
+keystore.properties
+*.apk
+/app/release/
+/app/debug/

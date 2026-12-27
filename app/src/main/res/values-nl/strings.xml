@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_screen">Startscherm</string>
+    <string name="all_apps">Alle apps</string>
+    <string name="t9">T9-zoeken</string>
+    <string name="search">Zoeken</string>
+    <string name="search_hint">Apps en web doorzoeken</string>
+    <string name="search_web">Zoek “%1$s” op het web</string>
+    <string name="edit_home">Startscherm bewerken</string>
+    <string name="menu">Menu</string>
+    <string name="lock_screen">Scherm vergrendelen</string>
+    <string name="notifications">Meldingen</string>
+    <string name="panel">Bedieningspaneel</string>
+    <string name="fan">Waaiermenu</string>
+    <string name="hidden_apps">Verborgen apps</string>
+    <string name="settings">Instellingen</string>
+    <string name="no_action">Geen actie</string>
+    <string name="open_app">App openen</string>
+    <string name="folder">Map</string>
+    <string name="folders">Mappen</string>
+    <string name="clock">Klok</string>
+    <string name="app_missing">App niet gevonden</string>
+    <string name="not_allowed">Android staat dit niet toe</string>
+    <string name="widget_missing">Widget niet beschikbaar. Verwijder hem en voeg hem opnieuw toe.</string>
+    <string name="hidden_empty">Je hebt nog geen apps verborgen</string>
+    <string name="hidden_done">Verborgen. Veeg met twee vingers omhoog om hem te zien.</string>
+    <string name="remove">Verwijderen</string>
+    <string name="uninstall">De-installeren</string>
+    <string name="app_info">App-info</string>
+    <string name="change_icon">Pictogram wijzigen</string>
+    <string name="hide">Verbergen</string>
+    <string name="unhide">Weer tonen</string>
+    <string name="to_home">Aan startscherm toevoegen</string>
+    <string name="added">Aan startscherm toegevoegd</string>
+    <string name="dissolve">Map opheffen</string>
+    <string name="resize">Formaat wijzigen</string>
+    <string name="configure">Instellen</string>
+    <string name="pin_shortcut">Als pictogram toevoegen</string>
+    <string name="no_room">Hier is geen plaats</string>
+    <string name="close">Sluiten</string>
+    <string name="delete">Verwijderen</string>
+    <string name="done">Klaar</string>
+    <string name="back">Terug</string>
+    <string name="manage">Apps kiezen</string>
+    <string name="hide_apps">Apps verbergen</string>
+    <string name="nothing_found">Geen app gevonden</string>
+    <string name="recent">Recent</string>
+    <string name="favorites">Favorieten</string>
+    <string name="tools">Hulpmiddelen</string>
+    <string name="apps">Apps</string>
+    <string name="fan_empty">Open eerst een paar apps</string>
+    <string name="fan_rotation">Draaien</string>
+    <string name="fan_brightness">Helderheid</string>
+    <string name="fan_lock">Vergrendelen</string>
+    <string name="fan_torch">Licht</string>
+    <string name="torch">Zaklamp</string>
+    <string name="rotation">Automatisch draaien</string>
+    <string name="auto_brightness">Automatische helderheid</string>
+    <string name="brightness">Helderheid</string>
+    <string name="camera">Camera</string>
+    <string name="alarm">Wekker</string>
+    <string name="no_torch">Geen zaklamp gevonden</string>
+    <string name="torch_busy">De camera is nu in gebruik</string>
+    <string name="allow_write">Sta eerst “Systeeminstellingen wijzigen” toe</string>
+    <string name="launcher_settings">Launcher</string>
+    <string name="system_settings">Systeem</string>
+    <string name="on">Aan</string>
+    <string name="off">Uit</string>
+    <string name="add_apps">Apps kiezen</string>
+    <string name="sort">Sorteren</string>
+    <string name="rename">Naam wijzigen</string>
+    <string name="sort_name">Op naam</string>
+    <string name="sort_usage">Op gebruik</string>
+    <string name="widgets">Widgets</string>
+    <string name="shortcuts">Snelkoppelingen</string>
+    <string name="wallpaper">Achtergrond</string>
+    <string name="effects">Effecten</string>
+    <string name="system_widgets">App-widgets</string>
+    <string name="app_shortcuts">Uit apps</string>
+    <string name="shortcuts_none">Geen van je apps biedt snelkoppelingen. Hiervoor moet de launcher als standaard zijn ingesteld.</string>
+    <string name="own_picture">Eigen afbeelding</string>
+    <string name="system_wallpaper">Systeem en live</string>
+    <string name="make_main">Als hoofdpagina instellen</string>
+    <string name="main_set">Dit is nu je hoofdpagina</string>
+    <string name="add_page">Pagina toevoegen</string>
+    <string name="delete_page">Pagina verwijderen</string>
+    <string name="delete_page_text">Alles op deze pagina verdwijnt van het startscherm. De apps blijven geïnstalleerd.</string>
+    <string name="welcome_title">Welkom bij Senpu</string>
+    <string name="welcome_text">Stel Senpu in als standaard, zodat hij opent met de startknop. Je kunt dit altijd wijzigen.\n\nDe app heeft geen internettoegang: geen reclame, geen tracking.</string>
+    <string name="set_default">Als standaard instellen</string>
+    <string name="set_default_text">Opent dan met de startknop</string>
+    <string name="later">Later</string>
+    <string name="default_later">Dit kan later ook in de instellingen</string>
+    <string name="lock_title">Vergrendelen met dubbeltik</string>
+    <string name="lock_text">Android laat alleen een toegankelijkheidsservice het scherm vergrendelen. Zet daar “Senpu” één keer aan.\n\nDe service vergrendelt alleen het scherm en opent meldingen. Hij kan je scherm niet lezen.\n\nIs de schakelaar grijs, open dan de app-info van Senpu, tik op de drie puntjes en kies “Beperkte instellingen toestaan”.</string>
+    <string name="open_settings">Instellingen openen</string>
+    <string name="notifications_fail">Meldingen konden niet worden geopend</string>
+    <string name="service_text">Vergrendelt het scherm en opent meldingen als je het gebaar gebruikt. Leest geen scherminhoud.</string>
+    <string name="badge_service">Senpu: teller op pictogram</string>
+    <string name="auth_text">Bevestig dat jij het bent</string>
+    <string name="auth_missing">Stel eerst een schermvergrendeling in op je telefoon</string>
+    <string name="grid">Raster</string>
+    <string name="custom">Aangepast</string>
+    <string name="columns">Kolommen</string>
+    <string name="rows">Rijen</string>
+    <string name="effect">Overgangseffect</string>
+    <string name="loop">Eindeloos scrollen</string>
+    <string name="loop_text">Na de laatste pagina komt weer de eerste</string>
+    <string name="lock_icons">Pictogrammen vastzetten</string>
+    <string name="lock_icons_text">Voorkomt per ongeluk verplaatsen</string>
+    <string name="search_bar">Zoekbalk</string>
+    <string name="dock_slots">Plaatsen in het dock</string>
+    <string name="dock_labels">Namen in het dock</string>
+    <string name="icons">Pictogrammen</string>
+    <string name="icon_size">Pictogramgrootte</string>
+    <string name="label_size">Naamgrootte</string>
+    <string name="icon_pack">Pictogrampakket</string>
+    <string name="pack_none">Geen</string>
+    <string name="themed_icons">Thematische pictogrammen</string>
+    <string name="themed_icons_text">In de kleuren van de achtergrond, als de app dit ondersteunt</string>
+    <string name="label_color">Kleur van namen</string>
+    <string name="badges">Teller voor ongelezen</string>
+    <string name="badges_text">Aantal meldingen op het pictogram</string>
+    <string name="badges_permission">Heeft meldingstoegang nodig, tik om toe te staan</string>
+    <string name="folder_preview">Mapvoorbeeld</string>
+    <string name="blur">Vervaagde achtergrond</string>
+    <string name="blur_text">Achter mappen en app-overzicht</string>
+    <string name="blur_missing">Uit of niet ondersteund op deze telefoon. De achtergrond wordt gedimd.</string>
+    <string name="drawer_style">Stijl</string>
+    <string name="folder_loop">Eindeloos door mappen</string>
+    <string name="folder_loop_text">Na de laatste map komt weer de eerste</string>
+    <string name="hidden_lock">Verborgen apps beveiligen</string>
+    <string name="hidden_lock_text">Met vingerafdruk of apparaat-pincode</string>
+    <string name="hidden_in_drawer">Verborgen tonen in “Alle apps”</string>
+    <string name="hidden_in_search">Verborgen tonen in zoekresultaten</string>
+    <string name="gestures">Gebaren</string>
+    <string name="swipe_up">Omhoog vegen</string>
+    <string name="swipe_down">Omlaag vegen</string>
+    <string name="double_tap">Dubbeltikken</string>
+    <string name="long_press">Lang indrukken</string>
+    <string name="two_finger">Twee vingers omhoog</string>
+    <string name="two_finger_text">Opent verborgen apps</string>
+    <string name="fan_text">Veeg vanuit een onderhoek naar binnen</string>
+    <string name="lock_permission">Toestemming voor schermvergrendeling</string>
+    <string name="lock_permission_text">Uit. Nodig om met dubbeltik te vergrendelen</string>
+    <string name="change_wallpaper">Achtergrond wijzigen</string>
+    <string name="change_wallpaper_text">Eigen afbeelding kiezen en bijsnijden</string>
+    <string name="wallpaper_scroll">Achtergrond meescrollen</string>
+    <string name="backup">Back-up maken</string>
+    <string name="backup_text">Indeling en instellingen in een bestand opslaan</string>
+    <string name="restore">Herstellen</string>
+    <string name="restore_text">Uit een back-upbestand</string>
+    <string name="restore_warning">Je huidige indeling en alle instellingen worden vervangen.</string>
+    <string name="backup_done">Back-up opgeslagen</string>
+    <string name="backup_failed">Back-up kon niet worden opgeslagen</string>
+    <string name="restore_done">Back-up hersteld</string>
+    <string name="restore_failed">Dit bestand is geen geldige back-up. Er is niets gewijzigd.</string>
+    <string name="language">Taal</string>
+    <string name="about_text">Versie %1$s. Geen internettoegang, geen reclame, geen tracking.</string>
+    <string name="original">Origineel</string>
+    <string name="packs_missing">Geen pictogrampakket geïnstalleerd. Pakketten voor ADW, GO of Nova werken.</string>
+    <string name="pack_broken">Dit pictogrampakket kan niet worden gelezen</string>
+    <string name="picture_failed">Deze afbeelding kan niet worden gebruikt</string>
+    <string name="crop_fixed">Vast</string>
+    <string name="crop_wide">Scrolt mee</string>
+    <string name="other_picture">Andere afbeelding</string>
+    <string name="apply">Toepassen</string>
+    <string name="wallpaper_done">Achtergrond ingesteld</string>
+    <string name="pin_title">Aan startscherm toevoegen?</string>
+    <string name="pin_text">%1$s wil “%2$s” toevoegen.</string>
+    <string name="add">Toevoegen</string>
+    <string name="new_folder">Nieuwe map</string>
+    <string name="folder_name">Mapnaam</string>
+    <string name="pick_hint">Kies een suggestie of tik op apps</string>
+    <string name="picked">%1$d geselecteerd</string>
+    <string name="pick_two">Kies minstens twee apps</string>
+    <string name="page_full">De pagina was vol. De map staat op pagina %1$d.</string>
+    <string name="search_apps">Apps zoeken</string>
+    <string name="t9_text">Apps vinden met een telefoontoetsenbord</string>
+    <string name="dock">Dock</string>
+    <string name="look">Weergave</string>
+    <string name="look_text">Donker, OLED-zwart, kleuren</string>
+    <string name="home_text">Raster, zoekbalk, dock, overzetten</string>
+    <string name="clock_text">Lettertype en dikte</string>
+    <string name="icons_text">Grootte, pictogrampakket, teller</string>
+    <string name="apps_title">Apps en mappen</string>
+    <string name="apps_text">App-overzicht, mappen, verborgen apps</string>
+    <string name="gestures_text">Vegen, dubbeltikken, waaiermenu</string>
+    <string name="wallpaper_text">Afbeelding kiezen en meescrollen</string>
+    <string name="system_title">Back-up en systeem</string>
+    <string name="system_text">Back-up, terug naar je oude launcher</string>
+    <string name="theme">Thema</string>
+    <string name="oled">OLED-zwart</string>
+    <string name="oled_text">Echt zwart in het donkere thema, bespaart stroom</string>
+    <string name="dynamic_colors">Dynamische kleuren</string>
+    <string name="dynamic_colors_text">Volgt de kleurkeuze van Android</string>
+    <string name="move">Overzetten</string>
+    <string name="start_import">Mijn indeling overnemen</string>
+    <string name="import_title">Mijn indeling overnemen</string>
+    <string name="start_import_text">Bouwt apps, mappen en pagina’s uit “%1$s” na</string>
+    <string name="start_clean">Leeg beginnen</string>
+    <string name="start_clean_text">Een opgeruimd startscherm, je voegt alles zelf toe</string>
+    <string name="welcome_choice">Geen internettoegang, geen reclame, geen tracking.\n\nHoe wil je beginnen?</string>
+    <string name="fan_page_text">Favorieten, activeringsgebied, afstand</string>
+    <string name="fan_favorites_left">Favorieten in de linkerwaaier</string>
+    <string name="fan_favorites_right">Favorieten in de rechterwaaier</string>
+    <string name="fan_favorites_none">Nog geen apps gekozen</string>
+    <string name="fan_favorites_tap">Tik en kies apps</string>
+    <string name="fan_pick_text">%1$d van %2$d gekozen. Het getal is de plek in de waaier.</string>
+    <string name="fan_full">In de waaier passen 9 apps</string>
+    <string name="fan_area">Activeringsstraal</string>
+    <string name="fan_area_text">Hoe ver van de hoek het vegen mag beginnen</string>
+    <string name="fan_travel">Veegafstand</string>
+    <string name="fan_travel_text">Hoe ver je moet vegen tot de waaier opengaat</string>
+    <string name="own_wallpaper">Senpu-achtergrond</string>
+    <string name="own_wallpaper_text">Donkere werveling die bij het logo past</string>
+    <string name="import_from">Van welke launcher?</string>
+    <string name="import_text">Senpu bladert één keer door “%1$s” en onthoudt apps, mappen en plaatsen. Je huidige indeling wordt vervangen, maar dat kun je daarna ongedaan maken. Widgets kan Android niet overzetten.\n\nZet “Senpu: overzetten” aan in de toegankelijkheidsinstellingen. Raak daarna niets aan tot Senpu terugkomt. De toegang schakelt zichzelf daarna uit.\n\nIs de schakelaar grijs, open dan de app-info van Senpu, tik op de drie puntjes en kies “Beperkte instellingen toestaan”.</string>
+    <string name="import_service">Senpu: overzetten</string>
+    <string name="import_service_text">Leest één keer je oude startscherm om apps en mappen na te bouwen. Schakelt zichzelf daarna uit.</string>
+    <string name="import_running">Bezig met overzetten, raak niets aan</string>
+    <string name="import_done">Overzetten voltooid</string>
+    <string name="import_done_text">Overgenomen: %1$d apps, %2$d mappen, %3$d pagina’s.\n\nVoeg widgets opnieuw toe als je ze nodig hebt.</string>
+    <string name="import_failed">Overzetten mislukt</string>
+    <string name="import_failed_text">Het oude startscherm kon niet worden gelezen. Je indeling is niet veranderd.</string>
+    <string name="keep">Behouden</string>
+    <string name="undo">Ongedaan maken</string>
+    <string name="default_launcher">Standaardlauncher</string>
+    <string name="switch_back">Terug naar je oude launcher</string>
+    <string name="switch_back_text">Android toont zo een lijst. Tik daar op “%1$s”.</string>
+    <string name="app_info_text">Rechten en de-installeren</string>
+    <string name="backup_title">Back-up</string>
+    <string name="language_system">Zoals het systeem</string>
+    <string name="clock_look">Lettertype wijzigen</string>
+    <string name="clock_time">Tijd</string>
+    <string name="clock_date">Datum</string>
+    <string name="font">Lettertype</string>
+    <string name="font_weight">Dikte</string>
+    <string name="font_note">Niet elk lettertype bestaat in elke dikte. Android neemt dan de dichtstbijzijnde.</string>
+    <string-array name="effects">
+        <item>Klassiek</item>
+        <item>Kubus</item>
+        <item>Stapel</item>
+        <item>Wiel</item>
+        <item>Extrusie</item>
+        <item>Omklappen</item>
+        <item>Verzameling</item>
+        <item>Akkoord</item>
+        <item>Slang</item>
+        <item>Cilinder</item>
+        <item>Bol</item>
+        <item>Willekeurig</item>
+    </string-array>
+    <string-array name="label_colors">
+        <item>Automatisch</item>
+        <item>Zwart</item>
+        <item>Wit</item>
+    </string-array>
+    <string-array name="drawer_styles">
+        <item>Op letter</item>
+        <item>Eenvoudig raster</item>
+    </string-array>
+    <string-array name="wallpaper_modes">
+        <item>Vast</item>
+        <item>Scrolt mee</item>
+        <item>Afhankelijk van afbeelding</item>
+    </string-array>
+    <string-array name="wallpaper_targets">
+        <item>Startscherm</item>
+        <item>Vergrendelscherm</item>
+        <item>Beide</item>
+    </string-array>
+    <string-array name="topics">
+        <item>Media</item>
+        <item>Games</item>
+        <item>Hulpmiddelen</item>
+        <item>Communicatie</item>
+        <item>Sociale media</item>
+        <item>Foto en camera</item>
+        <item>Kantoor</item>
+        <item>Winkelen</item>
+        <item>Financiën</item>
+        <item>Kaarten en reizen</item>
+        <item>Nieuws en lezen</item>
+        <item>Gezondheid</item>
+        <item>Smart home</item>
+        <item>Leren</item>
+    </string-array>
+    <string-array name="themes">
+        <item>Zoals het systeem</item>
+        <item>Licht</item>
+        <item>Donker</item>
+    </string-array>
+    <string-array name="clock_fonts">
+        <item>Standaard</item>
+        <item>Smal</item>
+        <item>Schreef</item>
+        <item>Vaste breedte</item>
+        <item>Typemachine</item>
+        <item>Informeel</item>
+        <item>Handschrift</item>
+    </string-array>
+    <string-array name="font_weights">
+        <item>Dun</item>
+        <item>Licht</item>
+        <item>Normaal</item>
+        <item>Medium</item>
+        <item>Vet</item>
+        <item>Extra vet</item>
+    </string-array>
+    <plurals name="badge_description">
+        <item quantity="one">%1$s, %2$d melding</item>
+        <item quantity="other">%1$s, %2$d meldingen</item>
+    </plurals>
+    <plurals name="hidden_count">
+        <item quantity="one">%1$d app verborgen</item>
+        <item quantity="other">%1$d apps verborgen</item>
+    </plurals>
+</resources>

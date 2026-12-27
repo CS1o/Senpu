@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_screen">Écran d’accueil</string>
+    <string name="all_apps">Toutes les applis</string>
+    <string name="t9">Recherche T9</string>
+    <string name="search">Rechercher</string>
+    <string name="search_hint">Rechercher applis et web</string>
+    <string name="search_web">Rechercher « %1$s » sur le web</string>
+    <string name="edit_home">Modifier l’écran d’accueil</string>
+    <string name="menu">Menu</string>
+    <string name="lock_screen">Verrouiller l’écran</string>
+    <string name="notifications">Notifications</string>
+    <string name="panel">Panneau de contrôle</string>
+    <string name="fan">Menu éventail</string>
+    <string name="hidden_apps">Applis masquées</string>
+    <string name="settings">Paramètres</string>
+    <string name="no_action">Aucune action</string>
+    <string name="open_app">Ouvrir une appli</string>
+    <string name="folder">Dossier</string>
+    <string name="folders">Dossiers</string>
+    <string name="clock">Horloge</string>
+    <string name="app_missing">Appli introuvable</string>
+    <string name="not_allowed">Android ne l’autorise pas</string>
+    <string name="widget_missing">Widget indisponible. Retirez-le puis ajoutez-le à nouveau.</string>
+    <string name="hidden_empty">Vous n’avez encore masqué aucune appli</string>
+    <string name="hidden_done">Masquée. Balayez vers le haut avec deux doigts pour la voir.</string>
+    <string name="remove">Retirer</string>
+    <string name="uninstall">Désinstaller</string>
+    <string name="app_info">Infos sur l’appli</string>
+    <string name="change_icon">Changer l’icône</string>
+    <string name="hide">Masquer</string>
+    <string name="unhide">Afficher à nouveau</string>
+    <string name="to_home">Ajouter à l’écran d’accueil</string>
+    <string name="added">Ajoutée à l’écran d’accueil</string>
+    <string name="dissolve">Dissoudre</string>
+    <string name="resize">Redimensionner</string>
+    <string name="configure">Configurer</string>
+    <string name="pin_shortcut">Ajouter comme icône</string>
+    <string name="no_room">Pas de place ici</string>
+    <string name="close">Fermer</string>
+    <string name="delete">Supprimer</string>
+    <string name="done">OK</string>
+    <string name="back">Retour</string>
+    <string name="manage">Choisir des applis</string>
+    <string name="hide_apps">Masquer des applis</string>
+    <string name="nothing_found">Aucune appli trouvée</string>
+    <string name="recent">Récentes</string>
+    <string name="favorites">Favoris</string>
+    <string name="tools">Outils</string>
+    <string name="apps">Applis</string>
+    <string name="fan_empty">Ouvrez d’abord quelques applis</string>
+    <string name="fan_rotation">Pivoter</string>
+    <string name="fan_brightness">Luminosité</string>
+    <string name="fan_lock">Verrouiller</string>
+    <string name="fan_torch">Lampe</string>
+    <string name="torch">Lampe torche</string>
+    <string name="rotation">Rotation automatique</string>
+    <string name="auto_brightness">Luminosité auto</string>
+    <string name="brightness">Luminosité</string>
+    <string name="camera">Appareil photo</string>
+    <string name="alarm">Alarme</string>
+    <string name="no_torch">Aucune lampe torche trouvée</string>
+    <string name="torch_busy">L’appareil photo est en cours d’utilisation</string>
+    <string name="allow_write">Autorisez d’abord « Modifier les paramètres système »</string>
+    <string name="launcher_settings">Launcher</string>
+    <string name="system_settings">Système</string>
+    <string name="on">Activé</string>
+    <string name="off">Désactivé</string>
+    <string name="add_apps">Choisir les applis</string>
+    <string name="sort">Trier</string>
+    <string name="rename">Renommer</string>
+    <string name="sort_name">Par nom</string>
+    <string name="sort_usage">Par utilisation</string>
+    <string name="widgets">Widgets</string>
+    <string name="shortcuts">Raccourcis</string>
+    <string name="wallpaper">Fond d’écran</string>
+    <string name="effects">Effets</string>
+    <string name="system_widgets">Widgets d’applis</string>
+    <string name="app_shortcuts">Depuis les applis</string>
+    <string name="shortcuts_none">Aucune de vos applis ne propose de raccourcis. Le launcher doit être défini par défaut pour cela.</string>
+    <string name="own_picture">Votre image</string>
+    <string name="system_wallpaper">Système et animés</string>
+    <string name="make_main">Définir comme page principale</string>
+    <string name="main_set">C’est maintenant votre page principale</string>
+    <string name="add_page">Ajouter une page</string>
+    <string name="delete_page">Supprimer la page</string>
+    <string name="delete_page_text">Tout ce qui se trouve sur cette page disparaît de l’écran d’accueil. Les applis restent installées.</string>
+    <string name="welcome_title">Bienvenue dans Senpu</string>
+    <string name="welcome_text">Définissez Senpu par défaut pour l’ouvrir avec le bouton d’accueil. Vous pouvez changer cela à tout moment.\n\nL’appli n’a pas accès à Internet : ni publicité, ni pistage.</string>
+    <string name="set_default">Définir par défaut</string>
+    <string name="set_default_text">S’ouvre avec le bouton d’accueil</string>
+    <string name="later">Plus tard</string>
+    <string name="default_later">Vous pourrez aussi le faire plus tard dans les paramètres</string>
+    <string name="lock_title">Verrouiller d’un double appui</string>
+    <string name="lock_text">Android n’autorise qu’un service d’accessibilité à verrouiller l’écran. Activez-y « Senpu » une fois.\n\nLe service verrouille seulement l’écran et ouvre les notifications. Il ne peut pas lire votre écran.\n\nSi l’interrupteur est grisé, ouvrez les infos de l’appli Senpu, touchez les trois points et choisissez « Autoriser les paramètres restreints ».</string>
+    <string name="open_settings">Ouvrir les paramètres</string>
+    <string name="notifications_fail">Impossible d’ouvrir les notifications</string>
+    <string name="service_text">Verrouille l’écran et ouvre les notifications quand vous utilisez le geste. Ne lit aucun contenu à l’écran.</string>
+    <string name="badge_service">Senpu : compteur sur l’icône</string>
+    <string name="auth_text">Confirmez votre identité</string>
+    <string name="auth_missing">Configurez d’abord un verrouillage d’écran sur le téléphone</string>
+    <string name="grid">Grille</string>
+    <string name="custom">Personnalisée</string>
+    <string name="columns">Colonnes</string>
+    <string name="rows">Lignes</string>
+    <string name="effect">Effet de transition</string>
+    <string name="loop">Défilement infini</string>
+    <string name="loop_text">La première page suit la dernière</string>
+    <string name="lock_icons">Fixer les icônes</string>
+    <string name="lock_icons_text">Évite les déplacements accidentels</string>
+    <string name="search_bar">Barre de recherche</string>
+    <string name="dock_slots">Emplacements du dock</string>
+    <string name="dock_labels">Noms dans le dock</string>
+    <string name="icons">Icônes</string>
+    <string name="icon_size">Taille des icônes</string>
+    <string name="label_size">Taille des noms</string>
+    <string name="icon_pack">Pack d’icônes</string>
+    <string name="pack_none">Aucun</string>
+    <string name="themed_icons">Icônes thématiques</string>
+    <string name="themed_icons_text">Aux couleurs du fond d’écran, si l’appli le permet</string>
+    <string name="label_color">Couleur des noms</string>
+    <string name="badges">Compteur de non lus</string>
+    <string name="badges_text">Nombre de notifications sur l’icône</string>
+    <string name="badges_permission">Nécessite l’accès aux notifications, touchez pour autoriser</string>
+    <string name="folder_preview">Aperçu des dossiers</string>
+    <string name="blur">Arrière-plan flou</string>
+    <string name="blur_text">Derrière les dossiers et la liste des applis</string>
+    <string name="blur_missing">Désactivé ou non pris en charge sur ce téléphone. L’arrière-plan est assombri à la place.</string>
+    <string name="drawer_style">Style</string>
+    <string name="folder_loop">Dossiers en boucle</string>
+    <string name="folder_loop_text">Le premier dossier suit le dernier</string>
+    <string name="hidden_lock">Protéger les applis masquées</string>
+    <string name="hidden_lock_text">Avec empreinte ou code de l’appareil</string>
+    <string name="hidden_in_drawer">Afficher les masquées dans « Toutes les applis »</string>
+    <string name="hidden_in_search">Afficher les masquées dans la recherche</string>
+    <string name="gestures">Gestes</string>
+    <string name="swipe_up">Balayer vers le haut</string>
+    <string name="swipe_down">Balayer vers le bas</string>
+    <string name="double_tap">Double appui</string>
+    <string name="long_press">Appui long</string>
+    <string name="two_finger">Deux doigts vers le haut</string>
+    <string name="two_finger_text">Ouvre les applis masquées</string>
+    <string name="fan_text">Balayez vers l’intérieur depuis un coin inférieur</string>
+    <string name="lock_permission">Autorisation de verrouillage</string>
+    <string name="lock_permission_text">Désactivée. Nécessaire pour verrouiller d’un double appui</string>
+    <string name="change_wallpaper">Changer le fond d’écran</string>
+    <string name="change_wallpaper_text">Choisir et recadrer votre image</string>
+    <string name="wallpaper_scroll">Faire défiler le fond d’écran</string>
+    <string name="backup">Sauvegarder</string>
+    <string name="backup_text">Enregistre la disposition et les réglages dans un fichier</string>
+    <string name="restore">Restaurer</string>
+    <string name="restore_text">Depuis un fichier de sauvegarde</string>
+    <string name="restore_warning">Votre disposition actuelle et tous les réglages seront remplacés.</string>
+    <string name="backup_done">Sauvegarde enregistrée</string>
+    <string name="backup_failed">Impossible d’enregistrer la sauvegarde</string>
+    <string name="restore_done">Sauvegarde restaurée</string>
+    <string name="restore_failed">Ce fichier n’est pas une sauvegarde valide. Rien n’a été modifié.</string>
+    <string name="language">Langue</string>
+    <string name="about_text">Version %1$s. Pas d’accès à Internet, pas de publicité, pas de pistage.</string>
+    <string name="original">Original</string>
+    <string name="packs_missing">Aucun pack d’icônes installé. Les packs pour ADW, GO ou Nova fonctionnent.</string>
+    <string name="pack_broken">Ce pack d’icônes est illisible</string>
+    <string name="picture_failed">Cette image ne peut pas être utilisée</string>
+    <string name="crop_fixed">Fixe</string>
+    <string name="crop_wide">Défile</string>
+    <string name="other_picture">Autre image</string>
+    <string name="apply">Appliquer</string>
+    <string name="wallpaper_done">Fond d’écran appliqué</string>
+    <string name="pin_title">Ajouter à l’écran d’accueil ?</string>
+    <string name="pin_text">%1$s souhaite ajouter « %2$s ».</string>
+    <string name="add">Ajouter</string>
+    <string name="new_folder">Nouveau dossier</string>
+    <string name="folder_name">Nom du dossier</string>
+    <string name="pick_hint">Choisissez une suggestion ou touchez des applis</string>
+    <string name="picked">%1$d sélectionnées</string>
+    <string name="pick_two">Choisissez au moins deux applis</string>
+    <string name="page_full">La page était pleine. Le dossier est sur la page %1$d.</string>
+    <string name="search_apps">Rechercher des applis</string>
+    <string name="t9_text">Trouver des applis avec un clavier téléphonique</string>
+    <string name="dock">Dock</string>
+    <string name="look">Apparence</string>
+    <string name="look_text">Sombre, noir OLED, couleurs</string>
+    <string name="home_text">Grille, recherche, dock, transfert</string>
+    <string name="clock_text">Police et graisse</string>
+    <string name="icons_text">Taille, pack d’icônes, compteur</string>
+    <string name="apps_title">Applis et dossiers</string>
+    <string name="apps_text">Liste des applis, dossiers, applis masquées</string>
+    <string name="gestures_text">Balayages, double appui, menu éventail</string>
+    <string name="wallpaper_text">Choisir une image, défilement</string>
+    <string name="system_title">Sauvegarde et système</string>
+    <string name="system_text">Sauvegarder, revenir à l’ancien launcher</string>
+    <string name="theme">Thème</string>
+    <string name="oled">Noir OLED</string>
+    <string name="oled_text">Noir pur dans le thème sombre, économise la batterie</string>
+    <string name="dynamic_colors">Couleurs dynamiques</string>
+    <string name="dynamic_colors_text">Suit les couleurs choisies dans Android</string>
+    <string name="move">Transfert</string>
+    <string name="start_import">Reprendre ma disposition</string>
+    <string name="import_title">Reprendre ma disposition</string>
+    <string name="start_import_text">Recrée les applis, dossiers et pages de « %1$s »</string>
+    <string name="start_clean">Repartir de zéro</string>
+    <string name="start_clean_text">Un écran d’accueil épuré, vous ajoutez tout vous-même</string>
+    <string name="welcome_choice">Pas d’accès à Internet, pas de publicité, pas de pistage.\n\nComment voulez-vous commencer ?</string>
+    <string name="fan_page_text">Favoris, zone d’activation, distance</string>
+    <string name="fan_favorites_left">Favoris de l’éventail gauche</string>
+    <string name="fan_favorites_right">Favoris de l’éventail droit</string>
+    <string name="fan_favorites_none">Aucune appli choisie</string>
+    <string name="fan_favorites_tap">Touchez et choisissez des applis</string>
+    <string name="fan_pick_text">%1$d sur %2$d choisies. Le numéro est la place dans l’éventail.</string>
+    <string name="fan_full">L’éventail peut contenir 9 applis</string>
+    <string name="fan_area">Rayon d’activation</string>
+    <string name="fan_area_text">Distance autour du coin où le geste peut commencer</string>
+    <string name="fan_travel">Distance de glissement</string>
+    <string name="fan_travel_text">Distance à glisser pour ouvrir l’éventail</string>
+    <string name="own_wallpaper">Fond Senpu</string>
+    <string name="own_wallpaper_text">Tourbillon sombre assorti au logo</string>
+    <string name="import_from">Depuis quel launcher ?</string>
+    <string name="import_text">Senpu parcourt « %1$s » une fois et note les applis, les dossiers et leur place. Votre disposition actuelle est remplacée, mais vous pourrez annuler ensuite. Android ne permet pas de transférer les widgets.\n\nActivez « Senpu : transfert » dans les paramètres d’accessibilité. Ne touchez ensuite à rien jusqu’au retour de Senpu. L’accès se désactive tout seul à la fin.\n\nSi l’interrupteur est grisé, ouvrez les infos de l’appli Senpu, touchez les trois points et choisissez « Autoriser les paramètres restreints ».</string>
+    <string name="import_service">Senpu : transfert</string>
+    <string name="import_service_text">Lit une fois votre ancien écran d’accueil pour recréer applis et dossiers, puis se désactive tout seul.</string>
+    <string name="import_running">Transfert en cours, ne touchez à rien</string>
+    <string name="import_done">Transfert terminé</string>
+    <string name="import_done_text">Repris : %1$d applis, %2$d dossiers, %3$d pages.\n\nAjoutez à nouveau les widgets dont vous avez besoin.</string>
+    <string name="import_failed">Échec du transfert</string>
+    <string name="import_failed_text">L’ancien écran d’accueil n’a pas pu être lu. Votre disposition n’a pas changé.</string>
+    <string name="keep">Conserver</string>
+    <string name="undo">Annuler</string>
+    <string name="default_launcher">Launcher par défaut</string>
+    <string name="switch_back">Revenir à l’ancien launcher</string>
+    <string name="switch_back_text">Android affiche ensuite une liste. Touchez « %1$s ».</string>
+    <string name="app_info_text">Autorisations et désinstallation</string>
+    <string name="backup_title">Sauvegarde</string>
+    <string name="language_system">Comme le système</string>
+    <string name="clock_look">Changer la police</string>
+    <string name="clock_time">Heure</string>
+    <string name="clock_date">Date</string>
+    <string name="font">Police</string>
+    <string name="font_weight">Graisse</string>
+    <string name="font_note">Toutes les polices n’existent pas dans chaque graisse. Android utilise alors la plus proche.</string>
+    <string-array name="effects">
+        <item>Classique</item>
+        <item>Cube</item>
+        <item>Pile</item>
+        <item>Roue</item>
+        <item>Extrusion</item>
+        <item>Bascule</item>
+        <item>Collection</item>
+        <item>Accord</item>
+        <item>Serpent</item>
+        <item>Cylindre</item>
+        <item>Sphère</item>
+        <item>Aléatoire</item>
+    </string-array>
+    <string-array name="label_colors">
+        <item>Automatique</item>
+        <item>Noir</item>
+        <item>Blanc</item>
+    </string-array>
+    <string-array name="drawer_styles">
+        <item>Par lettre</item>
+        <item>Grille simple</item>
+    </string-array>
+    <string-array name="wallpaper_modes">
+        <item>Fixe</item>
+        <item>Défile</item>
+        <item>Selon l’image</item>
+    </string-array>
+    <string-array name="wallpaper_targets">
+        <item>Écran d’accueil</item>
+        <item>Écran de verrouillage</item>
+        <item>Les deux</item>
+    </string-array>
+    <string-array name="topics">
+        <item>Médias</item>
+        <item>Jeux</item>
+        <item>Outils</item>
+        <item>Communication</item>
+        <item>Réseaux sociaux</item>
+        <item>Photo et appareil photo</item>
+        <item>Bureau</item>
+        <item>Achats</item>
+        <item>Finances</item>
+        <item>Cartes et voyages</item>
+        <item>Actualités et lecture</item>
+        <item>Santé</item>
+        <item>Maison connectée</item>
+        <item>Apprendre</item>
+    </string-array>
+    <string-array name="themes">
+        <item>Comme le système</item>
+        <item>Clair</item>
+        <item>Sombre</item>
+    </string-array>
+    <string-array name="clock_fonts">
+        <item>Standard</item>
+        <item>Étroite</item>
+        <item>Avec empattements</item>
+        <item>Chasse fixe</item>
+        <item>Machine à écrire</item>
+        <item>Décontractée</item>
+        <item>Manuscrite</item>
+    </string-array>
+    <string-array name="font_weights">
+        <item>Très fine</item>
+        <item>Légère</item>
+        <item>Normale</item>
+        <item>Moyenne</item>
+        <item>Grasse</item>
+        <item>Très grasse</item>
+    </string-array>
+    <plurals name="badge_description">
+        <item quantity="one">%1$s, %2$d notification</item>
+        <item quantity="other">%1$s, %2$d notifications</item>
+    </plurals>
+    <plurals name="hidden_count">
+        <item quantity="one">%1$d appli masquée</item>
+        <item quantity="other">%1$d applis masquées</item>
+    </plurals>
+</resources>

@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_screen">Layar utama</string>
+    <string name="all_apps">Semua aplikasi</string>
+    <string name="t9">Pencarian T9</string>
+    <string name="search">Cari</string>
+    <string name="search_hint">Cari aplikasi dan web</string>
+    <string name="search_web">Cari “%1$s” di web</string>
+    <string name="edit_home">Edit layar utama</string>
+    <string name="menu">Menu</string>
+    <string name="lock_screen">Kunci layar</string>
+    <string name="notifications">Notifikasi</string>
+    <string name="panel">Panel kontrol</string>
+    <string name="fan">Menu kipas</string>
+    <string name="hidden_apps">Aplikasi tersembunyi</string>
+    <string name="settings">Setelan</string>
+    <string name="no_action">Tanpa tindakan</string>
+    <string name="open_app">Buka aplikasi</string>
+    <string name="folder">Folder</string>
+    <string name="folders">Folder</string>
+    <string name="clock">Jam</string>
+    <string name="app_missing">Aplikasi tidak ditemukan</string>
+    <string name="not_allowed">Android tidak mengizinkan ini</string>
+    <string name="widget_missing">Widget tidak tersedia. Hapus lalu tambahkan lagi.</string>
+    <string name="hidden_empty">Belum ada aplikasi yang disembunyikan</string>
+    <string name="hidden_done">Disembunyikan. Geser ke atas dengan dua jari untuk melihatnya.</string>
+    <string name="remove">Hapus</string>
+    <string name="uninstall">Uninstal</string>
+    <string name="app_info">Info aplikasi</string>
+    <string name="change_icon">Ganti ikon</string>
+    <string name="hide">Sembunyikan</string>
+    <string name="unhide">Tampilkan lagi</string>
+    <string name="to_home">Tambahkan ke layar utama</string>
+    <string name="added">Ditambahkan ke layar utama</string>
+    <string name="dissolve">Bubarkan</string>
+    <string name="resize">Ubah ukuran</string>
+    <string name="configure">Siapkan</string>
+    <string name="pin_shortcut">Tambahkan sebagai ikon</string>
+    <string name="no_room">Tidak ada tempat di sini</string>
+    <string name="close">Tutup</string>
+    <string name="delete">Hapus</string>
+    <string name="done">Selesai</string>
+    <string name="back">Kembali</string>
+    <string name="manage">Pilih aplikasi</string>
+    <string name="hide_apps">Sembunyikan aplikasi</string>
+    <string name="nothing_found">Tidak ada aplikasi yang cocok</string>
+    <string name="recent">Terbaru</string>
+    <string name="favorites">Favorit</string>
+    <string name="tools">Alat</string>
+    <string name="apps">Aplikasi</string>
+    <string name="fan_empty">Buka beberapa aplikasi dulu</string>
+    <string name="fan_rotation">Putar</string>
+    <string name="fan_brightness">Kecerahan</string>
+    <string name="fan_lock">Kunci</string>
+    <string name="fan_torch">Lampu</string>
+    <string name="torch">Senter</string>
+    <string name="rotation">Putar otomatis</string>
+    <string name="auto_brightness">Kecerahan otomatis</string>
+    <string name="brightness">Kecerahan</string>
+    <string name="camera">Kamera</string>
+    <string name="alarm">Alarm</string>
+    <string name="no_torch">Senter tidak ditemukan</string>
+    <string name="torch_busy">Kamera sedang digunakan</string>
+    <string name="allow_write">Izinkan dulu “Ubah setelan sistem”</string>
+    <string name="launcher_settings">Launcher</string>
+    <string name="system_settings">Sistem</string>
+    <string name="on">Aktif</string>
+    <string name="off">Nonaktif</string>
+    <string name="add_apps">Pilih aplikasi</string>
+    <string name="sort">Urutkan</string>
+    <string name="rename">Ganti nama</string>
+    <string name="sort_name">Menurut nama</string>
+    <string name="sort_usage">Menurut penggunaan</string>
+    <string name="widgets">Widget</string>
+    <string name="shortcuts">Pintasan</string>
+    <string name="wallpaper">Wallpaper</string>
+    <string name="effects">Efek</string>
+    <string name="system_widgets">Widget aplikasi</string>
+    <string name="app_shortcuts">Dari aplikasi</string>
+    <string name="shortcuts_none">Tidak ada aplikasi yang menawarkan pintasan. Launcher harus dijadikan default untuk ini.</string>
+    <string name="own_picture">Gambar sendiri</string>
+    <string name="system_wallpaper">Sistem dan animasi</string>
+    <string name="make_main">Jadikan halaman utama</string>
+    <string name="main_set">Ini sekarang halaman utama Anda</string>
+    <string name="add_page">Tambah halaman</string>
+    <string name="delete_page">Hapus halaman</string>
+    <string name="delete_page_text">Semua yang ada di halaman ini hilang dari layar utama. Aplikasi tetap terinstal.</string>
+    <string name="welcome_title">Selamat datang di Senpu</string>
+    <string name="welcome_text">Jadikan Senpu default agar terbuka dengan tombol layar utama. Anda dapat mengubahnya kapan saja.\n\nAplikasi ini tidak punya akses internet: tanpa iklan, tanpa pelacakan.</string>
+    <string name="set_default">Jadikan default</string>
+    <string name="set_default_text">Terbuka dengan tombol layar utama</string>
+    <string name="later">Nanti</string>
+    <string name="default_later">Ini juga bisa dilakukan nanti di setelan</string>
+    <string name="lock_title">Kunci dengan ketuk dua kali</string>
+    <string name="lock_text">Android hanya mengizinkan layanan aksesibilitas mengunci layar. Aktifkan “Senpu” di sana satu kali.\n\nLayanan ini hanya mengunci layar dan membuka notifikasi. Layanan tidak dapat membaca layar Anda.\n\nJika tombolnya abu-abu, buka info aplikasi Senpu, ketuk tiga titik, lalu pilih “Izinkan setelan terbatas”.</string>
+    <string name="open_settings">Buka setelan</string>
+    <string name="notifications_fail">Notifikasi tidak dapat dibuka</string>
+    <string name="service_text">Mengunci layar dan membuka notifikasi saat Anda memakai gestur. Tidak membaca isi layar.</string>
+    <string name="badge_service">Senpu: penghitung di ikon</string>
+    <string name="auth_text">Konfirmasi bahwa ini Anda</string>
+    <string name="auth_missing">Atur dulu kunci layar di ponsel</string>
+    <string name="grid">Kisi</string>
+    <string name="custom">Khusus</string>
+    <string name="columns">Kolom</string>
+    <string name="rows">Baris</string>
+    <string name="effect">Efek transisi</string>
+    <string name="loop">Gulir tanpa akhir</string>
+    <string name="loop_text">Setelah halaman terakhir kembali ke yang pertama</string>
+    <string name="lock_icons">Kunci ikon</string>
+    <string name="lock_icons_text">Mencegah ikon bergeser tanpa sengaja</string>
+    <string name="search_bar">Bilah pencarian</string>
+    <string name="dock_slots">Tempat di dock</string>
+    <string name="dock_labels">Nama di dock</string>
+    <string name="icons">Ikon</string>
+    <string name="icon_size">Ukuran ikon</string>
+    <string name="label_size">Ukuran nama</string>
+    <string name="icon_pack">Paket ikon</string>
+    <string name="pack_none">Tidak ada</string>
+    <string name="themed_icons">Ikon bertema</string>
+    <string name="themed_icons_text">Sesuai warna wallpaper, jika didukung aplikasi</string>
+    <string name="label_color">Warna nama</string>
+    <string name="badges">Penghitung belum dibaca</string>
+    <string name="badges_text">Jumlah notifikasi di ikon</string>
+    <string name="badges_permission">Perlu akses notifikasi, ketuk untuk mengizinkan</string>
+    <string name="folder_preview">Pratinjau folder</string>
+    <string name="blur">Latar buram</string>
+    <string name="blur_text">Di balik folder dan daftar aplikasi</string>
+    <string name="blur_missing">Nonaktif atau tidak didukung di ponsel ini. Latar digelapkan.</string>
+    <string name="drawer_style">Gaya</string>
+    <string name="folder_loop">Folder tanpa akhir</string>
+    <string name="folder_loop_text">Setelah folder terakhir kembali ke yang pertama</string>
+    <string name="hidden_lock">Lindungi aplikasi tersembunyi</string>
+    <string name="hidden_lock_text">Dengan sidik jari atau PIN perangkat</string>
+    <string name="hidden_in_drawer">Tampilkan yang tersembunyi di “Semua aplikasi”</string>
+    <string name="hidden_in_search">Tampilkan yang tersembunyi di pencarian</string>
+    <string name="gestures">Gestur</string>
+    <string name="swipe_up">Geser ke atas</string>
+    <string name="swipe_down">Geser ke bawah</string>
+    <string name="double_tap">Ketuk dua kali</string>
+    <string name="long_press">Tekan lama</string>
+    <string name="two_finger">Dua jari ke atas</string>
+    <string name="two_finger_text">Membuka aplikasi tersembunyi</string>
+    <string name="fan_text">Geser ke dalam dari sudut bawah</string>
+    <string name="lock_permission">Izin mengunci layar</string>
+    <string name="lock_permission_text">Nonaktif. Diperlukan untuk mengunci dengan ketuk dua kali</string>
+    <string name="change_wallpaper">Ganti wallpaper</string>
+    <string name="change_wallpaper_text">Pilih dan pangkas gambar sendiri</string>
+    <string name="wallpaper_scroll">Gulir wallpaper</string>
+    <string name="backup">Cadangkan</string>
+    <string name="backup_text">Simpan tata letak dan setelan ke file</string>
+    <string name="restore">Pulihkan</string>
+    <string name="restore_text">Dari file cadangan</string>
+    <string name="restore_warning">Tata letak saat ini dan semua setelan akan diganti.</string>
+    <string name="backup_done">Cadangan disimpan</string>
+    <string name="backup_failed">Cadangan tidak dapat disimpan</string>
+    <string name="restore_done">Cadangan dipulihkan</string>
+    <string name="restore_failed">File ini bukan cadangan yang valid. Tidak ada yang diubah.</string>
+    <string name="language">Bahasa</string>
+    <string name="about_text">Versi %1$s. Tanpa akses internet, tanpa iklan, tanpa pelacakan.</string>
+    <string name="original">Asli</string>
+    <string name="packs_missing">Belum ada paket ikon. Paket untuk ADW, GO, atau Nova bisa dipakai.</string>
+    <string name="pack_broken">Paket ikon ini tidak dapat dibaca</string>
+    <string name="picture_failed">Gambar ini tidak dapat digunakan</string>
+    <string name="crop_fixed">Tetap</string>
+    <string name="crop_wide">Ikut bergulir</string>
+    <string name="other_picture">Gambar lain</string>
+    <string name="apply">Terapkan</string>
+    <string name="wallpaper_done">Wallpaper dipasang</string>
+    <string name="pin_title">Tambahkan ke layar utama?</string>
+    <string name="pin_text">%1$s ingin menambahkan “%2$s”.</string>
+    <string name="add">Tambah</string>
+    <string name="new_folder">Folder baru</string>
+    <string name="folder_name">Nama folder</string>
+    <string name="pick_hint">Pilih saran atau ketuk aplikasi</string>
+    <string name="picked">%1$d dipilih</string>
+    <string name="pick_two">Pilih minimal dua aplikasi</string>
+    <string name="page_full">Halaman penuh. Folder ada di halaman %1$d.</string>
+    <string name="search_apps">Cari aplikasi</string>
+    <string name="t9_text">Temukan aplikasi dengan tombol telepon</string>
+    <string name="dock">Dock</string>
+    <string name="look">Tampilan</string>
+    <string name="look_text">Gelap, hitam OLED, warna</string>
+    <string name="home_text">Kisi, pencarian, dock, pemindahan</string>
+    <string name="clock_text">Font dan ketebalan</string>
+    <string name="icons_text">Ukuran, paket ikon, penghitung</string>
+    <string name="apps_title">Aplikasi dan folder</string>
+    <string name="apps_text">Daftar aplikasi, folder, aplikasi tersembunyi</string>
+    <string name="gestures_text">Geser, ketuk dua kali, menu kipas</string>
+    <string name="wallpaper_text">Pilih gambar dan guliran</string>
+    <string name="system_title">Cadangan dan sistem</string>
+    <string name="system_text">Cadangkan, kembali ke launcher lama</string>
+    <string name="theme">Tema</string>
+    <string name="oled">Hitam OLED</string>
+    <string name="oled_text">Hitam pekat di tema gelap, menghemat daya</string>
+    <string name="dynamic_colors">Warna dinamis</string>
+    <string name="dynamic_colors_text">Mengikuti pilihan warna Android</string>
+    <string name="move">Pemindahan</string>
+    <string name="start_import">Salin tata letak saya</string>
+    <string name="import_title">Salin tata letak saya</string>
+    <string name="start_import_text">Membangun ulang aplikasi, folder, dan halaman dari “%1$s”</string>
+    <string name="start_clean">Mulai dari kosong</string>
+    <string name="start_clean_text">Layar utama yang rapi, Anda menambahkan semuanya sendiri</string>
+    <string name="welcome_choice">Tanpa akses internet, tanpa iklan, tanpa pelacakan.\n\nBagaimana Anda ingin memulai?</string>
+    <string name="fan_page_text">Favorit, area aktivasi, jarak</string>
+    <string name="fan_favorites_left">Favorit di kipas kiri</string>
+    <string name="fan_favorites_right">Favorit di kipas kanan</string>
+    <string name="fan_favorites_none">Belum ada yang dipilih</string>
+    <string name="fan_favorites_tap">Ketuk dan pilih aplikasi</string>
+    <string name="fan_pick_text">%1$d dari %2$d dipilih. Angkanya adalah posisi di kipas.</string>
+    <string name="fan_full">Kipas memuat 9 aplikasi</string>
+    <string name="fan_area">Radius aktivasi</string>
+    <string name="fan_area_text">Seberapa jauh dari sudut gerakan boleh dimulai</string>
+    <string name="fan_travel">Jarak geser</string>
+    <string name="fan_travel_text">Seberapa jauh Anda harus menggeser hingga kipas terbuka</string>
+    <string name="own_wallpaper">Wallpaper Senpu</string>
+    <string name="own_wallpaper_text">Pusaran gelap yang serasi dengan logo</string>
+    <string name="import_from">Dari launcher mana?</string>
+    <string name="import_text">Senpu membuka-buka “%1$s” satu kali dan mencatat aplikasi, folder, dan posisinya. Tata letak Anda saat ini diganti, tetapi bisa diurungkan setelahnya. Android tidak dapat memindahkan widget.\n\nAktifkan “Senpu: Pemindahan” di setelan aksesibilitas. Setelah itu jangan sentuh apa pun sampai Senpu kembali. Aksesnya lalu nonaktif sendiri.\n\nJika tombolnya abu-abu, buka info aplikasi Senpu, ketuk tiga titik, lalu pilih “Izinkan setelan terbatas”.</string>
+    <string name="import_service">Senpu: Pemindahan</string>
+    <string name="import_service_text">Membaca layar utama lama satu kali untuk membangun ulang aplikasi dan folder, lalu nonaktif sendiri.</string>
+    <string name="import_running">Sedang menyalin tata letak, jangan sentuh</string>
+    <string name="import_done">Pemindahan selesai</string>
+    <string name="import_done_text">Disalin: %1$d aplikasi, %2$d folder, %3$d halaman.\n\nTambahkan lagi widget jika perlu.</string>
+    <string name="import_failed">Pemindahan gagal</string>
+    <string name="import_failed_text">Layar utama lama tidak dapat dibaca. Tata letak Anda tidak berubah.</string>
+    <string name="keep">Simpan</string>
+    <string name="undo">Urungkan</string>
+    <string name="default_launcher">Launcher default</string>
+    <string name="switch_back">Kembali ke launcher lama</string>
+    <string name="switch_back_text">Android akan menampilkan daftar. Ketuk “%1$s” di sana.</string>
+    <string name="app_info_text">Izin dan uninstal</string>
+    <string name="backup_title">Cadangan</string>
+    <string name="language_system">Sama dengan sistem</string>
+    <string name="clock_look">Ganti font</string>
+    <string name="clock_time">Waktu</string>
+    <string name="clock_date">Tanggal</string>
+    <string name="font">Font</string>
+    <string name="font_weight">Ketebalan</string>
+    <string name="font_note">Tidak semua font punya semua ketebalan. Android memakai yang paling mendekati.</string>
+    <string-array name="effects">
+        <item>Klasik</item>
+        <item>Kubus</item>
+        <item>Tumpukan</item>
+        <item>Roda</item>
+        <item>Ekstrusi</item>
+        <item>Balik</item>
+        <item>Koleksi</item>
+        <item>Akor</item>
+        <item>Ular</item>
+        <item>Silinder</item>
+        <item>Bola</item>
+        <item>Acak</item>
+    </string-array>
+    <string-array name="label_colors">
+        <item>Otomatis</item>
+        <item>Hitam</item>
+        <item>Putih</item>
+    </string-array>
+    <string-array name="drawer_styles">
+        <item>Menurut huruf</item>
+        <item>Kisi sederhana</item>
+    </string-array>
+    <string-array name="wallpaper_modes">
+        <item>Tetap</item>
+        <item>Ikut bergulir</item>
+        <item>Tergantung gambar</item>
+    </string-array>
+    <string-array name="wallpaper_targets">
+        <item>Layar utama</item>
+        <item>Layar kunci</item>
+        <item>Keduanya</item>
+    </string-array>
+    <string-array name="topics">
+        <item>Media</item>
+        <item>Game</item>
+        <item>Alat</item>
+        <item>Komunikasi</item>
+        <item>Media sosial</item>
+        <item>Foto dan kamera</item>
+        <item>Kantor</item>
+        <item>Belanja</item>
+        <item>Keuangan</item>
+        <item>Peta dan perjalanan</item>
+        <item>Berita dan bacaan</item>
+        <item>Kesehatan</item>
+        <item>Rumah pintar</item>
+        <item>Belajar</item>
+    </string-array>
+    <string-array name="themes">
+        <item>Sama dengan sistem</item>
+        <item>Terang</item>
+        <item>Gelap</item>
+    </string-array>
+    <string-array name="clock_fonts">
+        <item>Standar</item>
+        <item>Sempit</item>
+        <item>Serif</item>
+        <item>Lebar tetap</item>
+        <item>Mesin tik</item>
+        <item>Santai</item>
+        <item>Tulisan tangan</item>
+    </string-array>
+    <string-array name="font_weights">
+        <item>Tipis</item>
+        <item>Ringan</item>
+        <item>Normal</item>
+        <item>Sedang</item>
+        <item>Tebal</item>
+        <item>Sangat tebal</item>
+    </string-array>
+    <plurals name="badge_description">
+        <item quantity="other">%1$s, %2$d notifikasi</item>
+    </plurals>
+    <plurals name="hidden_count">
+        <item quantity="other">%1$d aplikasi disembunyikan</item>
+    </plurals>
+</resources>

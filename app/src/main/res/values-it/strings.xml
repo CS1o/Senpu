@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_screen">Schermata Home</string>
+    <string name="all_apps">Tutte le app</string>
+    <string name="t9">Ricerca T9</string>
+    <string name="search">Cerca</string>
+    <string name="search_hint">Cerca app e sul web</string>
+    <string name="search_web">Cerca “%1$s” sul web</string>
+    <string name="edit_home">Modifica schermata Home</string>
+    <string name="menu">Menu</string>
+    <string name="lock_screen">Blocca schermo</string>
+    <string name="notifications">Notifiche</string>
+    <string name="panel">Pannello di controllo</string>
+    <string name="fan">Menu a ventaglio</string>
+    <string name="hidden_apps">App nascoste</string>
+    <string name="settings">Impostazioni</string>
+    <string name="no_action">Nessuna azione</string>
+    <string name="open_app">Apri un’app</string>
+    <string name="folder">Cartella</string>
+    <string name="folders">Cartelle</string>
+    <string name="clock">Orologio</string>
+    <string name="app_missing">App non trovata</string>
+    <string name="not_allowed">Android non lo consente</string>
+    <string name="widget_missing">Widget non disponibile. Rimuovilo e aggiungilo di nuovo.</string>
+    <string name="hidden_empty">Non hai ancora nascosto nessuna app</string>
+    <string name="hidden_done">Nascosta. Scorri verso l’alto con due dita per vederla.</string>
+    <string name="remove">Rimuovi</string>
+    <string name="uninstall">Disinstalla</string>
+    <string name="app_info">Informazioni app</string>
+    <string name="change_icon">Cambia icona</string>
+    <string name="hide">Nascondi</string>
+    <string name="unhide">Mostra di nuovo</string>
+    <string name="to_home">Aggiungi alla schermata Home</string>
+    <string name="added">Aggiunta alla schermata Home</string>
+    <string name="dissolve">Dividi cartella</string>
+    <string name="resize">Ridimensiona</string>
+    <string name="configure">Configura</string>
+    <string name="pin_shortcut">Aggiungi come icona</string>
+    <string name="no_room">Qui non c’è spazio</string>
+    <string name="close">Chiudi</string>
+    <string name="delete">Elimina</string>
+    <string name="done">Fine</string>
+    <string name="back">Indietro</string>
+    <string name="manage">Scegli app</string>
+    <string name="hide_apps">Nascondi app</string>
+    <string name="nothing_found">Nessuna app trovata</string>
+    <string name="recent">Recenti</string>
+    <string name="favorites">Preferiti</string>
+    <string name="tools">Strumenti</string>
+    <string name="apps">App</string>
+    <string name="fan_empty">Apri prima qualche app</string>
+    <string name="fan_rotation">Ruota</string>
+    <string name="fan_brightness">Luminosità</string>
+    <string name="fan_lock">Blocca</string>
+    <string name="fan_torch">Luce</string>
+    <string name="torch">Torcia</string>
+    <string name="rotation">Rotazione automatica</string>
+    <string name="auto_brightness">Luminosità automatica</string>
+    <string name="brightness">Luminosità</string>
+    <string name="camera">Fotocamera</string>
+    <string name="alarm">Sveglia</string>
+    <string name="no_torch">Nessuna torcia trovata</string>
+    <string name="torch_busy">La fotocamera è in uso</string>
+    <string name="allow_write">Consenti prima “Modifica impostazioni di sistema”</string>
+    <string name="launcher_settings">Launcher</string>
+    <string name="system_settings">Sistema</string>
+    <string name="on">Attivo</string>
+    <string name="off">Disattivato</string>
+    <string name="add_apps">Scegli app</string>
+    <string name="sort">Ordina</string>
+    <string name="rename">Rinomina</string>
+    <string name="sort_name">Per nome</string>
+    <string name="sort_usage">Per utilizzo</string>
+    <string name="widgets">Widget</string>
+    <string name="shortcuts">Scorciatoie</string>
+    <string name="wallpaper">Sfondo</string>
+    <string name="effects">Effetti</string>
+    <string name="system_widgets">Widget delle app</string>
+    <string name="app_shortcuts">Dalle app</string>
+    <string name="shortcuts_none">Nessuna delle tue app offre scorciatoie. Per usarle il launcher deve essere predefinito.</string>
+    <string name="own_picture">Immagine personale</string>
+    <string name="system_wallpaper">Sistema e animati</string>
+    <string name="make_main">Imposta come pagina principale</string>
+    <string name="main_set">Ora questa è la tua pagina principale</string>
+    <string name="add_page">Aggiungi pagina</string>
+    <string name="delete_page">Elimina pagina</string>
+    <string name="delete_page_text">Tutto ciò che si trova in questa pagina sparisce dalla schermata Home. Le app restano installate.</string>
+    <string name="welcome_title">Benvenuto in Senpu</string>
+    <string name="welcome_text">Imposta Senpu come predefinito per aprirlo con il tasto Home. Puoi cambiare in qualsiasi momento.\n\nL’app non ha accesso a Internet: niente pubblicità, niente tracciamento.</string>
+    <string name="set_default">Imposta come predefinito</string>
+    <string name="set_default_text">Si apre con il tasto Home</string>
+    <string name="later">Più tardi</string>
+    <string name="default_later">Puoi farlo anche più tardi nelle impostazioni</string>
+    <string name="lock_title">Blocca con doppio tocco</string>
+    <string name="lock_text">Android permette di bloccare lo schermo solo a un servizio di accessibilità. Attiva lì “Senpu” una volta.\n\nIl servizio blocca solo lo schermo e apre le notifiche. Non può leggere il tuo schermo.\n\nSe l’interruttore è grigio, apri le informazioni dell’app Senpu, tocca i tre puntini e scegli “Consenti impostazioni con limitazioni”.</string>
+    <string name="open_settings">Apri impostazioni</string>
+    <string name="notifications_fail">Impossibile aprire le notifiche</string>
+    <string name="service_text">Blocca lo schermo e apre le notifiche quando usi il gesto. Non legge i contenuti dello schermo.</string>
+    <string name="badge_service">Senpu: contatore sull’icona</string>
+    <string name="auth_text">Conferma la tua identità</string>
+    <string name="auth_missing">Configura prima un blocco schermo sul telefono</string>
+    <string name="grid">Griglia</string>
+    <string name="custom">Personalizzata</string>
+    <string name="columns">Colonne</string>
+    <string name="rows">Righe</string>
+    <string name="effect">Effetto di transizione</string>
+    <string name="loop">Scorrimento infinito</string>
+    <string name="loop_text">Dopo l’ultima pagina torna la prima</string>
+    <string name="lock_icons">Blocca icone</string>
+    <string name="lock_icons_text">Evita spostamenti accidentali</string>
+    <string name="search_bar">Barra di ricerca</string>
+    <string name="dock_slots">Posti nel dock</string>
+    <string name="dock_labels">Nomi nel dock</string>
+    <string name="icons">Icone</string>
+    <string name="icon_size">Dimensione icone</string>
+    <string name="label_size">Dimensione nomi</string>
+    <string name="icon_pack">Pacchetto icone</string>
+    <string name="pack_none">Nessuno</string>
+    <string name="themed_icons">Icone a tema</string>
+    <string name="themed_icons_text">Nei colori dello sfondo, se l’app lo supporta</string>
+    <string name="label_color">Colore dei nomi</string>
+    <string name="badges">Contatore non letti</string>
+    <string name="badges_text">Numero di notifiche sull’icona</string>
+    <string name="badges_permission">Richiede l’accesso alle notifiche, tocca per consentire</string>
+    <string name="folder_preview">Anteprima cartella</string>
+    <string name="blur">Sfondo sfocato</string>
+    <string name="blur_text">Dietro cartelle ed elenco app</string>
+    <string name="blur_missing">Disattivato o non supportato su questo telefono. Lo sfondo viene scurito.</string>
+    <string name="drawer_style">Stile</string>
+    <string name="folder_loop">Cartelle senza fine</string>
+    <string name="folder_loop_text">Dopo l’ultima cartella torna la prima</string>
+    <string name="hidden_lock">Proteggi app nascoste</string>
+    <string name="hidden_lock_text">Con impronta o PIN del dispositivo</string>
+    <string name="hidden_in_drawer">Mostra nascoste in “Tutte le app”</string>
+    <string name="hidden_in_search">Mostra nascoste nella ricerca</string>
+    <string name="gestures">Gesti</string>
+    <string name="swipe_up">Scorri verso l’alto</string>
+    <string name="swipe_down">Scorri verso il basso</string>
+    <string name="double_tap">Doppio tocco</string>
+    <string name="long_press">Pressione prolungata</string>
+    <string name="two_finger">Due dita verso l’alto</string>
+    <string name="two_finger_text">Apre le app nascoste</string>
+    <string name="fan_text">Scorri verso l’interno da un angolo in basso</string>
+    <string name="lock_permission">Autorizzazione al blocco schermo</string>
+    <string name="lock_permission_text">Disattivata. Serve per bloccare con doppio tocco</string>
+    <string name="change_wallpaper">Cambia sfondo</string>
+    <string name="change_wallpaper_text">Scegli e ritaglia la tua immagine</string>
+    <string name="wallpaper_scroll">Scorri lo sfondo</string>
+    <string name="backup">Salva backup</string>
+    <string name="backup_text">Salva layout e impostazioni in un file</string>
+    <string name="restore">Ripristina</string>
+    <string name="restore_text">Da un file di backup</string>
+    <string name="restore_warning">Il layout attuale e tutte le impostazioni verranno sostituiti.</string>
+    <string name="backup_done">Backup salvato</string>
+    <string name="backup_failed">Impossibile salvare il backup</string>
+    <string name="restore_done">Backup ripristinato</string>
+    <string name="restore_failed">Questo file non è un backup valido. Non è stato modificato nulla.</string>
+    <string name="language">Lingua</string>
+    <string name="about_text">Versione %1$s. Nessun accesso a Internet, niente pubblicità, niente tracciamento.</string>
+    <string name="original">Originale</string>
+    <string name="packs_missing">Nessun pacchetto icone installato. Funzionano quelli per ADW, GO o Nova.</string>
+    <string name="pack_broken">Impossibile leggere questo pacchetto icone</string>
+    <string name="picture_failed">Impossibile usare questa immagine</string>
+    <string name="crop_fixed">Fisso</string>
+    <string name="crop_wide">Scorre</string>
+    <string name="other_picture">Altra immagine</string>
+    <string name="apply">Applica</string>
+    <string name="wallpaper_done">Sfondo impostato</string>
+    <string name="pin_title">Aggiungere alla schermata Home?</string>
+    <string name="pin_text">%1$s vuole aggiungere “%2$s”.</string>
+    <string name="add">Aggiungi</string>
+    <string name="new_folder">Nuova cartella</string>
+    <string name="folder_name">Nome cartella</string>
+    <string name="pick_hint">Scegli un suggerimento o tocca le app</string>
+    <string name="picked">%1$d selezionate</string>
+    <string name="pick_two">Scegli almeno due app</string>
+    <string name="page_full">La pagina era piena. La cartella è a pagina %1$d.</string>
+    <string name="search_apps">Cerca app</string>
+    <string name="t9_text">Trova le app con una tastiera telefonica</string>
+    <string name="dock">Dock</string>
+    <string name="look">Aspetto</string>
+    <string name="look_text">Scuro, nero OLED, colori</string>
+    <string name="home_text">Griglia, ricerca, dock, trasferimento</string>
+    <string name="clock_text">Carattere e spessore</string>
+    <string name="icons_text">Dimensione, pacchetto icone, contatore</string>
+    <string name="apps_title">App e cartelle</string>
+    <string name="apps_text">Elenco app, cartelle, app nascoste</string>
+    <string name="gestures_text">Scorrimenti, doppio tocco, menu a ventaglio</string>
+    <string name="wallpaper_text">Scegli immagine e scorrimento</string>
+    <string name="system_title">Backup e sistema</string>
+    <string name="system_text">Backup, ritorno al vecchio launcher</string>
+    <string name="theme">Tema</string>
+    <string name="oled">Nero OLED</string>
+    <string name="oled_text">Nero puro nel tema scuro, risparmia energia</string>
+    <string name="dynamic_colors">Colori dinamici</string>
+    <string name="dynamic_colors_text">Segue i colori scelti in Android</string>
+    <string name="move">Trasferimento</string>
+    <string name="start_import">Copia la mia disposizione</string>
+    <string name="import_title">Copia la mia disposizione</string>
+    <string name="start_import_text">Ricrea app, cartelle e pagine di “%1$s”</string>
+    <string name="start_clean">Inizia da zero</string>
+    <string name="start_clean_text">Una schermata Home pulita, aggiungi tutto tu</string>
+    <string name="welcome_choice">Nessun accesso a Internet, niente pubblicità, niente tracciamento.\n\nCome vuoi iniziare?</string>
+    <string name="fan_page_text">Preferiti, area di attivazione, distanza</string>
+    <string name="fan_favorites_left">Preferiti del ventaglio sinistro</string>
+    <string name="fan_favorites_right">Preferiti del ventaglio destro</string>
+    <string name="fan_favorites_none">Nessuna app scelta</string>
+    <string name="fan_favorites_tap">Tocca e scegli le app</string>
+    <string name="fan_pick_text">%1$d di %2$d scelte. Il numero è il posto nel ventaglio.</string>
+    <string name="fan_full">Nel ventaglio ci stanno 9 app</string>
+    <string name="fan_area">Raggio di attivazione</string>
+    <string name="fan_area_text">Quanto lontano dall’angolo può iniziare il gesto</string>
+    <string name="fan_travel">Distanza</string>
+    <string name="fan_travel_text">Quanto devi scorrere perché il ventaglio si apra</string>
+    <string name="own_wallpaper">Sfondo Senpu</string>
+    <string name="own_wallpaper_text">Vortice scuro abbinato al logo</string>
+    <string name="import_from">Da quale launcher?</string>
+    <string name="import_text">Senpu sfoglia “%1$s” una volta e annota app, cartelle e posizioni. Il layout attuale viene sostituito, ma poi puoi annullare. Android non permette di trasferire i widget.\n\nAttiva “Senpu: trasferimento” nelle impostazioni di accessibilità. Poi non toccare nulla finché Senpu non riappare. L’accesso si disattiva da solo alla fine.\n\nSe l’interruttore è grigio, apri le informazioni dell’app Senpu, tocca i tre puntini e scegli “Consenti impostazioni con limitazioni”.</string>
+    <string name="import_service">Senpu: trasferimento</string>
+    <string name="import_service_text">Legge una volta la vecchia schermata Home per ricreare app e cartelle. Poi si disattiva da solo.</string>
+    <string name="import_running">Trasferimento in corso, non toccare nulla</string>
+    <string name="import_done">Trasferimento completato</string>
+    <string name="import_done_text">Copiati: %1$d app, %2$d cartelle, %3$d pagine.\n\nAggiungi di nuovo i widget che ti servono.</string>
+    <string name="import_failed">Trasferimento non riuscito</string>
+    <string name="import_failed_text">Impossibile leggere la vecchia schermata Home. Il tuo layout non è cambiato.</string>
+    <string name="keep">Mantieni</string>
+    <string name="undo">Annulla</string>
+    <string name="default_launcher">Launcher predefinito</string>
+    <string name="switch_back">Torna al vecchio launcher</string>
+    <string name="switch_back_text">Android mostrerà un elenco. Tocca “%1$s”.</string>
+    <string name="app_info_text">Autorizzazioni e disinstallazione</string>
+    <string name="backup_title">Backup</string>
+    <string name="language_system">Come il sistema</string>
+    <string name="clock_look">Cambia carattere</string>
+    <string name="clock_time">Ora</string>
+    <string name="clock_date">Data</string>
+    <string name="font">Carattere</string>
+    <string name="font_weight">Spessore</string>
+    <string name="font_note">Non tutti i caratteri esistono in ogni spessore. Android usa quello più simile.</string>
+    <string-array name="effects">
+        <item>Classico</item>
+        <item>Cubo</item>
+        <item>Pila</item>
+        <item>Ruota</item>
+        <item>Estrusione</item>
+        <item>Ribaltamento</item>
+        <item>Raccolta</item>
+        <item>Accordo</item>
+        <item>Serpente</item>
+        <item>Cilindro</item>
+        <item>Sfera</item>
+        <item>Casuale</item>
+    </string-array>
+    <string-array name="label_colors">
+        <item>Automatico</item>
+        <item>Nero</item>
+        <item>Bianco</item>
+    </string-array>
+    <string-array name="drawer_styles">
+        <item>Per lettera</item>
+        <item>Griglia semplice</item>
+    </string-array>
+    <string-array name="wallpaper_modes">
+        <item>Fisso</item>
+        <item>Scorre</item>
+        <item>In base all’immagine</item>
+    </string-array>
+    <string-array name="wallpaper_targets">
+        <item>Schermata Home</item>
+        <item>Schermata di blocco</item>
+        <item>Entrambe</item>
+    </string-array>
+    <string-array name="topics">
+        <item>Media</item>
+        <item>Giochi</item>
+        <item>Strumenti</item>
+        <item>Comunicazione</item>
+        <item>Social media</item>
+        <item>Foto e fotocamera</item>
+        <item>Ufficio</item>
+        <item>Acquisti</item>
+        <item>Finanza</item>
+        <item>Mappe e viaggi</item>
+        <item>Notizie e lettura</item>
+        <item>Salute</item>
+        <item>Casa intelligente</item>
+        <item>Imparare</item>
+    </string-array>
+    <string-array name="themes">
+        <item>Come il sistema</item>
+        <item>Chiaro</item>
+        <item>Scuro</item>
+    </string-array>
+    <string-array name="clock_fonts">
+        <item>Standard</item>
+        <item>Stretto</item>
+        <item>Con grazie</item>
+        <item>Monospazio</item>
+        <item>Macchina da scrivere</item>
+        <item>Informale</item>
+        <item>Corsivo</item>
+    </string-array>
+    <string-array name="font_weights">
+        <item>Sottile</item>
+        <item>Leggero</item>
+        <item>Normale</item>
+        <item>Medio</item>
+        <item>Grassetto</item>
+        <item>Molto spesso</item>
+    </string-array>
+    <plurals name="badge_description">
+        <item quantity="one">%1$s, %2$d notifica</item>
+        <item quantity="other">%1$s, %2$d notifiche</item>
+    </plurals>
+    <plurals name="hidden_count">
+        <item quantity="one">%1$d app nascosta</item>
+        <item quantity="other">%1$d app nascoste</item>
+    </plurals>
+</resources>

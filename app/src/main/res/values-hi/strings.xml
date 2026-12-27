@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_screen">होम स्क्रीन</string>
+    <string name="all_apps">सभी ऐप्लिकेशन</string>
+    <string name="t9">T9 खोज</string>
+    <string name="search">खोजें</string>
+    <string name="search_hint">ऐप्लिकेशन और वेब पर खोजें</string>
+    <string name="search_web">वेब पर “%1$s” खोजें</string>
+    <string name="edit_home">होम स्क्रीन बदलें</string>
+    <string name="menu">मेन्यू</string>
+    <string name="lock_screen">स्क्रीन लॉक करें</string>
+    <string name="notifications">सूचनाएं</string>
+    <string name="panel">कंट्रोल पैनल</string>
+    <string name="fan">पंखा मेन्यू</string>
+    <string name="hidden_apps">छिपे हुए ऐप्लिकेशन</string>
+    <string name="settings">सेटिंग</string>
+    <string name="no_action">कोई कार्रवाई नहीं</string>
+    <string name="open_app">ऐप्लिकेशन खोलें</string>
+    <string name="folder">फ़ोल्डर</string>
+    <string name="folders">फ़ोल्डर</string>
+    <string name="clock">घड़ी</string>
+    <string name="app_missing">ऐप्लिकेशन नहीं मिला</string>
+    <string name="not_allowed">Android इसकी अनुमति नहीं देता</string>
+    <string name="widget_missing">विजेट उपलब्ध नहीं है। इसे हटाकर फिर से जोड़ें।</string>
+    <string name="hidden_empty">आपने अभी कोई ऐप्लिकेशन नहीं छिपाया है</string>
+    <string name="hidden_done">छिपाया गया। देखने के लिए दो उंगलियों से ऊपर स्वाइप करें।</string>
+    <string name="remove">हटाएं</string>
+    <string name="uninstall">अनइंस्टॉल करें</string>
+    <string name="app_info">ऐप्लिकेशन की जानकारी</string>
+    <string name="change_icon">आइकॉन बदलें</string>
+    <string name="hide">छिपाएं</string>
+    <string name="unhide">फिर से दिखाएं</string>
+    <string name="to_home">होम स्क्रीन पर जोड़ें</string>
+    <string name="added">होम स्क्रीन पर जोड़ा गया</string>
+    <string name="dissolve">फ़ोल्डर तोड़ें</string>
+    <string name="resize">आकार बदलें</string>
+    <string name="configure">सेट अप करें</string>
+    <string name="pin_shortcut">आइकॉन के रूप में जोड़ें</string>
+    <string name="no_room">यहां जगह नहीं है</string>
+    <string name="close">बंद करें</string>
+    <string name="delete">मिटाएं</string>
+    <string name="done">हो गया</string>
+    <string name="back">वापस</string>
+    <string name="manage">ऐप्लिकेशन चुनें</string>
+    <string name="hide_apps">ऐप्लिकेशन छिपाएं</string>
+    <string name="nothing_found">कोई ऐप्लिकेशन नहीं मिला</string>
+    <string name="recent">हाल के</string>
+    <string name="favorites">पसंदीदा</string>
+    <string name="tools">टूल</string>
+    <string name="apps">ऐप्लिकेशन</string>
+    <string name="fan_empty">पहले कुछ ऐप्लिकेशन खोलें</string>
+    <string name="fan_rotation">घुमाएं</string>
+    <string name="fan_brightness">चमक</string>
+    <string name="fan_lock">लॉक</string>
+    <string name="fan_torch">लाइट</string>
+    <string name="torch">टॉर्च</string>
+    <string name="rotation">अपने-आप घूमना</string>
+    <string name="auto_brightness">अपने-आप चमक</string>
+    <string name="brightness">चमक</string>
+    <string name="camera">कैमरा</string>
+    <string name="alarm">अलार्म</string>
+    <string name="no_torch">टॉर्च नहीं मिली</string>
+    <string name="torch_busy">कैमरा अभी इस्तेमाल में है</string>
+    <string name="allow_write">पहले “सिस्टम सेटिंग बदलें” की अनुमति दें</string>
+    <string name="launcher_settings">लॉन्चर</string>
+    <string name="system_settings">सिस्टम</string>
+    <string name="on">चालू</string>
+    <string name="off">बंद</string>
+    <string name="add_apps">ऐप्लिकेशन चुनें</string>
+    <string name="sort">क्रम से लगाएं</string>
+    <string name="rename">नाम बदलें</string>
+    <string name="sort_name">नाम के अनुसार</string>
+    <string name="sort_usage">इस्तेमाल के अनुसार</string>
+    <string name="widgets">विजेट</string>
+    <string name="shortcuts">शॉर्टकट</string>
+    <string name="wallpaper">वॉलपेपर</string>
+    <string name="effects">इफ़ेक्ट</string>
+    <string name="system_widgets">ऐप्लिकेशन विजेट</string>
+    <string name="app_shortcuts">ऐप्लिकेशन से</string>
+    <string name="shortcuts_none">आपका कोई ऐप्लिकेशन शॉर्टकट नहीं देता। इसके लिए लॉन्चर का डिफ़ॉल्ट होना ज़रूरी है।</string>
+    <string name="own_picture">अपनी तस्वीर</string>
+    <string name="system_wallpaper">सिस्टम और लाइव</string>
+    <string name="make_main">मुख्य पेज बनाएं</string>
+    <string name="main_set">अब यह आपका मुख्य पेज है</string>
+    <string name="add_page">पेज जोड़ें</string>
+    <string name="delete_page">पेज मिटाएं</string>
+    <string name="delete_page_text">इस पेज की हर चीज़ होम स्क्रीन से हट जाएगी। ऐप्लिकेशन इंस्टॉल रहेंगे।</string>
+    <string name="welcome_title">Senpu में आपका स्वागत है</string>
+    <string name="welcome_text">Senpu को डिफ़ॉल्ट बनाएं, ताकि वह होम बटन से खुले। इसे कभी भी बदला जा सकता है।\n\nऐप्लिकेशन के पास इंटरनेट की अनुमति नहीं है: न विज्ञापन, न ट्रैकिंग।</string>
+    <string name="set_default">डिफ़ॉल्ट बनाएं</string>
+    <string name="set_default_text">होम बटन से खुलता है</string>
+    <string name="later">बाद में</string>
+    <string name="default_later">यह बाद में सेटिंग में भी किया जा सकता है</string>
+    <string name="lock_title">दो बार टैप करके लॉक करें</string>
+    <string name="lock_text">Android केवल सुलभता सेवा को स्क्रीन लॉक करने देता है। वहां एक बार “Senpu” चालू करें।\n\nयह सेवा केवल स्क्रीन लॉक करती है और सूचनाएं खोलती है। यह आपकी स्क्रीन नहीं पढ़ सकती।\n\nअगर स्विच धूसर है, तो Senpu की ऐप्लिकेशन जानकारी खोलें, तीन बिंदुओं पर टैप करें और “प्रतिबंधित सेटिंग की अनुमति दें” चुनें।</string>
+    <string name="open_settings">सेटिंग खोलें</string>
+    <string name="notifications_fail">सूचनाएं नहीं खुल सकीं</string>
+    <string name="service_text">जेस्चर इस्तेमाल करने पर स्क्रीन लॉक करती है और सूचनाएं खोलती है। स्क्रीन की सामग्री नहीं पढ़ती।</string>
+    <string name="badge_service">Senpu: आइकॉन पर गिनती</string>
+    <string name="auth_text">पुष्टि करें कि यह आप हैं</string>
+    <string name="auth_missing">पहले फ़ोन पर स्क्रीन लॉक सेट करें</string>
+    <string name="grid">ग्रिड</string>
+    <string name="custom">अपनी पसंद का</string>
+    <string name="columns">कॉलम</string>
+    <string name="rows">पंक्तियां</string>
+    <string name="effect">पेज बदलने का इफ़ेक्ट</string>
+    <string name="loop">अंतहीन स्क्रोल</string>
+    <string name="loop_text">आखिरी पेज के बाद फिर पहला आता है</string>
+    <string name="lock_icons">आइकॉन स्थिर करें</string>
+    <string name="lock_icons_text">गलती से खिसकने से बचाता है</string>
+    <string name="search_bar">खोज बार</string>
+    <string name="dock_slots">डॉक में जगहें</string>
+    <string name="dock_labels">डॉक में नाम</string>
+    <string name="icons">आइकॉन</string>
+    <string name="icon_size">आइकॉन का आकार</string>
+    <string name="label_size">नाम का आकार</string>
+    <string name="icon_pack">आइकॉन पैक</string>
+    <string name="pack_none">कोई नहीं</string>
+    <string name="themed_icons">थीम वाले आइकॉन</string>
+    <string name="themed_icons_text">वॉलपेपर के रंगों में, अगर ऐप्लिकेशन में सुविधा हो</string>
+    <string name="label_color">नाम का रंग</string>
+    <string name="badges">अपठित की गिनती</string>
+    <string name="badges_text">आइकॉन पर सूचनाओं की संख्या</string>
+    <string name="badges_permission">सूचना की अनुमति चाहिए, देने के लिए टैप करें</string>
+    <string name="folder_preview">फ़ोल्डर की झलक</string>
+    <string name="blur">धुंधला बैकग्राउंड</string>
+    <string name="blur_text">फ़ोल्डर और ऐप्लिकेशन सूची के पीछे</string>
+    <string name="blur_missing">इस फ़ोन पर बंद है या उपलब्ध नहीं है। इसकी जगह बैकग्राउंड गहरा किया जाता है।</string>
+    <string name="drawer_style">शैली</string>
+    <string name="folder_loop">फ़ोल्डरों में अंतहीन स्क्रोल</string>
+    <string name="folder_loop_text">आखिरी फ़ोल्डर के बाद फिर पहला आता है</string>
+    <string name="hidden_lock">छिपे हुए ऐप्लिकेशन सुरक्षित करें</string>
+    <string name="hidden_lock_text">फ़िंगरप्रिंट या डिवाइस पिन से</string>
+    <string name="hidden_in_drawer">छिपे हुए “सभी ऐप्लिकेशन” में दिखाएं</string>
+    <string name="hidden_in_search">छिपे हुए खोज में दिखाएं</string>
+    <string name="gestures">जेस्चर</string>
+    <string name="swipe_up">ऊपर स्वाइप करना</string>
+    <string name="swipe_down">नीचे स्वाइप करना</string>
+    <string name="double_tap">दो बार टैप करना</string>
+    <string name="long_press">देर तक दबाना</string>
+    <string name="two_finger">दो उंगलियां ऊपर</string>
+    <string name="two_finger_text">छिपे हुए ऐप्लिकेशन खोलता है</string>
+    <string name="fan_text">नीचे के कोने से अंदर की ओर स्वाइप करें</string>
+    <string name="lock_permission">स्क्रीन लॉक की अनुमति</string>
+    <string name="lock_permission_text">बंद। दो बार टैप करके लॉक करने के लिए ज़रूरी</string>
+    <string name="change_wallpaper">वॉलपेपर बदलें</string>
+    <string name="change_wallpaper_text">अपनी तस्वीर चुनें और काटें</string>
+    <string name="wallpaper_scroll">वॉलपेपर साथ में स्क्रोल करें</string>
+    <string name="backup">बैकअप लें</string>
+    <string name="backup_text">लेआउट और सेटिंग फ़ाइल में सेव करें</string>
+    <string name="restore">वापस लाएं</string>
+    <string name="restore_text">बैकअप फ़ाइल से</string>
+    <string name="restore_warning">आपका मौजूदा लेआउट और सभी सेटिंग बदल दी जाएंगी।</string>
+    <string name="backup_done">बैकअप सेव हो गया</string>
+    <string name="backup_failed">बैकअप सेव नहीं हो सका</string>
+    <string name="restore_done">बैकअप वापस लाया गया</string>
+    <string name="restore_failed">यह फ़ाइल मान्य बैकअप नहीं है। कुछ नहीं बदला गया।</string>
+    <string name="language">भाषा</string>
+    <string name="about_text">वर्शन %1$s. इंटरनेट की अनुमति नहीं, विज्ञापन नहीं, ट्रैकिंग नहीं।</string>
+    <string name="original">मूल</string>
+    <string name="packs_missing">कोई आइकॉन पैक इंस्टॉल नहीं है। ADW, GO या Nova के पैक काम करते हैं।</string>
+    <string name="pack_broken">यह आइकॉन पैक पढ़ा नहीं जा सकता</string>
+    <string name="picture_failed">यह तस्वीर इस्तेमाल नहीं की जा सकती</string>
+    <string name="crop_fixed">स्थिर</string>
+    <string name="crop_wide">साथ में स्क्रोल</string>
+    <string name="other_picture">दूसरी तस्वीर</string>
+    <string name="apply">लागू करें</string>
+    <string name="wallpaper_done">वॉलपेपर लगाया गया</string>
+    <string name="pin_title">होम स्क्रीन पर जोड़ें?</string>
+    <string name="pin_text">%1$s “%2$s” जोड़ना चाहता है।</string>
+    <string name="add">जोड़ें</string>
+    <string name="new_folder">नया फ़ोल्डर</string>
+    <string name="folder_name">फ़ोल्डर का नाम</string>
+    <string name="pick_hint">कोई सुझाव चुनें या ऐप्लिकेशन पर टैप करें</string>
+    <string name="picked">%1$d चुने गए</string>
+    <string name="pick_two">कम से कम दो ऐप्लिकेशन चुनें</string>
+    <string name="page_full">पेज भरा हुआ था। फ़ोल्डर पेज %1$d पर है।</string>
+    <string name="search_apps">ऐप्लिकेशन खोजें</string>
+    <string name="t9_text">फ़ोन कीपैड से ऐप्लिकेशन खोजें</string>
+    <string name="dock">डॉक</string>
+    <string name="look">दिखावट</string>
+    <string name="look_text">गहरा, OLED काला, रंग</string>
+    <string name="home_text">ग्रिड, खोज बार, डॉक, स्थानांतरण</string>
+    <string name="clock_text">फ़ॉन्ट और मोटाई</string>
+    <string name="icons_text">आकार, आइकॉन पैक, गिनती</string>
+    <string name="apps_title">ऐप्लिकेशन और फ़ोल्डर</string>
+    <string name="apps_text">ऐप्लिकेशन सूची, फ़ोल्डर, छिपे हुए ऐप्लिकेशन</string>
+    <string name="gestures_text">स्वाइप, दो बार टैप, पंखा मेन्यू</string>
+    <string name="wallpaper_text">तस्वीर चुनना और स्क्रोल</string>
+    <string name="system_title">बैकअप और सिस्टम</string>
+    <string name="system_text">बैकअप, पुराने लॉन्चर पर वापसी</string>
+    <string name="theme">थीम</string>
+    <string name="oled">OLED काला</string>
+    <string name="oled_text">गहरी थीम में असली काला, बैटरी बचाता है</string>
+    <string name="dynamic_colors">डाइनैमिक रंग</string>
+    <string name="dynamic_colors_text">Android में चुने गए रंगों के अनुसार</string>
+    <string name="move">स्थानांतरण</string>
+    <string name="start_import">मेरा लेआउट लाएं</string>
+    <string name="import_title">मेरा लेआउट लाएं</string>
+    <string name="start_import_text">“%1$s” के ऐप्लिकेशन, फ़ोल्डर और पेज फिर से बनाता है</string>
+    <string name="start_clean">खाली से शुरू करें</string>
+    <string name="start_clean_text">साफ़ होम स्क्रीन, सब कुछ आप खुद जोड़ते हैं</string>
+    <string name="welcome_choice">इंटरनेट की अनुमति नहीं, विज्ञापन नहीं, ट्रैकिंग नहीं।\n\nआप कैसे शुरू करना चाहते हैं?</string>
+    <string name="fan_page_text">पसंदीदा, सक्रिय क्षेत्र, दूरी</string>
+    <string name="fan_favorites_left">बाएं पंखे के पसंदीदा</string>
+    <string name="fan_favorites_right">दाएं पंखे के पसंदीदा</string>
+    <string name="fan_favorites_none">अभी कुछ नहीं चुना गया</string>
+    <string name="fan_favorites_tap">टैप करके ऐप्लिकेशन चुनें</string>
+    <string name="fan_pick_text">%2$d में से %1$d चुने गए। संख्या पंखे में जगह बताती है।</string>
+    <string name="fan_full">पंखे में 9 ऐप्लिकेशन की जगह है</string>
+    <string name="fan_area">सक्रियण त्रिज्या</string>
+    <string name="fan_area_text">कोने से कितनी दूर तक जेस्चर शुरू हो सकता है</string>
+    <string name="fan_travel">स्वाइप की दूरी</string>
+    <string name="fan_travel_text">पंखा खुलने तक कितना स्वाइप करना है</string>
+    <string name="own_wallpaper">Senpu वॉलपेपर</string>
+    <string name="own_wallpaper_text">लोगो से मेल खाता गहरा भंवर</string>
+    <string name="import_from">किस लॉन्चर से?</string>
+    <string name="import_text">Senpu एक बार “%1$s” को पलटकर ऐप्लिकेशन, फ़ोल्डर और उनकी जगह याद रखता है। आपका मौजूदा लेआउट बदल जाएगा, जिसे बाद में पहले जैसा किया जा सकता है। Android विजेट नहीं ला सकता।\n\nसुलभता सेटिंग में “Senpu: स्थानांतरण” चालू करें। फिर Senpu के लौटने तक कुछ न छुएं। इसके बाद अनुमति अपने-आप बंद हो जाती है।\n\nअगर स्विच धूसर है, तो Senpu की ऐप्लिकेशन जानकारी खोलें, तीन बिंदुओं पर टैप करें और “प्रतिबंधित सेटिंग की अनुमति दें” चुनें।</string>
+    <string name="import_service">Senpu: स्थानांतरण</string>
+    <string name="import_service_text">ऐप्लिकेशन और फ़ोल्डर फिर से बनाने के लिए आपकी पुरानी होम स्क्रीन एक बार पढ़ता है। फिर अपने-आप बंद हो जाता है।</string>
+    <string name="import_running">लेआउट लाया जा रहा है, कुछ न छुएं</string>
+    <string name="import_done">स्थानांतरण पूरा हुआ</string>
+    <string name="import_done_text">लाए गए: %1$d ऐप्लिकेशन, %2$d फ़ोल्डर, %3$d पेज।\n\nज़रूरत हो तो विजेट फिर से जोड़ें।</string>
+    <string name="import_failed">स्थानांतरण नहीं हो सका</string>
+    <string name="import_failed_text">पुरानी होम स्क्रीन पढ़ी नहीं जा सकी। आपका लेआउट नहीं बदला।</string>
+    <string name="keep">रखें</string>
+    <string name="undo">पहले जैसा करें</string>
+    <string name="default_launcher">डिफ़ॉल्ट लॉन्चर</string>
+    <string name="switch_back">पुराने लॉन्चर पर लौटें</string>
+    <string name="switch_back_text">Android एक सूची दिखाएगा। वहां “%1$s” पर टैप करें।</string>
+    <string name="app_info_text">अनुमतियां और अनइंस्टॉल</string>
+    <string name="backup_title">बैकअप</string>
+    <string name="language_system">सिस्टम जैसा</string>
+    <string name="clock_look">फ़ॉन्ट बदलें</string>
+    <string name="clock_time">समय</string>
+    <string name="clock_date">तारीख</string>
+    <string name="font">फ़ॉन्ट</string>
+    <string name="font_weight">मोटाई</string>
+    <string name="font_note">हर फ़ॉन्ट हर मोटाई में नहीं होता। तब Android सबसे मिलता-जुलता लेता है।</string>
+    <string-array name="effects">
+        <item>क्लासिक</item>
+        <item>घन</item>
+        <item>ढेर</item>
+        <item>पहिया</item>
+        <item>एक्सट्रूज़न</item>
+        <item>पलट</item>
+        <item>संग्रह</item>
+        <item>कॉर्ड</item>
+        <item>सांप</item>
+        <item>बेलन</item>
+        <item>गोला</item>
+        <item>कोई भी</item>
+    </string-array>
+    <string-array name="label_colors">
+        <item>अपने-आप</item>
+        <item>काला</item>
+        <item>सफ़ेद</item>
+    </string-array>
+    <string-array name="drawer_styles">
+        <item>अक्षर के अनुसार</item>
+        <item>सादा ग्रिड</item>
+    </string-array>
+    <string-array name="wallpaper_modes">
+        <item>स्थिर</item>
+        <item>साथ में स्क्रोल</item>
+        <item>तस्वीर के अनुसार</item>
+    </string-array>
+    <string-array name="wallpaper_targets">
+        <item>होम स्क्रीन</item>
+        <item>लॉक स्क्रीन</item>
+        <item>दोनों</item>
+    </string-array>
+    <string-array name="topics">
+        <item>मीडिया</item>
+        <item>गेम</item>
+        <item>टूल</item>
+        <item>बातचीत</item>
+        <item>सोशल मीडिया</item>
+        <item>फ़ोटो और कैमरा</item>
+        <item>ऑफ़िस</item>
+        <item>खरीदारी</item>
+        <item>वित्त</item>
+        <item>नक्शे और यात्रा</item>
+        <item>समाचार और पढ़ना</item>
+        <item>सेहत</item>
+        <item>स्मार्ट होम</item>
+        <item>सीखना</item>
+    </string-array>
+    <string-array name="themes">
+        <item>सिस्टम जैसा</item>
+        <item>हल्का</item>
+        <item>गहरा</item>
+    </string-array>
+    <string-array name="clock_fonts">
+        <item>मानक</item>
+        <item>पतला</item>
+        <item>सेरिफ़</item>
+        <item>समान चौड़ाई</item>
+        <item>टाइपराइटर</item>
+        <item>अनौपचारिक</item>
+        <item>हस्तलिपि</item>
+    </string-array>
+    <string-array name="font_weights">
+        <item>बहुत पतला</item>
+        <item>हल्का</item>
+        <item>सामान्य</item>
+        <item>मध्यम</item>
+        <item>मोटा</item>
+        <item>बहुत मोटा</item>
+    </string-array>
+    <plurals name="badge_description">
+        <item quantity="one">%1$s, %2$d सूचना</item>
+        <item quantity="other">%1$s, %2$d सूचनाएं</item>
+    </plurals>
+    <plurals name="hidden_count">
+        <item quantity="one">%1$d ऐप्लिकेशन छिपा है</item>
+        <item quantity="other">%1$d ऐप्लिकेशन छिपे हैं</item>
+    </plurals>
+</resources>

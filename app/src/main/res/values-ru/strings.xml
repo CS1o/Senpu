@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_screen">Главный экран</string>
+    <string name="all_apps">Все приложения</string>
+    <string name="t9">Поиск T9</string>
+    <string name="search">Поиск</string>
+    <string name="search_hint">Поиск приложений и в сети</string>
+    <string name="search_web">Искать «%1$s» в интернете</string>
+    <string name="edit_home">Изменить главный экран</string>
+    <string name="menu">Меню</string>
+    <string name="lock_screen">Заблокировать экран</string>
+    <string name="notifications">Уведомления</string>
+    <string name="panel">Панель управления</string>
+    <string name="fan">Веерное меню</string>
+    <string name="hidden_apps">Скрытые приложения</string>
+    <string name="settings">Настройки</string>
+    <string name="no_action">Нет действия</string>
+    <string name="open_app">Открыть приложение</string>
+    <string name="folder">Папка</string>
+    <string name="folders">Папки</string>
+    <string name="clock">Часы</string>
+    <string name="app_missing">Приложение не найдено</string>
+    <string name="not_allowed">Android это не разрешает</string>
+    <string name="widget_missing">Виджет недоступен. Удалите его и добавьте снова.</string>
+    <string name="hidden_empty">Вы ещё не скрыли ни одного приложения</string>
+    <string name="hidden_done">Скрыто. Проведите вверх двумя пальцами, чтобы увидеть.</string>
+    <string name="remove">Убрать</string>
+    <string name="uninstall">Удалить приложение</string>
+    <string name="app_info">О приложении</string>
+    <string name="change_icon">Сменить значок</string>
+    <string name="hide">Скрыть</string>
+    <string name="unhide">Показать снова</string>
+    <string name="to_home">На главный экран</string>
+    <string name="added">Добавлено на главный экран</string>
+    <string name="dissolve">Расформировать</string>
+    <string name="resize">Изменить размер</string>
+    <string name="configure">Настроить</string>
+    <string name="pin_shortcut">Добавить как значок</string>
+    <string name="no_room">Здесь нет места</string>
+    <string name="close">Закрыть</string>
+    <string name="delete">Удалить</string>
+    <string name="done">Готово</string>
+    <string name="back">Назад</string>
+    <string name="manage">Выбрать приложения</string>
+    <string name="hide_apps">Скрыть приложения</string>
+    <string name="nothing_found">Приложения не найдены</string>
+    <string name="recent">Недавние</string>
+    <string name="favorites">Избранное</string>
+    <string name="tools">Инструменты</string>
+    <string name="apps">Приложения</string>
+    <string name="fan_empty">Сначала откройте несколько приложений</string>
+    <string name="fan_rotation">Поворот</string>
+    <string name="fan_brightness">Яркость</string>
+    <string name="fan_lock">Блокировка</string>
+    <string name="fan_torch">Свет</string>
+    <string name="torch">Фонарик</string>
+    <string name="rotation">Автоповорот</string>
+    <string name="auto_brightness">Автояркость</string>
+    <string name="brightness">Яркость</string>
+    <string name="camera">Камера</string>
+    <string name="alarm">Будильник</string>
+    <string name="no_torch">Фонарик не найден</string>
+    <string name="torch_busy">Камера сейчас занята</string>
+    <string name="allow_write">Сначала разрешите «Изменение системных настроек»</string>
+    <string name="launcher_settings">Лаунчер</string>
+    <string name="system_settings">Система</string>
+    <string name="on">Вкл.</string>
+    <string name="off">Выкл.</string>
+    <string name="add_apps">Выбор приложений</string>
+    <string name="sort">Сортировать</string>
+    <string name="rename">Переименовать</string>
+    <string name="sort_name">По имени</string>
+    <string name="sort_usage">По частоте</string>
+    <string name="widgets">Виджеты</string>
+    <string name="shortcuts">Ярлыки</string>
+    <string name="wallpaper">Обои</string>
+    <string name="effects">Эффекты</string>
+    <string name="system_widgets">Виджеты приложений</string>
+    <string name="app_shortcuts">Из приложений</string>
+    <string name="shortcuts_none">Ни одно приложение не предлагает ярлыки. Для этого лаунчер должен быть выбран по умолчанию.</string>
+    <string name="own_picture">Своё изображение</string>
+    <string name="system_wallpaper">Системные и живые</string>
+    <string name="make_main">Сделать главной страницей</string>
+    <string name="main_set">Теперь это ваша главная страница</string>
+    <string name="add_page">Добавить страницу</string>
+    <string name="delete_page">Удалить страницу</string>
+    <string name="delete_page_text">Всё с этой страницы исчезнет с главного экрана. Приложения останутся установленными.</string>
+    <string name="welcome_title">Добро пожаловать в Senpu</string>
+    <string name="welcome_text">Сделайте Senpu лаунчером по умолчанию, чтобы он открывался кнопкой «Домой». Это можно изменить в любой момент.\n\nУ приложения нет доступа в интернет: никакой рекламы и слежки.</string>
+    <string name="set_default">Сделать по умолчанию</string>
+    <string name="set_default_text">Открывается кнопкой «Домой»</string>
+    <string name="later">Позже</string>
+    <string name="default_later">Это можно сделать и позже в настройках</string>
+    <string name="lock_title">Блокировка двойным касанием</string>
+    <string name="lock_text">Android разрешает блокировать экран только службе специальных возможностей. Включите там «Senpu» один раз.\n\nСлужба только блокирует экран и открывает уведомления. Читать экран она не может.\n\nЕсли переключатель серый, откройте сведения о приложении Senpu, нажмите на три точки и выберите «Разрешить ограниченные настройки».</string>
+    <string name="open_settings">Открыть настройки</string>
+    <string name="notifications_fail">Не удалось открыть уведомления</string>
+    <string name="service_text">Блокирует экран и открывает уведомления, когда вы используете жест. Не читает содержимое экрана.</string>
+    <string name="badge_service">Senpu: счётчик на значке</string>
+    <string name="auth_text">Подтвердите, что это вы</string>
+    <string name="auth_missing">Сначала настройте блокировку экрана на телефоне</string>
+    <string name="grid">Сетка</string>
+    <string name="custom">Своя</string>
+    <string name="columns">Столбцы</string>
+    <string name="rows">Строки</string>
+    <string name="effect">Эффект перехода</string>
+    <string name="loop">Бесконечная прокрутка</string>
+    <string name="loop_text">После последней страницы снова идёт первая</string>
+    <string name="lock_icons">Закрепить значки</string>
+    <string name="lock_icons_text">Защищает от случайного перемещения</string>
+    <string name="search_bar">Строка поиска</string>
+    <string name="dock_slots">Места в доке</string>
+    <string name="dock_labels">Названия в доке</string>
+    <string name="icons">Значки</string>
+    <string name="icon_size">Размер значков</string>
+    <string name="label_size">Размер названий</string>
+    <string name="icon_pack">Набор значков</string>
+    <string name="pack_none">Нет</string>
+    <string name="themed_icons">Тематические значки</string>
+    <string name="themed_icons_text">В цветах обоев, если приложение поддерживает</string>
+    <string name="label_color">Цвет названий</string>
+    <string name="badges">Счётчик непрочитанного</string>
+    <string name="badges_text">Число уведомлений на значке</string>
+    <string name="badges_permission">Нужен доступ к уведомлениям, нажмите, чтобы разрешить</string>
+    <string name="folder_preview">Вид папки</string>
+    <string name="blur">Размытый фон</string>
+    <string name="blur_text">За папками и списком приложений</string>
+    <string name="blur_missing">Выключено или не поддерживается на этом телефоне. Вместо этого фон затемняется.</string>
+    <string name="drawer_style">Стиль</string>
+    <string name="folder_loop">Папки по кругу</string>
+    <string name="folder_loop_text">После последней папки снова идёт первая</string>
+    <string name="hidden_lock">Защитить скрытые приложения</string>
+    <string name="hidden_lock_text">Отпечатком пальца или PIN-кодом устройства</string>
+    <string name="hidden_in_drawer">Показывать скрытые в списке приложений</string>
+    <string name="hidden_in_search">Показывать скрытые в поиске</string>
+    <string name="gestures">Жесты</string>
+    <string name="swipe_up">Провести вверх</string>
+    <string name="swipe_down">Провести вниз</string>
+    <string name="double_tap">Двойное касание</string>
+    <string name="long_press">Долгое нажатие</string>
+    <string name="two_finger">Двумя пальцами вверх</string>
+    <string name="two_finger_text">Открывает скрытые приложения</string>
+    <string name="fan_text">Проведите внутрь из нижнего угла</string>
+    <string name="lock_permission">Разрешение на блокировку экрана</string>
+    <string name="lock_permission_text">Выкл. Нужно для блокировки двойным касанием</string>
+    <string name="change_wallpaper">Сменить обои</string>
+    <string name="change_wallpaper_text">Выбрать и обрезать своё изображение</string>
+    <string name="wallpaper_scroll">Прокручивать обои</string>
+    <string name="backup">Создать копию</string>
+    <string name="backup_text">Сохраняет раскладку и настройки в файл</string>
+    <string name="restore">Восстановить</string>
+    <string name="restore_text">Из файла копии</string>
+    <string name="restore_warning">Текущая раскладка и все настройки будут заменены.</string>
+    <string name="backup_done">Копия сохранена</string>
+    <string name="backup_failed">Не удалось сохранить копию</string>
+    <string name="restore_done">Копия восстановлена</string>
+    <string name="restore_failed">Этот файл не является правильной копией. Ничего не изменено.</string>
+    <string name="language">Язык</string>
+    <string name="about_text">Версия %1$s. Без доступа в интернет, без рекламы, без слежки.</string>
+    <string name="original">Исходный</string>
+    <string name="packs_missing">Наборы значков не установлены. Подходят наборы для ADW, GO и Nova.</string>
+    <string name="pack_broken">Не удалось прочитать этот набор значков</string>
+    <string name="picture_failed">Это изображение нельзя использовать</string>
+    <string name="crop_fixed">Неподвижно</string>
+    <string name="crop_wide">Прокручивается</string>
+    <string name="other_picture">Другое изображение</string>
+    <string name="apply">Применить</string>
+    <string name="wallpaper_done">Обои установлены</string>
+    <string name="pin_title">Добавить на главный экран?</string>
+    <string name="pin_text">%1$s хочет добавить «%2$s».</string>
+    <string name="add">Добавить</string>
+    <string name="new_folder">Новая папка</string>
+    <string name="folder_name">Название папки</string>
+    <string name="pick_hint">Выберите предложение или коснитесь приложений</string>
+    <string name="picked">Выбрано: %1$d</string>
+    <string name="pick_two">Выберите хотя бы два приложения</string>
+    <string name="page_full">Страница была заполнена. Папка на странице %1$d.</string>
+    <string name="search_apps">Поиск приложений</string>
+    <string name="t9_text">Поиск приложений с телефонной клавиатуры</string>
+    <string name="dock">Док</string>
+    <string name="look">Оформление</string>
+    <string name="look_text">Тёмная тема, чёрный OLED, цвета</string>
+    <string name="home_text">Сетка, поиск, док, перенос</string>
+    <string name="clock_text">Шрифт и толщина</string>
+    <string name="icons_text">Размер, набор значков, счётчик</string>
+    <string name="apps_title">Приложения и папки</string>
+    <string name="apps_text">Список приложений, папки, скрытые</string>
+    <string name="gestures_text">Свайпы, двойное касание, веерное меню</string>
+    <string name="wallpaper_text">Выбор изображения и прокрутка</string>
+    <string name="system_title">Копия и система</string>
+    <string name="system_text">Резервная копия, возврат к старому лаунчеру</string>
+    <string name="theme">Тема</string>
+    <string name="oled">Чёрный OLED</string>
+    <string name="oled_text">Настоящий чёрный в тёмной теме, экономит заряд</string>
+    <string name="dynamic_colors">Динамические цвета</string>
+    <string name="dynamic_colors_text">Повторяет выбор цвета в Android</string>
+    <string name="move">Перенос</string>
+    <string name="start_import">Перенести раскладку</string>
+    <string name="import_title">Перенести раскладку</string>
+    <string name="start_import_text">Воссоздаёт приложения, папки и страницы из «%1$s»</string>
+    <string name="start_clean">Начать с чистого листа</string>
+    <string name="start_clean_text">Чистый главный экран, всё добавляете сами</string>
+    <string name="welcome_choice">Без доступа в интернет, без рекламы, без слежки.\n\nКак хотите начать?</string>
+    <string name="fan_page_text">Избранное, область активации, длина жеста</string>
+    <string name="fan_favorites_left">Избранное в левом веере</string>
+    <string name="fan_favorites_right">Избранное в правом веере</string>
+    <string name="fan_favorites_none">Пока ничего не выбрано</string>
+    <string name="fan_favorites_tap">Нажмите и выберите приложения</string>
+    <string name="fan_pick_text">Выбрано %1$d из %2$d. Число — место в веере.</string>
+    <string name="fan_full">В веере помещается 9 приложений</string>
+    <string name="fan_area">Радиус активации</string>
+    <string name="fan_area_text">Как далеко от угла можно начинать жест</string>
+    <string name="fan_travel">Длина жеста</string>
+    <string name="fan_travel_text">Сколько нужно провести, чтобы веер открылся</string>
+    <string name="own_wallpaper">Обои Senpu</string>
+    <string name="own_wallpaper_text">Тёмный вихрь в стиле логотипа</string>
+    <string name="import_from">Из какого лаунчера?</string>
+    <string name="import_text">Senpu один раз пролистает «%1$s» и запомнит приложения, папки и их места. Текущая раскладка будет заменена, потом это можно отменить. Виджеты Android перенести не позволяет.\n\nВключите «Senpu: перенос» в настройках специальных возможностей. Затем ничего не трогайте, пока Senpu не вернётся. После этого доступ отключится сам.\n\nЕсли переключатель серый, откройте сведения о приложении Senpu, нажмите на три точки и выберите «Разрешить ограниченные настройки».</string>
+    <string name="import_service">Senpu: перенос</string>
+    <string name="import_service_text">Один раз читает старый главный экран, чтобы воссоздать приложения и папки. Затем отключается сам.</string>
+    <string name="import_running">Идёт перенос, ничего не трогайте</string>
+    <string name="import_done">Перенос завершён</string>
+    <string name="import_done_text">Перенесено: приложений %1$d, папок %2$d, страниц %3$d.\n\nВиджеты при необходимости добавьте заново.</string>
+    <string name="import_failed">Перенос не удался</string>
+    <string name="import_failed_text">Не удалось прочитать старый главный экран. Ваша раскладка не изменилась.</string>
+    <string name="keep">Оставить</string>
+    <string name="undo">Отменить</string>
+    <string name="default_launcher">Лаунчер по умолчанию</string>
+    <string name="switch_back">Вернуться к старому лаунчеру</string>
+    <string name="switch_back_text">Android покажет список. Выберите там «%1$s».</string>
+    <string name="app_info_text">Разрешения и удаление</string>
+    <string name="backup_title">Резервная копия</string>
+    <string name="language_system">Как в системе</string>
+    <string name="clock_look">Сменить шрифт</string>
+    <string name="clock_time">Время</string>
+    <string name="clock_date">Дата</string>
+    <string name="font">Шрифт</string>
+    <string name="font_weight">Толщина</string>
+    <string name="font_note">Не у каждого шрифта есть все варианты толщины. Android возьмёт ближайший.</string>
+    <string-array name="effects">
+        <item>Классика</item>
+        <item>Куб</item>
+        <item>Стопка</item>
+        <item>Колесо</item>
+        <item>Выдавливание</item>
+        <item>Переворот</item>
+        <item>Коллекция</item>
+        <item>Аккорд</item>
+        <item>Змейка</item>
+        <item>Цилиндр</item>
+        <item>Сфера</item>
+        <item>Случайно</item>
+    </string-array>
+    <string-array name="label_colors">
+        <item>Автоматически</item>
+        <item>Чёрный</item>
+        <item>Белый</item>
+    </string-array>
+    <string-array name="drawer_styles">
+        <item>По буквам</item>
+        <item>Простая сетка</item>
+    </string-array>
+    <string-array name="wallpaper_modes">
+        <item>Неподвижно</item>
+        <item>Прокручивается</item>
+        <item>По изображению</item>
+    </string-array>
+    <string-array name="wallpaper_targets">
+        <item>Главный экран</item>
+        <item>Экран блокировки</item>
+        <item>Оба</item>
+    </string-array>
+    <string-array name="topics">
+        <item>Медиа</item>
+        <item>Игры</item>
+        <item>Инструменты</item>
+        <item>Общение</item>
+        <item>Соцсети</item>
+        <item>Фото и камера</item>
+        <item>Офис</item>
+        <item>Покупки</item>
+        <item>Финансы</item>
+        <item>Карты и поездки</item>
+        <item>Новости и чтение</item>
+        <item>Здоровье</item>
+        <item>Умный дом</item>
+        <item>Обучение</item>
+    </string-array>
+    <string-array name="themes">
+        <item>Как в системе</item>
+        <item>Светлая</item>
+        <item>Тёмная</item>
+    </string-array>
+    <string-array name="clock_fonts">
+        <item>Стандартный</item>
+        <item>Узкий</item>
+        <item>С засечками</item>
+        <item>Моноширинный</item>
+        <item>Пишущая машинка</item>
+        <item>Свободный</item>
+        <item>Рукописный</item>
+    </string-array>
+    <string-array name="font_weights">
+        <item>Тонкий</item>
+        <item>Лёгкий</item>
+        <item>Обычный</item>
+        <item>Средний</item>
+        <item>Жирный</item>
+        <item>Очень жирный</item>
+    </string-array>
+    <plurals name="badge_description">
+        <item quantity="one">%1$s, %2$d уведомление</item>
+        <item quantity="few">%1$s, %2$d уведомления</item>
+        <item quantity="many">%1$s, %2$d уведомлений</item>
+        <item quantity="other">%1$s, %2$d уведомления</item>
+    </plurals>
+    <plurals name="hidden_count">
+        <item quantity="one">Скрыто %1$d приложение</item>
+        <item quantity="few">Скрыто %1$d приложения</item>
+        <item quantity="many">Скрыто %1$d приложений</item>
+        <item quantity="other">Скрыто %1$d приложения</item>
+    </plurals>
+</resources>

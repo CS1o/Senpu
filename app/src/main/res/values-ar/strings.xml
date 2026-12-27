@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_screen">الشاشة الرئيسية</string>
+    <string name="all_apps">كل التطبيقات</string>
+    <string name="t9">بحث T9</string>
+    <string name="search">بحث</string>
+    <string name="search_hint">البحث في التطبيقات والويب</string>
+    <string name="search_web">البحث عن «%1$s» في الويب</string>
+    <string name="edit_home">تعديل الشاشة الرئيسية</string>
+    <string name="menu">القائمة</string>
+    <string name="lock_screen">قفل الشاشة</string>
+    <string name="notifications">الإشعارات</string>
+    <string name="panel">لوحة التحكم</string>
+    <string name="fan">قائمة المروحة</string>
+    <string name="hidden_apps">التطبيقات المخفية</string>
+    <string name="settings">الإعدادات</string>
+    <string name="no_action">بدون إجراء</string>
+    <string name="open_app">فتح تطبيق</string>
+    <string name="folder">مجلد</string>
+    <string name="folders">المجلدات</string>
+    <string name="clock">الساعة</string>
+    <string name="app_missing">لم يتم العثور على التطبيق</string>
+    <string name="not_allowed">لا يسمح Android بذلك</string>
+    <string name="widget_missing">الأداة غير متاحة. أزِلها ثم أضِفها من جديد.</string>
+    <string name="hidden_empty">لم تُخفِ أي تطبيق بعد</string>
+    <string name="hidden_done">تم الإخفاء. مرّر لأعلى بإصبعين لرؤيته.</string>
+    <string name="remove">إزالة</string>
+    <string name="uninstall">إلغاء التثبيت</string>
+    <string name="app_info">معلومات التطبيق</string>
+    <string name="change_icon">تغيير الأيقونة</string>
+    <string name="hide">إخفاء</string>
+    <string name="unhide">إظهار من جديد</string>
+    <string name="to_home">إضافة إلى الشاشة الرئيسية</string>
+    <string name="added">أُضيف إلى الشاشة الرئيسية</string>
+    <string name="dissolve">تفكيك المجلد</string>
+    <string name="resize">تغيير الحجم</string>
+    <string name="configure">إعداد</string>
+    <string name="pin_shortcut">إضافة كأيقونة</string>
+    <string name="no_room">لا يوجد مكان هنا</string>
+    <string name="close">إغلاق</string>
+    <string name="delete">حذف</string>
+    <string name="done">تم</string>
+    <string name="back">رجوع</string>
+    <string name="manage">اختيار التطبيقات</string>
+    <string name="hide_apps">إخفاء التطبيقات</string>
+    <string name="nothing_found">لا يوجد تطبيق مطابق</string>
+    <string name="recent">الأخيرة</string>
+    <string name="favorites">المفضلة</string>
+    <string name="tools">الأدوات</string>
+    <string name="apps">التطبيقات</string>
+    <string name="fan_empty">افتح بعض التطبيقات أولًا</string>
+    <string name="fan_rotation">تدوير</string>
+    <string name="fan_brightness">السطوع</string>
+    <string name="fan_lock">قفل</string>
+    <string name="fan_torch">ضوء</string>
+    <string name="torch">المصباح</string>
+    <string name="rotation">تدوير تلقائي</string>
+    <string name="auto_brightness">سطوع تلقائي</string>
+    <string name="brightness">السطوع</string>
+    <string name="camera">الكاميرا</string>
+    <string name="alarm">المنبّه</string>
+    <string name="no_torch">لم يتم العثور على مصباح</string>
+    <string name="torch_busy">الكاميرا قيد الاستخدام الآن</string>
+    <string name="allow_write">اسمح أولًا بـ«تعديل إعدادات النظام»</string>
+    <string name="launcher_settings">المشغّل</string>
+    <string name="system_settings">النظام</string>
+    <string name="on">مفعّل</string>
+    <string name="off">متوقف</string>
+    <string name="add_apps">اختيار التطبيقات</string>
+    <string name="sort">ترتيب</string>
+    <string name="rename">إعادة التسمية</string>
+    <string name="sort_name">حسب الاسم</string>
+    <string name="sort_usage">حسب الاستخدام</string>
+    <string name="widgets">الأدوات المصغّرة</string>
+    <string name="shortcuts">الاختصارات</string>
+    <string name="wallpaper">الخلفية</string>
+    <string name="effects">التأثيرات</string>
+    <string name="system_widgets">أدوات التطبيقات</string>
+    <string name="app_shortcuts">من التطبيقات</string>
+    <string name="shortcuts_none">لا يقدّم أي من تطبيقاتك اختصارات. يجب أن يكون المشغّل هو الافتراضي لذلك.</string>
+    <string name="own_picture">صورة خاصة</string>
+    <string name="system_wallpaper">النظام والمتحركة</string>
+    <string name="make_main">تعيين كصفحة رئيسية</string>
+    <string name="main_set">هذه الآن صفحتك الرئيسية</string>
+    <string name="add_page">إضافة صفحة</string>
+    <string name="delete_page">حذف الصفحة</string>
+    <string name="delete_page_text">سيختفي كل ما في هذه الصفحة من الشاشة الرئيسية. تبقى التطبيقات مثبّتة.</string>
+    <string name="welcome_title">مرحبًا بك في Senpu</string>
+    <string name="welcome_text">اجعل Senpu المشغّل الافتراضي ليُفتح بزر الشاشة الرئيسية. يمكنك تغيير ذلك في أي وقت.\n\nليس للتطبيق إذن الإنترنت: لا إعلانات ولا تتبّع.</string>
+    <string name="set_default">تعيين كافتراضي</string>
+    <string name="set_default_text">يُفتح بزر الشاشة الرئيسية</string>
+    <string name="later">لاحقًا</string>
+    <string name="default_later">يمكنك فعل ذلك لاحقًا من الإعدادات</string>
+    <string name="lock_title">القفل بالنقر المزدوج</string>
+    <string name="lock_text">لا يسمح Android بقفل الشاشة إلا لخدمة إمكانية الوصول. فعّل «Senpu» هناك مرة واحدة.\n\nتقفل الخدمة الشاشة وتفتح الإشعارات فقط، ولا يمكنها قراءة شاشتك.\n\nإذا كان المفتاح رماديًا، فافتح معلومات تطبيق Senpu وانقر على النقاط الثلاث واختر «السماح بالإعدادات المحظورة».</string>
+    <string name="open_settings">فتح الإعدادات</string>
+    <string name="notifications_fail">تعذّر فتح الإشعارات</string>
+    <string name="service_text">تقفل الشاشة وتفتح الإشعارات عند استخدام الإيماءة. لا تقرأ محتوى الشاشة.</string>
+    <string name="badge_service">Senpu: عدّاد على الأيقونة</string>
+    <string name="auth_text">أكّد أنك أنت</string>
+    <string name="auth_missing">أعدّ أولًا قفل الشاشة على هاتفك</string>
+    <string name="grid">الشبكة</string>
+    <string name="custom">مخصّصة</string>
+    <string name="columns">الأعمدة</string>
+    <string name="rows">الصفوف</string>
+    <string name="effect">تأثير الانتقال</string>
+    <string name="loop">تمرير بلا نهاية</string>
+    <string name="loop_text">بعد الصفحة الأخيرة تعود الأولى</string>
+    <string name="lock_icons">تثبيت الأيقونات</string>
+    <string name="lock_icons_text">يمنع النقل غير المقصود</string>
+    <string name="search_bar">شريط البحث</string>
+    <string name="dock_slots">أماكن الشريط السفلي</string>
+    <string name="dock_labels">الأسماء في الشريط السفلي</string>
+    <string name="icons">الأيقونات</string>
+    <string name="icon_size">حجم الأيقونات</string>
+    <string name="label_size">حجم الأسماء</string>
+    <string name="icon_pack">حزمة الأيقونات</string>
+    <string name="pack_none">بدون</string>
+    <string name="themed_icons">أيقونات متناسقة</string>
+    <string name="themed_icons_text">بألوان الخلفية إذا كان التطبيق يدعم ذلك</string>
+    <string name="label_color">لون الأسماء</string>
+    <string name="badges">عدّاد غير المقروء</string>
+    <string name="badges_text">عدد الإشعارات على الأيقونة</string>
+    <string name="badges_permission">يتطلب الوصول إلى الإشعارات، انقر للسماح</string>
+    <string name="folder_preview">معاينة المجلد</string>
+    <string name="blur">خلفية ضبابية</string>
+    <string name="blur_text">خلف المجلدات وقائمة التطبيقات</string>
+    <string name="blur_missing">متوقفة أو غير مدعومة على هذا الهاتف. تُعتَّم الخلفية بدلًا من ذلك.</string>
+    <string name="drawer_style">النمط</string>
+    <string name="folder_loop">تنقّل بلا نهاية بين المجلدات</string>
+    <string name="folder_loop_text">بعد المجلد الأخير يعود الأول</string>
+    <string name="hidden_lock">حماية التطبيقات المخفية</string>
+    <string name="hidden_lock_text">ببصمة الإصبع أو رمز PIN للجهاز</string>
+    <string name="hidden_in_drawer">إظهار المخفية في «كل التطبيقات»</string>
+    <string name="hidden_in_search">إظهار المخفية في البحث</string>
+    <string name="gestures">الإيماءات</string>
+    <string name="swipe_up">التمرير لأعلى</string>
+    <string name="swipe_down">التمرير لأسفل</string>
+    <string name="double_tap">النقر المزدوج</string>
+    <string name="long_press">الضغط المطوّل</string>
+    <string name="two_finger">إصبعان لأعلى</string>
+    <string name="two_finger_text">يفتح التطبيقات المخفية</string>
+    <string name="fan_text">مرّر إلى الداخل من زاوية سفلية</string>
+    <string name="lock_permission">إذن قفل الشاشة</string>
+    <string name="lock_permission_text">متوقف. مطلوب للقفل بالنقر المزدوج</string>
+    <string name="change_wallpaper">تغيير الخلفية</string>
+    <string name="change_wallpaper_text">اختيار صورتك وقصّها</string>
+    <string name="wallpaper_scroll">تحريك الخلفية</string>
+    <string name="backup">نسخ احتياطي</string>
+    <string name="backup_text">حفظ التنسيق والإعدادات في ملف</string>
+    <string name="restore">استعادة</string>
+    <string name="restore_text">من ملف نسخة احتياطية</string>
+    <string name="restore_warning">سيتم استبدال تنسيقك الحالي وكل الإعدادات.</string>
+    <string name="backup_done">تم حفظ النسخة</string>
+    <string name="backup_failed">تعذّر حفظ النسخة</string>
+    <string name="restore_done">تمت استعادة النسخة</string>
+    <string name="restore_failed">هذا الملف ليس نسخة صالحة. لم يتغيّر شيء.</string>
+    <string name="language">اللغة</string>
+    <string name="about_text">الإصدار %1$s. بلا إنترنت، بلا إعلانات، بلا تتبّع.</string>
+    <string name="original">الأصلية</string>
+    <string name="packs_missing">لا توجد حزمة أيقونات مثبّتة. تعمل حزم ADW وGO وNova.</string>
+    <string name="pack_broken">تعذّرت قراءة حزمة الأيقونات هذه</string>
+    <string name="picture_failed">لا يمكن استخدام هذه الصورة</string>
+    <string name="crop_fixed">ثابتة</string>
+    <string name="crop_wide">تتحرك مع التمرير</string>
+    <string name="other_picture">صورة أخرى</string>
+    <string name="apply">تطبيق</string>
+    <string name="wallpaper_done">تم تعيين الخلفية</string>
+    <string name="pin_title">إضافة إلى الشاشة الرئيسية؟</string>
+    <string name="pin_text">يريد %1$s إضافة «%2$s».</string>
+    <string name="add">إضافة</string>
+    <string name="new_folder">مجلد جديد</string>
+    <string name="folder_name">اسم المجلد</string>
+    <string name="pick_hint">اختر اقتراحًا أو انقر على التطبيقات</string>
+    <string name="picked">تم تحديد %1$d</string>
+    <string name="pick_two">اختر تطبيقين على الأقل</string>
+    <string name="page_full">كانت الصفحة ممتلئة. المجلد في الصفحة %1$d.</string>
+    <string name="search_apps">البحث عن تطبيقات</string>
+    <string name="t9_text">العثور على التطبيقات بلوحة مفاتيح الهاتف</string>
+    <string name="dock">الشريط السفلي</string>
+    <string name="look">المظهر</string>
+    <string name="look_text">داكن، أسود OLED، الألوان</string>
+    <string name="home_text">الشبكة، البحث، الشريط السفلي، النقل</string>
+    <string name="clock_text">الخط والسماكة</string>
+    <string name="icons_text">الحجم، حزمة الأيقونات، العدّاد</string>
+    <string name="apps_title">التطبيقات والمجلدات</string>
+    <string name="apps_text">قائمة التطبيقات، المجلدات، المخفية</string>
+    <string name="gestures_text">التمرير، النقر المزدوج، قائمة المروحة</string>
+    <string name="wallpaper_text">اختيار الصورة والتحريك</string>
+    <string name="system_title">النسخ الاحتياطي والنظام</string>
+    <string name="system_text">نسخ احتياطي، العودة إلى المشغّل القديم</string>
+    <string name="theme">التصميم</string>
+    <string name="oled">أسود OLED</string>
+    <string name="oled_text">أسود حقيقي في التصميم الداكن، يوفّر الطاقة</string>
+    <string name="dynamic_colors">ألوان ديناميكية</string>
+    <string name="dynamic_colors_text">تتبع اختيار الألوان في Android</string>
+    <string name="move">النقل</string>
+    <string name="start_import">نقل تنسيقي</string>
+    <string name="import_title">نقل تنسيقي</string>
+    <string name="start_import_text">يعيد بناء التطبيقات والمجلدات والصفحات من «%1$s»</string>
+    <string name="start_clean">البدء من جديد</string>
+    <string name="start_clean_text">شاشة رئيسية مرتّبة، تضيف كل شيء بنفسك</string>
+    <string name="welcome_choice">بلا إنترنت، بلا إعلانات، بلا تتبّع.\n\nكيف تريد أن تبدأ؟</string>
+    <string name="fan_page_text">المفضلة ومنطقة التفعيل والمسافة</string>
+    <string name="fan_favorites_left">مفضلة المروحة اليسرى</string>
+    <string name="fan_favorites_right">مفضلة المروحة اليمنى</string>
+    <string name="fan_favorites_none">لم يتم اختيار شيء بعد</string>
+    <string name="fan_favorites_tap">انقر واختر التطبيقات</string>
+    <string name="fan_pick_text">تم اختيار %1$d من %2$d. الرقم هو المكان في المروحة.</string>
+    <string name="fan_full">تتسع المروحة لـ 9 تطبيقات</string>
+    <string name="fan_area">نصف قطر التفعيل</string>
+    <string name="fan_area_text">المسافة من الزاوية التي يمكن أن تبدأ فيها الإيماءة</string>
+    <string name="fan_travel">مسافة السحب</string>
+    <string name="fan_travel_text">المسافة التي يجب سحبها حتى تُفتح المروحة</string>
+    <string name="own_wallpaper">خلفية Senpu</string>
+    <string name="own_wallpaper_text">دوامة داكنة تناسب الشعار</string>
+    <string name="import_from">من أي مشغّل؟</string>
+    <string name="import_text">يتصفّح Senpu «%1$s» مرة واحدة ويسجّل التطبيقات والمجلدات وأماكنها. سيُستبدل تنسيقك الحالي ويمكنك التراجع بعدها. لا يستطيع Android نقل الأدوات المصغّرة.\n\nفعّل «Senpu: النقل» في إعدادات إمكانية الوصول، ثم لا تلمس شيئًا حتى يعود Senpu. يتوقف الوصول بعد ذلك تلقائيًا.\n\nإذا كان المفتاح رماديًا، فافتح معلومات تطبيق Senpu وانقر على النقاط الثلاث واختر «السماح بالإعدادات المحظورة».</string>
+    <string name="import_service">Senpu: النقل</string>
+    <string name="import_service_text">يقرأ شاشتك الرئيسية القديمة مرة واحدة لإعادة بناء التطبيقات والمجلدات، ثم يتوقف تلقائيًا.</string>
+    <string name="import_running">جارٍ نقل التنسيق، لا تلمس الشاشة</string>
+    <string name="import_done">اكتمل النقل</string>
+    <string name="import_done_text">تم نقل: التطبيقات %1$d، المجلدات %2$d، الصفحات %3$d.\n\nأضِف الأدوات المصغّرة من جديد عند الحاجة.</string>
+    <string name="import_failed">فشل النقل</string>
+    <string name="import_failed_text">تعذّرت قراءة الشاشة الرئيسية القديمة. لم يتغيّر تنسيقك.</string>
+    <string name="keep">احتفاظ</string>
+    <string name="undo">تراجع</string>
+    <string name="default_launcher">المشغّل الافتراضي</string>
+    <string name="switch_back">العودة إلى المشغّل القديم</string>
+    <string name="switch_back_text">سيعرض Android قائمة. انقر فيها على «%1$s».</string>
+    <string name="app_info_text">الأذونات وإلغاء التثبيت</string>
+    <string name="backup_title">النسخ الاحتياطي</string>
+    <string name="language_system">مثل النظام</string>
+    <string name="clock_look">تغيير الخط</string>
+    <string name="clock_time">الوقت</string>
+    <string name="clock_date">التاريخ</string>
+    <string name="font">الخط</string>
+    <string name="font_weight">السماكة</string>
+    <string name="font_note">لا يتوفر كل خط بكل السماكات. يستخدم Android الأقرب عندها.</string>
+    <string-array name="effects">
+        <item>كلاسيكي</item>
+        <item>مكعب</item>
+        <item>كومة</item>
+        <item>عجلة</item>
+        <item>بثق</item>
+        <item>قلب</item>
+        <item>مجموعة</item>
+        <item>وتر</item>
+        <item>أفعى</item>
+        <item>أسطوانة</item>
+        <item>كرة</item>
+        <item>عشوائي</item>
+    </string-array>
+    <string-array name="label_colors">
+        <item>تلقائي</item>
+        <item>أسود</item>
+        <item>أبيض</item>
+    </string-array>
+    <string-array name="drawer_styles">
+        <item>حسب الحرف</item>
+        <item>شبكة بسيطة</item>
+    </string-array>
+    <string-array name="wallpaper_modes">
+        <item>ثابتة</item>
+        <item>تتحرك مع التمرير</item>
+        <item>حسب الصورة</item>
+    </string-array>
+    <string-array name="wallpaper_targets">
+        <item>الشاشة الرئيسية</item>
+        <item>شاشة القفل</item>
+        <item>كلتاهما</item>
+    </string-array>
+    <string-array name="topics">
+        <item>الوسائط</item>
+        <item>الألعاب</item>
+        <item>الأدوات</item>
+        <item>التواصل</item>
+        <item>الشبكات الاجتماعية</item>
+        <item>الصور والكاميرا</item>
+        <item>المكتب</item>
+        <item>التسوّق</item>
+        <item>المالية</item>
+        <item>الخرائط والسفر</item>
+        <item>الأخبار والقراءة</item>
+        <item>الصحة</item>
+        <item>المنزل الذكي</item>
+        <item>التعلّم</item>
+    </string-array>
+    <string-array name="themes">
+        <item>مثل النظام</item>
+        <item>فاتح</item>
+        <item>داكن</item>
+    </string-array>
+    <string-array name="clock_fonts">
+        <item>قياسي</item>
+        <item>ضيّق</item>
+        <item>مذيّل</item>
+        <item>ثابت العرض</item>
+        <item>آلة كاتبة</item>
+        <item>عفوي</item>
+        <item>خط اليد</item>
+    </string-array>
+    <string-array name="font_weights">
+        <item>رفيع</item>
+        <item>خفيف</item>
+        <item>عادي</item>
+        <item>متوسط</item>
+        <item>عريض</item>
+        <item>عريض جدًا</item>
+    </string-array>
+    <plurals name="badge_description">
+        <item quantity="zero">%1$s، %2$d إشعار</item>
+        <item quantity="one">%1$s، إشعار واحد (%2$d)</item>
+        <item quantity="two">%1$s، إشعاران (%2$d)</item>
+        <item quantity="few">%1$s، %2$d إشعارات</item>
+        <item quantity="many">%1$s، %2$d إشعارًا</item>
+        <item quantity="other">%1$s، %2$d إشعار</item>
+    </plurals>
+    <plurals name="hidden_count">
+        <item quantity="zero">%1$d تطبيق مخفي</item>
+        <item quantity="one">تطبيق واحد مخفي (%1$d)</item>
+        <item quantity="two">تطبيقان مخفيان (%1$d)</item>
+        <item quantity="few">%1$d تطبيقات مخفية</item>
+        <item quantity="many">%1$d تطبيقًا مخفيًا</item>
+        <item quantity="other">%1$d تطبيق مخفي</item>
+    </plurals>
+</resources>

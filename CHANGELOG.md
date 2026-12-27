@@ -1,0 +1,43 @@
+# Changelog
+
+The app is called Senpu since 1.5. The versions before that were private test versions.
+
+## 1.5 (2026-12-27)
+
+- New name, logo and colors. The app has a new package name, so it installs next to the old one. Save your layout in the old app, restore it in Senpu
+- Fan menu: favorites replace the most used apps, chosen separately for the left and the right fan
+- Fan menu: swipe towards the corner to close it, the fan follows your finger
+- Fan menu: adjustable start area and swipe distance
+- Fan menu: sits above the system's gesture strip even when the gesture bar is hidden
+- Folders: with the apps at the top, swiping up again closes the folder
+- Own wallpaper to match the logo
+
+## 1.4
+
+- Folder position applies to all folders, optional endless switching between folders
+- App picker shows the apps of the folder first, selected apps are highlighted
+- Clock uses the full width
+- Moving in never replaces an app in the dock
+- True black works together with blur
+- Dialogs close when you tap outside
+
+## 1.3
+
+- Search field in the app list, T9 is optional
+- Light, dark and true black, optional wallpaper colors
+- Fonts and weights for the clock
+- 16 languages
+- Moving in from another home screen
+- Visible edges when dragging to another page, empty pages stay
+
+## 1.2
+
+- New folders with a name, suggestions by topic and an app picker
+
+## 1.1
+
+- Fixes from the first test run
+
+## 1.0
+
+- First version

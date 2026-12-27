@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_screen">主屏幕</string>
+    <string name="all_apps">所有应用</string>
+    <string name="t9">T9 搜索</string>
+    <string name="search">搜索</string>
+    <string name="search_hint">搜索应用和网页</string>
+    <string name="search_web">在网上搜索“%1$s”</string>
+    <string name="edit_home">编辑主屏幕</string>
+    <string name="menu">菜单</string>
+    <string name="lock_screen">锁定屏幕</string>
+    <string name="notifications">通知</string>
+    <string name="panel">控制面板</string>
+    <string name="fan">扇形菜单</string>
+    <string name="hidden_apps">隐藏的应用</string>
+    <string name="settings">设置</string>
+    <string name="no_action">无操作</string>
+    <string name="open_app">打开应用</string>
+    <string name="folder">文件夹</string>
+    <string name="folders">文件夹</string>
+    <string name="clock">时钟</string>
+    <string name="app_missing">找不到应用</string>
+    <string name="not_allowed">Android 不允许此操作</string>
+    <string name="widget_missing">小部件不可用。请移除后重新添加。</string>
+    <string name="hidden_empty">你还没有隐藏任何应用</string>
+    <string name="hidden_done">已隐藏。用两根手指上滑即可查看。</string>
+    <string name="remove">移除</string>
+    <string name="uninstall">卸载</string>
+    <string name="app_info">应用信息</string>
+    <string name="change_icon">更换图标</string>
+    <string name="hide">隐藏</string>
+    <string name="unhide">重新显示</string>
+    <string name="to_home">添加到主屏幕</string>
+    <string name="added">已添加到主屏幕</string>
+    <string name="dissolve">解散文件夹</string>
+    <string name="resize">调整大小</string>
+    <string name="configure">配置</string>
+    <string name="pin_shortcut">添加为图标</string>
+    <string name="no_room">这里没有空间</string>
+    <string name="close">关闭</string>
+    <string name="delete">删除</string>
+    <string name="done">完成</string>
+    <string name="back">返回</string>
+    <string name="manage">选择应用</string>
+    <string name="hide_apps">隐藏应用</string>
+    <string name="nothing_found">没有匹配的应用</string>
+    <string name="recent">最近</string>
+    <string name="favorites">收藏</string>
+    <string name="tools">工具</string>
+    <string name="apps">应用</string>
+    <string name="fan_empty">请先打开几个应用</string>
+    <string name="fan_rotation">旋转</string>
+    <string name="fan_brightness">亮度</string>
+    <string name="fan_lock">锁定</string>
+    <string name="fan_torch">灯光</string>
+    <string name="torch">手电筒</string>
+    <string name="rotation">自动旋转</string>
+    <string name="auto_brightness">自动亮度</string>
+    <string name="brightness">亮度</string>
+    <string name="camera">相机</string>
+    <string name="alarm">闹钟</string>
+    <string name="no_torch">找不到手电筒</string>
+    <string name="torch_busy">相机正在使用中</string>
+    <string name="allow_write">请先允许“修改系统设置”</string>
+    <string name="launcher_settings">启动器</string>
+    <string name="system_settings">系统</string>
+    <string name="on">开</string>
+    <string name="off">关</string>
+    <string name="add_apps">选择应用</string>
+    <string name="sort">排序</string>
+    <string name="rename">重命名</string>
+    <string name="sort_name">按名称</string>
+    <string name="sort_usage">按使用频率</string>
+    <string name="widgets">小部件</string>
+    <string name="shortcuts">快捷方式</string>
+    <string name="wallpaper">壁纸</string>
+    <string name="effects">效果</string>
+    <string name="system_widgets">应用小部件</string>
+    <string name="app_shortcuts">来自应用</string>
+    <string name="shortcuts_none">你的应用都不提供快捷方式。启动器必须设为默认才能使用。</string>
+    <string name="own_picture">自己的图片</string>
+    <string name="system_wallpaper">系统和动态</string>
+    <string name="make_main">设为主页面</string>
+    <string name="main_set">现在这是你的主页面</string>
+    <string name="add_page">添加页面</string>
+    <string name="delete_page">删除页面</string>
+    <string name="delete_page_text">此页面上的所有内容都会从主屏幕消失。应用仍会保留。</string>
+    <string name="welcome_title">欢迎使用 Senpu</string>
+    <string name="welcome_text">将 Senpu 设为默认，即可通过主屏幕键打开。你可以随时更改。\n\n本应用没有联网权限：无广告，无跟踪。</string>
+    <string name="set_default">设为默认</string>
+    <string name="set_default_text">通过主屏幕键打开</string>
+    <string name="later">稍后</string>
+    <string name="default_later">以后也可以在设置中进行</string>
+    <string name="lock_title">双击锁屏</string>
+    <string name="lock_text">Android 只允许无障碍服务锁定屏幕。请在那里开启一次“Senpu”。\n\n该服务只会锁定屏幕和打开通知，无法读取你的屏幕。\n\n如果开关为灰色，请打开 Senpu 的应用信息，点按三个点，然后选择“允许受限制的设置”。</string>
+    <string name="open_settings">打开设置</string>
+    <string name="notifications_fail">无法打开通知</string>
+    <string name="service_text">在你使用手势时锁定屏幕并打开通知。不读取屏幕内容。</string>
+    <string name="badge_service">Senpu：图标计数</string>
+    <string name="auth_text">请确认是你本人</string>
+    <string name="auth_missing">请先在手机上设置屏幕锁定</string>
+    <string name="grid">网格</string>
+    <string name="custom">自定义</string>
+    <string name="columns">列</string>
+    <string name="rows">行</string>
+    <string name="effect">切换效果</string>
+    <string name="loop">无限滚动</string>
+    <string name="loop_text">最后一页之后回到第一页</string>
+    <string name="lock_icons">固定图标</string>
+    <string name="lock_icons_text">防止误移动</string>
+    <string name="search_bar">搜索栏</string>
+    <string name="dock_slots">底栏位置数</string>
+    <string name="dock_labels">底栏显示名称</string>
+    <string name="icons">图标</string>
+    <string name="icon_size">图标大小</string>
+    <string name="label_size">名称大小</string>
+    <string name="icon_pack">图标包</string>
+    <string name="pack_none">无</string>
+    <string name="themed_icons">主题图标</string>
+    <string name="themed_icons_text">应用支持时使用壁纸颜色</string>
+    <string name="label_color">名称颜色</string>
+    <string name="badges">未读计数</string>
+    <string name="badges_text">在图标上显示通知数量</string>
+    <string name="badges_permission">需要通知访问权限，点按以允许</string>
+    <string name="folder_preview">文件夹预览</string>
+    <string name="blur">模糊背景</string>
+    <string name="blur_text">文件夹和应用列表后面</string>
+    <string name="blur_missing">此手机已关闭或不支持。将改为调暗背景。</string>
+    <string name="drawer_style">样式</string>
+    <string name="folder_loop">文件夹循环切换</string>
+    <string name="folder_loop_text">最后一个文件夹之后回到第一个</string>
+    <string name="hidden_lock">保护隐藏的应用</string>
+    <string name="hidden_lock_text">使用指纹或设备 PIN 码</string>
+    <string name="hidden_in_drawer">在“所有应用”中显示隐藏的应用</string>
+    <string name="hidden_in_search">在搜索中显示隐藏的应用</string>
+    <string name="gestures">手势</string>
+    <string name="swipe_up">上滑</string>
+    <string name="swipe_down">下滑</string>
+    <string name="double_tap">双击</string>
+    <string name="long_press">长按</string>
+    <string name="two_finger">双指上滑</string>
+    <string name="two_finger_text">打开隐藏的应用</string>
+    <string name="fan_text">从底部角落向内滑动</string>
+    <string name="lock_permission">锁屏权限</string>
+    <string name="lock_permission_text">关。双击锁屏需要此权限</string>
+    <string name="change_wallpaper">更换壁纸</string>
+    <string name="change_wallpaper_text">选择并裁剪自己的图片</string>
+    <string name="wallpaper_scroll">壁纸滚动</string>
+    <string name="backup">备份</string>
+    <string name="backup_text">将布局和设置保存到文件</string>
+    <string name="restore">恢复</string>
+    <string name="restore_text">从备份文件</string>
+    <string name="restore_warning">你当前的布局和所有设置将被替换。</string>
+    <string name="backup_done">备份已保存</string>
+    <string name="backup_failed">无法保存备份</string>
+    <string name="restore_done">备份已恢复</string>
+    <string name="restore_failed">此文件不是有效的备份。未做任何更改。</string>
+    <string name="language">语言</string>
+    <string name="about_text">版本 %1$s。无联网权限，无广告，无跟踪。</string>
+    <string name="original">原始</string>
+    <string name="packs_missing">未安装图标包。支持 ADW、GO 或 Nova 的图标包。</string>
+    <string name="pack_broken">无法读取此图标包</string>
+    <string name="picture_failed">无法使用此图片</string>
+    <string name="crop_fixed">固定</string>
+    <string name="crop_wide">随页面滚动</string>
+    <string name="other_picture">其他图片</string>
+    <string name="apply">应用</string>
+    <string name="wallpaper_done">壁纸已设置</string>
+    <string name="pin_title">添加到主屏幕？</string>
+    <string name="pin_text">%1$s 想要添加“%2$s”。</string>
+    <string name="add">添加</string>
+    <string name="new_folder">新建文件夹</string>
+    <string name="folder_name">文件夹名称</string>
+    <string name="pick_hint">选择建议或点按应用</string>
+    <string name="picked">已选择 %1$d 个</string>
+    <string name="pick_two">请至少选择两个应用</string>
+    <string name="page_full">页面已满。文件夹在第 %1$d 页。</string>
+    <string name="search_apps">搜索应用</string>
+    <string name="t9_text">用电话键盘查找应用</string>
+    <string name="dock">底栏</string>
+    <string name="look">外观</string>
+    <string name="look_text">深色、OLED 纯黑、颜色</string>
+    <string name="home_text">网格、搜索栏、底栏、迁移</string>
+    <string name="clock_text">字体和粗细</string>
+    <string name="icons_text">大小、图标包、计数</string>
+    <string name="apps_title">应用和文件夹</string>
+    <string name="apps_text">应用列表、文件夹、隐藏的应用</string>
+    <string name="gestures_text">滑动、双击、扇形菜单</string>
+    <string name="wallpaper_text">选择图片和滚动</string>
+    <string name="system_title">备份与系统</string>
+    <string name="system_text">备份，返回旧启动器</string>
+    <string name="theme">主题</string>
+    <string name="oled">OLED 纯黑</string>
+    <string name="oled_text">深色主题使用纯黑，更省电</string>
+    <string name="dynamic_colors">动态配色</string>
+    <string name="dynamic_colors_text">跟随 Android 的配色选择</string>
+    <string name="move">迁移</string>
+    <string name="start_import">沿用我的布局</string>
+    <string name="import_title">沿用我的布局</string>
+    <string name="start_import_text">重建“%1$s”中的应用、文件夹和页面</string>
+    <string name="start_clean">从零开始</string>
+    <string name="start_clean_text">整洁的主屏幕，一切由你添加</string>
+    <string name="welcome_choice">无联网权限，无广告，无跟踪。\n\n你想如何开始？</string>
+    <string name="fan_page_text">收藏、触发范围、距离</string>
+    <string name="fan_favorites_left">左侧扇形的收藏</string>
+    <string name="fan_favorites_right">右侧扇形的收藏</string>
+    <string name="fan_favorites_none">尚未选择</string>
+    <string name="fan_favorites_tap">点按并选择应用</string>
+    <string name="fan_pick_text">已选 %1$d 个，共 %2$d 个。数字是在扇形中的位置。</string>
+    <string name="fan_full">扇形最多可放 9 个应用</string>
+    <string name="fan_area">触发半径</string>
+    <string name="fan_area_text">手势可以从离角落多远处开始</string>
+    <string name="fan_travel">滑动距离</string>
+    <string name="fan_travel_text">滑动多远后扇形打开</string>
+    <string name="own_wallpaper">Senpu 壁纸</string>
+    <string name="own_wallpaper_text">与标志相配的深色旋风</string>
+    <string name="import_from">从哪个启动器迁移？</string>
+    <string name="import_text">Senpu 会翻看一遍“%1$s”，记下应用、文件夹和位置。你当前的布局会被替换，之后可以撤消。Android 无法迁移小部件。\n\n请在无障碍设置中开启“Senpu：迁移”。之后在 Senpu 返回之前不要触碰屏幕。完成后权限会自动关闭。\n\n如果开关为灰色，请打开 Senpu 的应用信息，点按三个点，然后选择“允许受限制的设置”。</string>
+    <string name="import_service">Senpu：迁移</string>
+    <string name="import_service_text">读取一次旧主屏幕以重建应用和文件夹，之后自动关闭。</string>
+    <string name="import_running">正在迁移布局，请勿触碰</string>
+    <string name="import_done">迁移完成</string>
+    <string name="import_done_text">已沿用：%1$d 个应用，%2$d 个文件夹，%3$d 个页面。\n\n如有需要，请重新添加小部件。</string>
+    <string name="import_failed">迁移失败</string>
+    <string name="import_failed_text">无法读取旧主屏幕。你的布局没有变化。</string>
+    <string name="keep">保留</string>
+    <string name="undo">撤消</string>
+    <string name="default_launcher">默认启动器</string>
+    <string name="switch_back">返回旧启动器</string>
+    <string name="switch_back_text">Android 接下来会显示列表。请点按“%1$s”。</string>
+    <string name="app_info_text">权限和卸载</string>
+    <string name="backup_title">备份</string>
+    <string name="language_system">跟随系统</string>
+    <string name="clock_look">更换字体</string>
+    <string name="clock_time">时间</string>
+    <string name="clock_date">日期</string>
+    <string name="font">字体</string>
+    <string name="font_weight">粗细</string>
+    <string name="font_note">并非每种字体都有所有粗细。Android 会使用最接近的。</string>
+    <string-array name="effects">
+        <item>经典</item>
+        <item>立方体</item>
+        <item>堆叠</item>
+        <item>转轮</item>
+        <item>挤压</item>
+        <item>翻转</item>
+        <item>合集</item>
+        <item>和弦</item>
+        <item>蛇形</item>
+        <item>圆柱</item>
+        <item>球体</item>
+        <item>随机</item>
+    </string-array>
+    <string-array name="label_colors">
+        <item>自动</item>
+        <item>黑色</item>
+        <item>白色</item>
+    </string-array>
+    <string-array name="drawer_styles">
+        <item>按字母</item>
+        <item>简单网格</item>
+    </string-array>
+    <string-array name="wallpaper_modes">
+        <item>固定</item>
+        <item>随页面滚动</item>
+        <item>取决于图片</item>
+    </string-array>
+    <string-array name="wallpaper_targets">
+        <item>主屏幕</item>
+        <item>锁定屏幕</item>
+        <item>两者</item>
+    </string-array>
+    <string-array name="topics">
+        <item>媒体</item>
+        <item>游戏</item>
+        <item>工具</item>
+        <item>通讯</item>
+        <item>社交媒体</item>
+        <item>照片和相机</item>
+        <item>办公</item>
+        <item>购物</item>
+        <item>财务</item>
+        <item>地图和旅行</item>
+        <item>新闻和阅读</item>
+        <item>健康</item>
+        <item>智能家居</item>
+        <item>学习</item>
+    </string-array>
+    <string-array name="themes">
+        <item>跟随系统</item>
+        <item>浅色</item>
+        <item>深色</item>
+    </string-array>
+    <string-array name="clock_fonts">
+        <item>标准</item>
+        <item>窄体</item>
+        <item>衬线</item>
+        <item>等宽</item>
+        <item>打字机</item>
+        <item>休闲</item>
+        <item>手写</item>
+    </string-array>
+    <string-array name="font_weights">
+        <item>极细</item>
+        <item>细</item>
+        <item>常规</item>
+        <item>中等</item>
+        <item>粗</item>
+        <item>特粗</item>
+    </string-array>
+    <plurals name="badge_description">
+        <item quantity="other">%1$s，%2$d 条通知</item>
+    </plurals>
+    <plurals name="hidden_count">
+        <item quantity="other">已隐藏 %1$d 个应用</item>
+    </plurals>
+</resources>

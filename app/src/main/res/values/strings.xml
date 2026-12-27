@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Senpu</string>
+    <string name="home_screen">Home screen</string>
+    <string name="all_apps">All apps</string>
+    <string name="t9">T9 search</string>
+    <string name="search">Search</string>
+    <string name="search_hint">Search apps and web</string>
+    <string name="search_web">Search the web for “%1$s”</string>
+    <string name="edit_home">Edit home screen</string>
+    <string name="menu">Menu</string>
+    <string name="lock_screen">Lock screen</string>
+    <string name="notifications">Notifications</string>
+    <string name="panel">Control panel</string>
+    <string name="fan">Fan menu</string>
+    <string name="hidden_apps">Hidden apps</string>
+    <string name="settings">Settings</string>
+    <string name="no_action">No action</string>
+    <string name="open_app">Open an app</string>
+    <string name="folder">Folder</string>
+    <string name="folders">Folders</string>
+    <string name="clock">Clock</string>
+    <string name="app_missing">App not found</string>
+    <string name="not_allowed">Android does not allow this</string>
+    <string name="widget_missing">Widget not available. Remove it and add it again.</string>
+    <string name="hidden_empty">You haven’t hidden any apps yet</string>
+    <string name="hidden_done">Hidden. Swipe up with two fingers to see it.</string>
+    <string name="remove">Remove</string>
+    <string name="uninstall">Uninstall</string>
+    <string name="app_info">App info</string>
+    <string name="change_icon">Change icon</string>
+    <string name="hide">Hide</string>
+    <string name="unhide">Show again</string>
+    <string name="to_home">Add to home screen</string>
+    <string name="added">Added to home screen</string>
+    <string name="dissolve">Dissolve</string>
+    <string name="resize">Resize</string>
+    <string name="configure">Set up</string>
+    <string name="pin_shortcut">Add as icon</string>
+    <string name="no_room">No room here</string>
+    <string name="close">Close</string>
+    <string name="delete">Delete</string>
+    <string name="done">Done</string>
+    <string name="back">Back</string>
+    <string name="manage">Choose apps</string>
+    <string name="hide_apps">Hide apps</string>
+    <string name="nothing_found">No app matches</string>
+    <string name="recent">Recent</string>
+    <string name="favorites">Favorites</string>
+    <string name="tools">Tools</string>
+    <string name="apps">Apps</string>
+    <string name="fan_empty">Open a few apps first</string>
+    <string name="fan_rotation">Rotate</string>
+    <string name="fan_brightness">Brightness</string>
+    <string name="fan_lock">Lock</string>
+    <string name="fan_torch">Light</string>
+    <string name="torch">Flashlight</string>
+    <string name="rotation">Auto-rotate</string>
+    <string name="auto_brightness">Auto brightness</string>
+    <string name="brightness">Brightness</string>
+    <string name="camera">Camera</string>
+    <string name="alarm">Alarm</string>
+    <string name="no_torch">No flashlight found</string>
+    <string name="torch_busy">The camera is in use right now</string>
+    <string name="allow_write">Allow “Modify system settings” first</string>
+    <string name="launcher_settings">Launcher</string>
+    <string name="system_settings">System</string>
+    <string name="on">On</string>
+    <string name="off">Off</string>
+    <string name="add_apps">Choose apps</string>
+    <string name="sort">Sort</string>
+    <string name="rename">Rename</string>
+    <string name="sort_name">By name</string>
+    <string name="sort_usage">By usage</string>
+    <string name="widgets">Widgets</string>
+    <string name="shortcuts">Shortcuts</string>
+    <string name="wallpaper">Wallpaper</string>
+    <string name="effects">Effects</string>
+    <string name="system_widgets">App widgets</string>
+    <string name="app_shortcuts">From apps</string>
+    <string name="shortcuts_none">None of your apps offers shortcuts. The launcher must be your default for this.</string>
+    <string name="own_picture">Own picture</string>
+    <string name="system_wallpaper">System and live</string>
+    <string name="make_main">Make this the main page</string>
+    <string name="main_set">This is now your main page</string>
+    <string name="add_page">Add page</string>
+    <string name="delete_page">Delete page</string>
+    <string name="delete_page_text">Everything on this page disappears from the home screen. The apps stay installed.</string>
+    <string name="welcome_title">Welcome to Senpu</string>
+    <string name="welcome_text">Set Senpu as your default launcher so it opens with the home button. You can change this at any time.\n\nThe app has no internet access: no ads, no tracking.</string>
+    <string name="set_default">Set as default</string>
+    <string name="set_default_text">Opens with the home button</string>
+    <string name="later">Later</string>
+    <string name="lock_title">Lock with a double tap</string>
+    <string name="lock_text">Android only lets an accessibility service lock the screen. Turn on “Senpu” there once.\n\nThe service only locks the screen and opens notifications. It cannot read your screen.\n\nIf the switch is grayed out, open the app info for Senpu, tap the three dots and choose “Allow restricted settings”.</string>
+    <string name="open_settings">Open settings</string>
+    <string name="notifications_fail">Could not open notifications</string>
+    <string name="service_text">Locks the screen and opens notifications when you use the gesture for it. Reads no screen content.</string>
+    <string name="badge_service">Senpu: unread counters</string>
+    <string name="auth_text">Confirm it’s you</string>
+    <string name="auth_missing">Set up a screen lock on your phone first</string>
+    <string name="grid">Grid</string>
+    <string name="custom">Custom</string>
+    <string name="columns">Columns</string>
+    <string name="rows">Rows</string>
+    <string name="effect">Page transition</string>
+    <string name="loop">Endless scrolling</string>
+    <string name="loop_text">The first page follows the last</string>
+    <string name="folder_loop">Endless folders</string>
+    <string name="folder_loop_text">After the last folder comes the first again</string>
+    <string name="lock_icons">Pin icons</string>
+    <string name="lock_icons_text">Prevents accidental moves</string>
+    <string name="search_bar">Search bar</string>
+    <string name="dock_slots">Dock slots</string>
+    <string name="dock_labels">Names in the dock</string>
+    <string name="icons">Icons</string>
+    <string name="icon_size">Icon size</string>
+    <string name="label_size">Name size</string>
+    <string name="icon_pack">Icon pack</string>
+    <string name="pack_none">None</string>
+    <string name="themed_icons">Themed icons</string>
+    <string name="themed_icons_text">In wallpaper colors, if the app supports it</string>
+    <string name="label_color">Name color</string>
+    <string name="badges">Unread counters</string>
+    <string name="badges_text">Number of notifications on the icon</string>
+    <string name="badges_permission">Needs notification access, tap to allow</string>
+    <string name="folder_preview">Folder preview</string>
+    <string name="blur">Blurred background</string>
+    <string name="blur_text">Behind folders and app list</string>
+    <string name="blur_missing">Off or not supported on this phone. The background is dimmed instead.</string>
+    <string name="drawer_style">Style</string>
+    <string name="hidden_lock">Protect hidden apps</string>
+    <string name="hidden_lock_text">With fingerprint or device PIN</string>
+    <string name="hidden_in_drawer">Show hidden in All apps</string>
+    <string name="hidden_in_search">Show hidden in search</string>
+    <string name="gestures">Gestures</string>
+    <string name="swipe_up">Swipe up</string>
+    <string name="swipe_down">Swipe down</string>
+    <string name="double_tap">Double tap</string>
+    <string name="long_press">Long press</string>
+    <string name="two_finger">Two fingers up</string>
+    <string name="two_finger_text">Opens hidden apps</string>
+    <string name="fan_text">Swipe inwards from a bottom corner</string>
+    <string name="lock_permission">Permission for screen lock</string>
+    <string name="lock_permission_text">Off. Needed for double tap to lock</string>
+    <string name="change_wallpaper">Change wallpaper</string>
+    <string name="change_wallpaper_text">Choose and crop your own picture</string>
+    <string name="wallpaper_scroll">Scroll wallpaper</string>
+    <string name="backup">Back up</string>
+    <string name="backup_text">Save layout and settings to a file</string>
+    <string name="restore">Restore</string>
+    <string name="restore_text">From a backup file</string>
+    <string name="restore_warning">Your current layout and settings will be replaced.</string>
+    <string name="backup_done">Backup saved</string>
+    <string name="backup_failed">Backup could not be saved</string>
+    <string name="restore_done">Backup restored</string>
+    <string name="restore_failed">This file is not a valid backup. Nothing was changed.</string>
+    <string name="language">Language</string>
+    <string name="about">Senpu</string>
+    <string name="about_text">Version %1$s. No internet access, no ads, no tracking.</string>
+    <string name="original">Original</string>
+    <string name="packs_missing">No icon pack installed. Packs for ADW, GO or Nova work.</string>
+    <string name="pack_broken">This icon pack can’t be read</string>
+    <string name="picture_failed">This picture can’t be used</string>
+    <string name="crop_fixed">Fixed</string>
+    <string name="crop_wide">Scrolls along</string>
+    <string name="other_picture">Other picture</string>
+    <string name="apply">Apply</string>
+    <string name="wallpaper_done">Wallpaper set</string>
+    <string name="pin_title">Add to home screen?</string>
+    <string name="pin_text">%1$s wants to add “%2$s”.</string>
+    <string name="add">Add</string>
+    <string-array name="effects">
+        <item>Classic</item>
+        <item>Cube</item>
+        <item>Stack</item>
+        <item>Wheel</item>
+        <item>Extrusion</item>
+        <item>Flippy</item>
+        <item>Collection</item>
+        <item>Chord</item>
+        <item>Snake</item>
+        <item>Cylinder</item>
+        <item>Sphere</item>
+        <item>Random</item>
+    </string-array>
+    <string-array name="label_colors">
+        <item>Automatic</item>
+        <item>Black</item>
+        <item>White</item>
+    </string-array>
+    <string-array name="drawer_styles">
+        <item>Sorted by letter</item>
+        <item>Plain grid</item>
+    </string-array>
+    <string-array name="wallpaper_modes">
+        <item>Fixed</item>
+        <item>Scrolls along</item>
+        <item>Depends on the picture</item>
+    </string-array>
+    <string-array name="wallpaper_targets">
+        <item>Home screen</item>
+        <item>Lock screen</item>
+        <item>Both</item>
+    </string-array>
+    <plurals name="badge_description">
+        <item quantity="one">%1$s, %2$d notification</item>
+        <item quantity="other">%1$s, %2$d notifications</item>
+    </plurals>
+    <plurals name="hidden_count">
+        <item quantity="one">%1$d app hidden</item>
+        <item quantity="other">%1$d apps hidden</item>
+    </plurals>
+    <string name="new_folder">New folder</string>
+    <string name="folder_name">Folder name</string>
+    <string name="topic_count">%1$s  %2$d</string>
+    <string name="pick_hint">Pick a suggestion or tap apps</string>
+    <string name="picked">%1$d selected</string>
+    <string name="pick_two">Choose at least two apps</string>
+    <string name="page_full">The page was full. The folder is on page %1$d.</string>
+    <string-array name="topics">
+        <item>Media</item>
+        <item>Games</item>
+        <item>Tools</item>
+        <item>Communication</item>
+        <item>Social media</item>
+        <item>Photo &amp; camera</item>
+        <item>Office</item>
+        <item>Shopping</item>
+        <item>Finance</item>
+        <item>Maps &amp; travel</item>
+        <item>News &amp; reading</item>
+        <item>Health</item>
+        <item>Smart home</item>
+        <item>Learning</item>
+    </string-array>
+    <string name="search_apps">Search apps</string>
+    <string name="t9_text">Find apps with a phone keypad</string>
+    <string name="dock">Dock</string>
+    <string name="look">Appearance</string>
+    <string name="look_text">Dark, OLED black, colors</string>
+    <string name="home_text">Grid, search bar, dock, migration</string>
+    <string name="clock_text">Font and weight</string>
+    <string name="icons_text">Size, icon pack, badges</string>
+    <string name="apps_title">Apps and folders</string>
+    <string name="apps_text">App list, folders, hidden apps</string>
+    <string name="gestures_text">Swipes, double tap, fan menu</string>
+    <string name="wallpaper_text">Choose a picture, scrolling</string>
+    <string name="system_title">Backup and system</string>
+    <string name="system_text">Back up, return to your old launcher</string>
+    <string name="theme">Theme</string>
+    <string name="oled">OLED black</string>
+    <string name="oled_text">True black in the dark theme, saves power</string>
+    <string name="dynamic_colors">Dynamic colors</string>
+    <string name="dynamic_colors_text">Follows the Android color choice</string>
+    <string name="move">Migration</string>
+    <string name="start_import">Copy my layout</string>
+    <string name="start_import_text">Rebuilds apps, folders and pages from “%1$s”</string>
+    <string name="start_clean">Start fresh</string>
+    <string name="start_clean_text">A tidy home screen, you add everything yourself</string>
+    <string name="welcome_choice">No internet permission, no ads, no tracking.\n\nHow would you like to begin?</string>
+    <string name="import_from">From which launcher?</string>
+    <string name="import_title">Copy my layout</string>
+    <string name="import_text">Senpu flips through “%1$s” once and notes apps, folders and positions. Your current layout is replaced, which you can undo afterwards. Android cannot transfer widgets.\n\nTurn on “Senpu: Migration” in the accessibility settings. Then don’t touch anything until Senpu returns. The access turns itself off afterwards.\n\nIf the switch is grayed out, open the app info of Senpu, tap the three dots and choose “Allow restricted settings”.</string>
+    <string name="import_service">Senpu: Migration</string>
+    <string name="import_service_text">Reads your old home screen once to rebuild apps and folders. Turns itself off afterwards.</string>
+    <string name="import_running">Copying your layout, please don’t touch</string>
+    <string name="import_done">Migration complete</string>
+    <string name="import_done_text">Copied: apps %1$d, folders %2$d, pages %3$d.\n\nAdd widgets again if you need them.</string>
+    <string name="import_failed">Migration failed</string>
+    <string name="import_failed_text">The old home screen could not be read. Your layout has not changed.</string>
+    <string name="keep">Keep</string>
+    <string name="undo">Undo</string>
+    <string name="default_launcher">Default launcher</string>
+    <string name="switch_back">Return to your old launcher</string>
+    <string name="switch_back_text">Android shows a list next. Tap “%1$s” there.</string>
+    <string name="app_info_text">Permissions and uninstall</string>
+    <string name="backup_title">Backup</string>
+    <string name="language_system">Same as system</string>
+    <string name="clock_look">Change font</string>
+    <string name="clock_time">Time</string>
+    <string name="clock_date">Date</string>
+    <string name="font">Font</string>
+    <string name="font_weight">Weight</string>
+    <string name="font_note">Not every font comes in every weight. Android then uses the closest one.</string>
+    <string-array name="themes">
+        <item>Same as system</item>
+        <item>Light</item>
+        <item>Dark</item>
+    </string-array>
+    <string-array name="clock_fonts">
+        <item>Standard</item>
+        <item>Condensed</item>
+        <item>Serif</item>
+        <item>Monospace</item>
+        <item>Typewriter</item>
+        <item>Casual</item>
+        <item>Handwriting</item>
+    </string-array>
+    <string-array name="font_weights">
+        <item>Thin</item>
+        <item>Light</item>
+        <item>Regular</item>
+        <item>Medium</item>
+        <item>Bold</item>
+        <item>Black</item>
+    </string-array>
+    <string name="default_later">You can also do this later in the settings</string>
+    <string name="fan_page_text">Favorites, activation area, distance</string>
+    <string name="fan_favorites_left">Favorites in the left fan</string>
+    <string name="fan_favorites_right">Favorites in the right fan</string>
+    <string name="fan_favorites_none">None chosen yet</string>
+    <string name="fan_favorites_tap">Tap and choose apps</string>
+    <string name="fan_pick_text">%1$d of %2$d chosen. The number is the place in the fan.</string>
+    <string name="fan_full">The fan holds 9 apps</string>
+    <string name="fan_area">Activation radius</string>
+    <string name="fan_area_text">How far from the corner the swipe may start</string>
+    <string name="fan_travel">Swipe distance</string>
+    <string name="fan_travel_text">How far you have to swipe until the fan opens</string>
+    <string name="own_wallpaper">Senpu wallpaper</string>
+    <string name="own_wallpaper_text">Dark whirl that matches the logo</string>
+</resources>
