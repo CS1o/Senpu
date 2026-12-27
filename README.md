@@ -105,5 +105,3 @@ Senpu is open source under the [GNU General Public License](LICENSE), version 3 
 Forks and improvements are welcome. For bigger changes, please open an issue first.
 
 The app contains the Kotlin standard library (Apache License 2.0). The license texts are in the app under *Settings → Senpu*.
-
-OnePlus is a trademark of its owner. Senpu is not connected to it.
