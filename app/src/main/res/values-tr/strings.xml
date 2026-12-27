@@ -216,6 +216,9 @@
     <string name="fan_reset_text">Yarıçap %1$d, kaydırma mesafesi %2$d</string>
     <string name="widget_corners">Yuvarlak köşeler</string>
     <string name="widget_corners_text">Köşeli widget’ları yuvarlatır. 0 olduğu gibi bırakır</string>
+    <string name="licenses">Lisanslar</string>
+    <string name="license_text">GPL sürüm 3 veya üstü ile özgür yazılım. Garanti verilmez.</string>
+    <string name="source_code">Kaynak kodu</string>
     <string name="own_wallpaper">Senpu duvar kâğıdı</string>
     <string name="own_wallpaper_text">Logoya uygun koyu girdap</string>
     <string name="import_from">Hangi launcher’dan?</string>

@@ -2,6 +2,13 @@
 
 The app is called Senpu since 1.5. The versions before that were private test versions.
 
+## 1.7 (2026-12-27)
+
+- Released under the GNU GPL, version 3 or later. License texts and source code link in the settings
+- Edit menu: "Add" holds only folder, widgets and clock. The control panel is now found in the tools of the fan menu and as a gesture
+- Edit menu: tiles closer together, even spacing between the tabs, no more dragging when everything fits
+- New layouts start without the control panel icon
+
 ## 1.6 (2026-12-27)
 
 - Settings show up in the recent apps, so you get back to the page you left

@@ -216,6 +216,9 @@
     <string name="fan_reset_text">Raio %1$d, distância %2$d</string>
     <string name="widget_corners">Cantos arredondados</string>
     <string name="widget_corners_text">Arredonda widgets quadrados. 0 deixa-os como estão</string>
+    <string name="licenses">Licenças</string>
+    <string name="license_text">Software livre sob a GPL, versão 3 ou posterior. Sem garantia.</string>
+    <string name="source_code">Código-fonte</string>
     <string name="own_wallpaper">Papel de parede Senpu</string>
     <string name="own_wallpaper_text">Redemoinho escuro que combina com o logo</string>
     <string name="import_from">De qual launcher?</string>

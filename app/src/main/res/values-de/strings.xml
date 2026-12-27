@@ -321,6 +321,9 @@
     <string name="fan_reset_text">Radius %1$d, Wischweg %2$d</string>
     <string name="widget_corners">Abgerundete Ecken</string>
     <string name="widget_corners_text">Rundet eckige Widgets ab. 0 lässt sie unverändert</string>
+    <string name="licenses">Lizenzen</string>
+    <string name="license_text">Freie Software unter der GPL, Version 3 oder neuer. Ohne Gewährleistung.</string>
+    <string name="source_code">Quelltext</string>
     <string name="own_wallpaper">Senpu-Hintergrund</string>
     <string name="own_wallpaper_text">Dunkler Wirbel passend zum Logo</string>
 </resources>

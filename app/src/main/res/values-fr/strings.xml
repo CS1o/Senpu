@@ -216,6 +216,9 @@
     <string name="fan_reset_text">Rayon %1$d, distance %2$d</string>
     <string name="widget_corners">Coins arrondis</string>
     <string name="widget_corners_text">Arrondit les widgets carrés. 0 les laisse inchangés</string>
+    <string name="licenses">Licences</string>
+    <string name="license_text">Logiciel libre sous GPL, version 3 ou ultérieure. Sans garantie.</string>
+    <string name="source_code">Code source</string>
     <string name="own_wallpaper">Fond Senpu</string>
     <string name="own_wallpaper_text">Tourbillon sombre assorti au logo</string>
     <string name="import_from">Depuis quel launcher ?</string>

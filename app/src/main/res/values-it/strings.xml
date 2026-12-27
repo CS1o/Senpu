@@ -216,6 +216,9 @@
     <string name="fan_reset_text">Raggio %1$d, distanza %2$d</string>
     <string name="widget_corners">Angoli arrotondati</string>
     <string name="widget_corners_text">Arrotonda i widget squadrati. 0 li lascia invariati</string>
+    <string name="licenses">Licenze</string>
+    <string name="license_text">Software libero sotto GPL, versione 3 o successiva. Senza garanzia.</string>
+    <string name="source_code">Codice sorgente</string>
     <string name="own_wallpaper">Sfondo Senpu</string>
     <string name="own_wallpaper_text">Vortice scuro abbinato al logo</string>
     <string name="import_from">Da quale launcher?</string>

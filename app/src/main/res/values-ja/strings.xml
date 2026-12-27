@@ -216,6 +216,9 @@
     <string name="fan_reset_text">半径 %1$d、スワイプの距離 %2$d</string>
     <string name="widget_corners">角を丸くする</string>
     <string name="widget_corners_text">四角いウィジェットの角を丸くします。0 では変わりません</string>
+    <string name="licenses">ライセンス</string>
+    <string name="license_text">GPL バージョン 3 以降の自由ソフトウェアです。無保証です。</string>
+    <string name="source_code">ソースコード</string>
     <string name="own_wallpaper">Senpuの壁紙</string>
     <string name="own_wallpaper_text">ロゴに合う暗い旋風</string>
     <string name="import_from">どのランチャーから？</string>

@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
 package io.github.cs1o.senpu.ui
 
 import android.annotation.SuppressLint
@@ -22,7 +23,12 @@ import io.github.cs1o.senpu.screen.WallpaperActivity
 @SuppressLint("ViewConstructor")
 class EditPanel(private val host: Launcher, start: Int) : FrameLayout(host) {
     private val p = host.palette
-    private val content = HorizontalScrollView(host).apply { isHorizontalScrollBarEnabled = false; isFillViewport = true }
+    private val content = HorizontalScrollView(host).apply {
+        isHorizontalScrollBarEnabled = false
+        isFillViewport = true
+        // Passt alles nebeneinander, gibt es auch nichts zu ziehen
+        overScrollMode = OVER_SCROLL_IF_CONTENT_SCROLLS
+    }
     private val tabs = ArrayList<TextView>()
     private val card = host.column()
     private val mainButton = host.iconButton(R.drawable.ic_home, R.string.make_main, p.text) { makeMain() }
@@ -47,10 +53,13 @@ class EditPanel(private val host: Launcher, start: Int) : FrameLayout(host) {
             val t = host.label(host.getString(s), 13f, p.textDim, true).apply {
                 gravity = Gravity.CENTER
                 setSingleLine()
+                ellipsize = android.text.TextUtils.TruncateAt.END
+                setPadding(dp(4), 0, dp(4), 0)
                 setOnClickListener { select(n) }
             }
             tabs += t
-            row.addView(t, weight(1f, dp(48)))
+            // Nach Textlänge verteilt, damit die Abstände zwischen den Wörtern gleich sind
+            row.addView(t, LinearLayout.LayoutParams(WRAP, dp(48), 1f))
         }
         card.addView(row)
         addView(card)
@@ -122,7 +131,7 @@ class EditPanel(private val host: Launcher, start: Int) : FrameLayout(host) {
             t.addView(host.label(text, 12f, p.text).apply { gravity = Gravity.CENTER; maxLines = 2 }, LinearLayout.LayoutParams(MATCH, WRAP).apply { topMargin = dp(4) })
             t.setOnClickListener { click() }
             t.background = ripple(null, p.text.alpha(0.1f), dp(16f).toFloat())
-            row.addView(t, LinearLayout.LayoutParams(dp(84), MATCH))
+            row.addView(t, LinearLayout.LayoutParams(dp(77), MATCH))
         }
         fun own(action: String) = tile(ActionIcons.glyph(action), host.actionName(action)) {
             host.addToHome(host.layout.newItem(Kind.ACTION).also { it.extra = action })
@@ -134,8 +143,6 @@ class EditPanel(private val host: Launcher, start: Int) : FrameLayout(host) {
                 tile(R.drawable.ic_clock, host.getString(R.string.clock)) {
                     host.addToHome(host.layout.newItem(Kind.CLOCK).also { it.w = host.prefs.cols; it.h = 2 })
                 }
-                own(Actions.PANEL)
-                own(Actions.FAN)
             }
             1 -> {
                 tile(R.drawable.ic_link, host.getString(R.string.app_shortcuts)) { host.overlays.show(ShortcutPicker(host)) }

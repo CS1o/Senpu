@@ -216,6 +216,9 @@
     <string name="fan_reset_text">Радиус %1$d, длина жеста %2$d</string>
     <string name="widget_corners">Скруглённые углы</string>
     <string name="widget_corners_text">Скругляет угловатые виджеты. 0 оставляет их без изменений</string>
+    <string name="licenses">Лицензии</string>
+    <string name="license_text">Свободное ПО по лицензии GPL версии 3 или новее. Без гарантий.</string>
+    <string name="source_code">Исходный код</string>
     <string name="own_wallpaper">Обои Senpu</string>
     <string name="own_wallpaper_text">Тёмный вихрь в стиле логотипа</string>
     <string name="import_from">Из какого лаунчера?</string>

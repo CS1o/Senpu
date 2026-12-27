@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
 package io.github.cs1o.senpu.screen
 
 import android.animation.ValueAnimator

@@ -216,6 +216,9 @@
     <string name="fan_reset_text">Straal %1$d, veegafstand %2$d</string>
     <string name="widget_corners">Afgeronde hoeken</string>
     <string name="widget_corners_text">Rondt hoekige widgets af. 0 laat ze ongewijzigd</string>
+    <string name="licenses">Licenties</string>
+    <string name="license_text">Vrije software onder de GPL, versie 3 of nieuwer. Zonder garantie.</string>
+    <string name="source_code">Broncode</string>
     <string name="own_wallpaper">Senpu-achtergrond</string>
     <string name="own_wallpaper_text">Donkere werveling die bij het logo past</string>
     <string name="import_from">Van welke launcher?</string>

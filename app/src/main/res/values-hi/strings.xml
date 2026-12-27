@@ -216,6 +216,9 @@
     <string name="fan_reset_text">त्रिज्या %1$d, स्वाइप की दूरी %2$d</string>
     <string name="widget_corners">गोल कोने</string>
     <string name="widget_corners_text">चौकोर विजेट के कोने गोल करता है। 0 पर वे वैसे ही रहते हैं</string>
+    <string name="licenses">लाइसेंस</string>
+    <string name="license_text">GPL संस्करण 3 या उसके बाद के तहत मुक्त सॉफ़्टवेयर। कोई वारंटी नहीं।</string>
+    <string name="source_code">सोर्स कोड</string>
     <string name="own_wallpaper">Senpu वॉलपेपर</string>
     <string name="own_wallpaper_text">लोगो से मेल खाता गहरा भंवर</string>
     <string name="import_from">किस लॉन्चर से?</string>

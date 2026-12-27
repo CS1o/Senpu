@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
 package io.github.cs1o.senpu
 
 import android.accessibilityservice.AccessibilityService
@@ -566,6 +567,14 @@ class DurchlaufTest {
         val had = core.layout.items.toSet()
         tap(app.getString(R.string.add))
         pause(350)
+        shot("bearbeiten_hinzufuegen")
+        val low = nodes().filter { bounds(it).top > h * 0.7f }.mapNotNull { it.text?.toString() }
+        expect(app.getString(R.string.panel) !in low && app.getString(R.string.fan) !in low, "Bedienfeld und Fächermenü stehen nicht mehr unter Hinzufügen")
+        // Gleiche Abstände zwischen den vier Reitern
+        val tabs = listOf(R.string.add, R.string.shortcuts, R.string.wallpaper, R.string.effects).map { s -> nodes().filter { it.text?.toString() == app.getString(s) }.map(::bounds).maxBy { it.bottom } }
+        val paint = android.text.TextPaint().apply { textSize = 13 * app.resources.displayMetrics.scaledDensity; typeface = android.graphics.Typeface.create(android.graphics.Typeface.DEFAULT, 600, false) }
+        val gaps = tabs.zip(listOf(R.string.add, R.string.shortcuts, R.string.wallpaper, R.string.effects)).zipWithNext { (a, s), (b, t) -> b.exactCenterX() - a.exactCenterX() - (paint.measureText(app.getString(s)) + paint.measureText(app.getString(t))) / 2 }
+        expect(gaps.max() - gaps.min() < 8, "Abstände zwischen den Reitern sind gleich: ${gaps.map { it.toInt() }}")
         // Auf dem Startbildschirm liegt auch eine Uhr, gemeint ist die Kachel ganz unten
         val tile = nodes().filter { it.text?.toString() == app.getString(R.string.clock) || it.contentDescription?.toString() == app.getString(R.string.clock) }.map(::bounds).maxBy { it.top }
         up(down(tile.exactCenterX(), tile.exactCenterY()), tile.exactCenterX(), tile.exactCenterY())
@@ -681,6 +690,14 @@ class DurchlaufTest {
         pause(500)
         shot("faecher_zurueckgesetzt")
         expect(core.prefs.fanArea == 110 && core.prefs.fanTravel == 12, "Radius und Wischweg wieder wie am Anfang")
+        // Lizenz
+        main { app.startActivity(SettingsActivity.page(app, SettingsActivity.ABOUT).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)) }
+        pause(1500)
+        shot("ueber_senpu")
+        tap("GNU General Public License 3.0")
+        pause(1200)
+        shot("lizenz_gpl")
+        expect(nodes().any { it.text?.contains("GNU GENERAL PUBLIC LICENSE") == true }, "Lizenztext öffnet sich")
         home()
         main { launcher()!!.perform(Actions.SETTINGS) }
         pause(1200)

@@ -321,6 +321,9 @@
     <string name="fan_reset_text">Radius %1$d, swipe distance %2$d</string>
     <string name="widget_corners">Rounded corners</string>
     <string name="widget_corners_text">Rounds off square widgets. 0 leaves them unchanged</string>
+    <string name="licenses">Licenses</string>
+    <string name="license_text">Free software under the GPL, version 3 or later. No warranty.</string>
+    <string name="source_code">Source code</string>
     <string name="own_wallpaper">Senpu wallpaper</string>
     <string name="own_wallpaper_text">Dark whirl that matches the logo</string>
 </resources>

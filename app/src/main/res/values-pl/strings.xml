@@ -216,6 +216,9 @@
     <string name="fan_reset_text">Promień %1$d, droga %2$d</string>
     <string name="widget_corners">Zaokrąglone rogi</string>
     <string name="widget_corners_text">Zaokrągla kanciaste widżety. 0 pozostawia je bez zmian</string>
+    <string name="licenses">Licencje</string>
+    <string name="license_text">Wolne oprogramowanie na licencji GPL w wersji 3 lub nowszej. Bez gwarancji.</string>
+    <string name="source_code">Kod źródłowy</string>
     <string name="own_wallpaper">Tapeta Senpu</string>
     <string name="own_wallpaper_text">Ciemny wir pasujący do logo</string>
     <string name="import_from">Z którego launchera?</string>

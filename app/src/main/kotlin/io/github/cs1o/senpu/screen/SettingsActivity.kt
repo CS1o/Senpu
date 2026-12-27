@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
 package io.github.cs1o.senpu.screen
 
 import android.app.role.RoleManager
@@ -101,6 +102,9 @@ class SettingsActivity : Screen() {
             FAN -> fan()
             WALLPAPER -> wallpaper()
             SYSTEM -> system()
+            ABOUT -> about()
+            GPL -> legal(R.raw.gpl)
+            APACHE -> legal(R.raw.apache)
             else -> overview()
         }
         shape()
@@ -133,7 +137,7 @@ class SettingsActivity : Screen() {
         sub(R.drawable.ic_settings, SYSTEM, R.string.system_text)
         section(0)
         val version = packageManager.getPackageInfo(packageName, 0).versionName
-        entry(R.drawable.ic_info, R.string.about, getString(R.string.about_text, version)) {}
+        entry(R.drawable.ic_info, R.string.about, getString(R.string.about_text, version)) { startActivity(page(this, ABOUT)) }
     }
 
     private fun look() {
@@ -288,6 +292,26 @@ class SettingsActivity : Screen() {
             open(Intent(Settings.ACTION_HOME_SETTINGS))
         } else action(R.string.set_default, getString(R.string.set_default_text)) { open(Intent(Settings.ACTION_HOME_SETTINGS)) }
         action(R.string.app_info, getString(R.string.app_info_text)) { open(Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.fromParts("package", packageName, null))) }
+    }
+
+    private fun about() {
+        section(0)
+        add(Hero(this, p, packageManager.getPackageInfo(packageName, 0).versionName.orEmpty()), dp(148))
+        section(0)
+        line("Copyright © 2026 CS1o", getString(R.string.license_text), null, null, null)
+        action(R.string.source_code, SOURCE.removePrefix("https://")) { open(Intent(Intent.ACTION_VIEW, Uri.parse(SOURCE))) }
+        section(R.string.licenses)
+        line("Senpu", "GNU General Public License 3.0", null, null) { startActivity(page(this, GPL)) }
+        // Der einzige fremde Code in der App
+        line("Kotlin Standard Library", "Apache License 2.0", null, null) { startActivity(page(this, APACHE)) }
+    }
+
+    /** Lizenztext. Die festen Zeilenumbrüche der Vorlage passen nicht aufs Handy und fallen innerhalb der Absätze weg. */
+    private fun legal(res: Int) {
+        section(0)
+        val text = resources.openRawResource(res).bufferedReader().use { it.readText() }
+            .split(Regex("\n\\s*\n")).joinToString("\n\n") { part -> part.lines().joinToString(" ") { it.trim() }.trim() }.trim()
+        add(label(text, 13f, p.text).apply { setPadding(dp(20), dp(20), dp(20), dp(20)); textDirection = View.TEXT_DIRECTION_LTR })
     }
 
     private fun languageDialog() {
@@ -577,9 +601,14 @@ class SettingsActivity : Screen() {
         const val FAN = "fan"
         const val WALLPAPER = "wallpaper"
         const val SYSTEM = "system"
+        const val ABOUT = "about"
+        const val GPL = "gpl"
+        const val APACHE = "apache"
+        const val SOURCE = "https://github.com/CS1o/Senpu"
         private val TITLES = mapOf(
             LOOK to R.string.look, HOME to R.string.home_screen, CLOCK to R.string.clock, ICONS to R.string.icons,
             APPS to R.string.apps_title, GESTURES to R.string.gestures, FAN to R.string.fan, WALLPAPER to R.string.wallpaper, SYSTEM to R.string.system_title,
+            ABOUT to R.string.about, GPL to R.string.licenses, APACHE to R.string.licenses,
         )
 
         fun page(c: Context, page: String): Intent = Intent(c, SettingsActivity::class.java).putExtra("page", page)

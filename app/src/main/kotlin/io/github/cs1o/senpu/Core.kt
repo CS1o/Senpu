@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
 package io.github.cs1o.senpu
 
 import android.app.Application
@@ -177,7 +178,6 @@ class Core(private val context: Context) {
             app(Intent(main).addCategory(Intent.CATEGORY_APP_MARKET)),
             app(Intent(main).addCategory(Intent.CATEGORY_APP_GALLERY)),
             app(Intent(main).addCategory(Intent.CATEGORY_APP_CALENDAR)),
-            newItem(Kind.ACTION).also { it.extra = Actions.PANEL; items += it },
         )
         row.forEachIndexed { n, i -> i.place(0, n % prefs.cols, prefs.rows - 1); if (i !in items) items += i }
     }
