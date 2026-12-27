@@ -37,7 +37,7 @@ class Topics(private val context: Context) {
                 if (a.pkg == context.packageName) continue
                 val info = a.info.applicationInfo
                 // Eine App kann mehrere Startsymbole mit verschiedenen Namen haben
-                val id = "${info.sourceDir}|${a.key}|${a.label}"
+                val id = "${info.sourceDir}|${a.key}|${a.original}"
                 if (id !in cache) {
                     val r = roles ?: roles().also { roles = it }
                     cache[id] = try {
@@ -55,7 +55,7 @@ class Topics(private val context: Context) {
     private fun find(a: App, info: ApplicationInfo, roles: Map<String, Topic>): Topic? {
         TopicNames.byPackage(a.pkg)?.let { return it }
         if (saysGame(info)) return Topic.GAMES
-        TopicNames.byBrand(a.pkg, a.folded)?.let { return it }
+        TopicNames.byBrand(a.pkg, a.foldedOriginal ?: a.folded)?.let { return it }
         when (info.category) {
             ApplicationInfo.CATEGORY_AUDIO, ApplicationInfo.CATEGORY_VIDEO -> return Topic.MEDIA
             ApplicationInfo.CATEGORY_IMAGE -> return Topic.PHOTO
@@ -65,7 +65,7 @@ class Topics(private val context: Context) {
         }
         roles[a.pkg]?.let { return it }
         if (hasEngine(info)) return Topic.GAMES
-        TopicNames.byWord(a.pkg, a.folded)?.let { return it }
+        TopicNames.byWord(a.pkg, a.foldedOriginal ?: a.folded)?.let { return it }
         // Diese beiden Angaben sind sehr dehnbar, deshalb zuletzt
         return when (info.category) {
             ApplicationInfo.CATEGORY_PRODUCTIVITY -> Topic.OFFICE

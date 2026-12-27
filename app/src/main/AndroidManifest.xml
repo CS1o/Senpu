@@ -49,6 +49,34 @@
             <action android:name="com.novalauncher.THEME" />
         </intent>
         <intent>
+            <action android:name="net.oneplus.launcher.icons.ACTION_PICK_ICON" />
+        </intent>
+        <intent>
+            <action android:name="com.anddoes.launcher.THEME" />
+        </intent>
+        <intent>
+            <action android:name="com.teslacoilsw.launcher.THEME" />
+        </intent>
+        <intent>
+            <action android:name="com.fede.launcher.THEME_ICONPACK" />
+        </intent>
+        <intent>
+            <action android:name="ch.deletescape.lawnchair.ICONPACK" />
+        </intent>
+        <intent>
+            <action android:name="com.dlto.atom.launcher.THEME" />
+        </intent>
+        <intent>
+            <action android:name="com.phonemetra.turbo.launcher.icons.ACTION_PICK_ICON" />
+        </intent>
+        <!-- Icon-Packs von OnePlus haben kein App-Symbol und sind sonst unsichtbar -->
+        <package android:name="com.oneplus.iconpack.onepluso2" />
+        <package android:name="com.oneplus.iconpack.oneplush2" />
+        <package android:name="com.oneplus.iconpack.h2default" />
+        <package android:name="com.oneplus.iconpack.h2folio" />
+        <package android:name="com.oneplus.iconpack.circle" />
+        <package android:name="com.oneplus.iconpack.square" />
+        <intent>
             <action android:name="android.intent.action.WEB_SEARCH" />
         </intent>
         <intent>

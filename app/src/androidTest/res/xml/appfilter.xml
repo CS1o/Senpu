@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item component="ComponentInfo{com.google.android.gm/com.google.android.gm.Umbenannt}" drawable="test_icon" />
+</resources>

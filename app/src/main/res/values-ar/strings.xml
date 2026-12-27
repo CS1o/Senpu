@@ -219,6 +219,13 @@
     <string name="licenses">التراخيص</string>
     <string name="license_text">برنامج حر بموجب رخصة GPL، الإصدار 3 أو أحدث. بلا أي ضمان.</string>
     <string name="source_code">الشفرة المصدرية</string>
+    <string name="folder_cols">عدد التطبيقات في الصف</string>
+    <string name="new_apps">التطبيقات الجديدة على الشاشة الرئيسية</string>
+    <string name="new_apps_text">تحصل التطبيقات المثبّتة حديثًا على أيقونة هناك</string>
+    <string name="rename_app_text">اتركه فارغًا لاستعادة الاسم الأصلي</string>
+    <string name="icon_shape">شكل الأيقونات</string>
+    <string name="search_low">شريط البحث في الأسفل</string>
+    <string name="search_low_text">أسفل الشريط السفلي، أقرب إلى الإبهام</string>
     <string name="own_wallpaper">خلفية Senpu</string>
     <string name="own_wallpaper_text">دوامة داكنة تناسب الشعار</string>
     <string name="import_from">من أي مشغّل؟</string>
@@ -314,6 +321,15 @@
         <item>متوسط</item>
         <item>عريض</item>
         <item>عريض جدًا</item>
+    </string-array>
+    <string-array name="icon_shapes">
+        <item>النظام</item>
+        <item>دائري</item>
+        <item>وسادة</item>
+        <item>مستدير الزوايا</item>
+        <item>مربع</item>
+        <item>قطرة</item>
+        <item>ورقة</item>
     </string-array>
     <plurals name="badge_description">
         <item quantity="zero">%1$s، %2$d إشعار</item>

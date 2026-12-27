@@ -324,6 +324,22 @@
     <string name="licenses">Licenses</string>
     <string name="license_text">Free software under the GPL, version 3 or later. No warranty.</string>
     <string name="source_code">Source code</string>
+    <string name="folder_cols">Apps per row</string>
+    <string name="new_apps">New apps on the home screen</string>
+    <string name="new_apps_text">Newly installed apps get an icon there</string>
+    <string name="rename_app_text">Leave empty for the original name</string>
+    <string name="icon_shape">Icon shape</string>
+    <string name="search_low">Search bar at the bottom</string>
+    <string name="search_low_text">Below the dock, closer to your thumb</string>
     <string name="own_wallpaper">Senpu wallpaper</string>
     <string name="own_wallpaper_text">Dark whirl that matches the logo</string>
+    <string-array name="icon_shapes">
+        <item>System</item>
+        <item>Round</item>
+        <item>Cushion</item>
+        <item>Rounded</item>
+        <item>Square</item>
+        <item>Drop</item>
+        <item>Leaf</item>
+    </string-array>
 </resources>

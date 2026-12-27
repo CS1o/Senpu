@@ -219,6 +219,13 @@
     <string name="licenses">Lisanslar</string>
     <string name="license_text">GPL sürüm 3 veya üstü ile özgür yazılım. Garanti verilmez.</string>
     <string name="source_code">Kaynak kodu</string>
+    <string name="folder_cols">Satır başına uygulama</string>
+    <string name="new_apps">Yeni uygulamalar ana ekranda</string>
+    <string name="new_apps_text">Yeni yüklenen uygulamalara orada simge eklenir</string>
+    <string name="rename_app_text">Özgün ad için boş bırak</string>
+    <string name="icon_shape">Simge şekli</string>
+    <string name="search_low">Arama çubuğu altta</string>
+    <string name="search_low_text">Dock’un altında, başparmağa daha yakın</string>
     <string name="own_wallpaper">Senpu duvar kâğıdı</string>
     <string name="own_wallpaper_text">Logoya uygun koyu girdap</string>
     <string name="import_from">Hangi launcher’dan?</string>
@@ -314,6 +321,15 @@
         <item>Orta</item>
         <item>Kalın</item>
         <item>Çok kalın</item>
+    </string-array>
+    <string-array name="icon_shapes">
+        <item>Sistem</item>
+        <item>Yuvarlak</item>
+        <item>Yastık</item>
+        <item>Yuvarlatılmış</item>
+        <item>Kare</item>
+        <item>Damla</item>
+        <item>Yaprak</item>
     </string-array>
     <plurals name="badge_description">
         <item quantity="one">%1$s, %2$d bildirim</item>

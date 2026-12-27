@@ -25,10 +25,13 @@ import io.github.cs1o.senpu.data.Actions
 import io.github.cs1o.senpu.data.Fan
 import io.github.cs1o.senpu.data.Gesture
 import io.github.cs1o.senpu.data.Grid
+import io.github.cs1o.senpu.data.IconPack
 import io.github.cs1o.senpu.data.Item
 import io.github.cs1o.senpu.data.Kind
 import io.github.cs1o.senpu.data.Topic
+import io.github.cs1o.senpu.overlay.FanOverlay
 import io.github.cs1o.senpu.overlay.FolderOverlay
+import io.github.cs1o.senpu.overlay.SearchOverlay
 import io.github.cs1o.senpu.screen.FavoritesActivity
 import io.github.cs1o.senpu.screen.IconActivity
 import io.github.cs1o.senpu.screen.SettingsActivity
@@ -36,6 +39,7 @@ import io.github.cs1o.senpu.screen.WallpaperActivity
 import io.github.cs1o.senpu.service.Badges
 import io.github.cs1o.senpu.service.LockService
 import io.github.cs1o.senpu.ui.Effect
+import io.github.cs1o.senpu.ui.IconShape
 import io.github.cs1o.senpu.ui.WidgetView
 import org.junit.Assume
 import org.junit.Test
@@ -73,6 +77,8 @@ class DurchlaufTest {
         val steps: List<Pair<String, () -> Unit>> = listOf(
             "start" to ::start, "effekte" to ::effects, "uebersicht" to ::drawer, "t9" to ::t9, "suche" to ::search,
             "neuerordner" to ::newFolder, "ordner" to ::folders, "ziehen" to ::dragging, "iconmenue" to ::iconMenu, "bearbeiten" to ::edit, "widgets" to ::widgets, "ecken" to ::corners, "kuerzlich" to ::recents,
+            "ordnerbreite" to ::folderWidth, "neueapps" to ::newApps, "iconpack" to ::iconPack,
+            "umbenennen" to ::renaming, "formen" to ::shapes, "sucheunten" to ::searchLow,
             "faecher" to ::fan, "bedienfeld" to ::panel, "versteckt" to ::hidden, "einstellungen" to ::settings, "hintergrund" to ::wallpaper,
             "zaehler" to ::badges, "sicherung" to ::backup, "dunkel" to ::dark, "umzug" to ::moving, "sprachen" to ::languages, "sperren" to ::lock, "affe" to ::monkey,
         )
@@ -704,6 +710,203 @@ class DurchlaufTest {
         expect(find(app.getString(R.string.look)) != null, "Vom Startbildschirm aus beginnt es bei der Übersicht")
         expect(tasks().size == 1, "Es bleibt bei einer Karte")
         home()
+    }
+
+    private fun folderWidth() {
+        val l = launcher()!!
+        val f = core.layout.folders().first()
+        val before = f.children.toList()
+        main {
+            val had = before.map { it.target }
+            core.apps.all.filter { it.key !in had }.take(12 - before.size).forEach { a -> f.children += core.layout.newItem(Kind.APP).also { it.target = a.key; it.page = Item.IN_FOLDER } }
+            l.changed()
+        }
+        for (n in listOf(4, 5, 6)) {
+            main { core.prefs.folderCols = n; l.overlays.show(FolderOverlay(l, f)) }
+            pause(900)
+            shot("ordner_breite_$n")
+            val names = f.children.map { l.labelOf(it) }
+            val cell = (w - 24 * app.resources.displayMetrics.density) / n
+            val row = nodes().filter { it.contentDescription?.toString() in names }.map(::bounds).filter { kotlin.math.abs(it.width() - cell) < 4 }.groupBy { it.top }.values.maxOfOrNull { it.size } ?: 0
+            expect(row == n, "$n Apps nebeneinander, gezählt $row")
+            back()
+            pause(500)
+        }
+        main { core.prefs.folderCols = 4; f.children.clear(); f.children += before; l.changed() }
+        app.startActivity(SettingsActivity.page(app, SettingsActivity.APPS).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK))
+        pause(900)
+        expect(find(app.getString(R.string.folder_cols)) != null, "Regler steht bei den Ordnern")
+        shot("ordner_breite_einstellung")
+    }
+
+    /** YouTube wird wirklich entfernt und wieder installiert, mit ausgeschalteter und eingeschalteter Einstellung. */
+    private fun newApps() {
+        val pkg = "com.google.android.youtube"
+        fun onHome() = (core.layout.items + core.layout.items.flatMap { it.children }).count { it.target.startsWith("$pkg/") }
+        fun again() {
+            shell("pm uninstall --user 0 $pkg")
+            pause(2500)
+            expect(core.apps.all.none { it.pkg == pkg }, "App ist weg")
+            shell("cmd package install-existing --user 0 $pkg")
+            pause(3500)
+            expect(core.apps.all.any { it.pkg == pkg }, "App ist wieder da")
+        }
+        expect(!core.prefs.newApps, "Voreinstellung ist aus")
+        again()
+        expect(onHome() == 0, "Ausgeschaltet kommt nichts auf den Startbildschirm")
+        val had = core.layout.items.size
+        main { core.prefs.newApps = true; core.noteNewApps() }
+        expect(core.layout.items.size == had, "Einschalten legt nichts Altes ab")
+        again()
+        expect(onHome() == 1, "Eingeschaltet liegt die neue App auf dem Startbildschirm")
+        shot("neue_app")
+        main { core.apps.reload(null) }
+        pause(1000)
+        expect(onHome() == 1 && core.layout.items.size == had + 1, "Sie kommt nicht doppelt")
+        main {
+            core.layout.items.removeAll { it.target.startsWith("$pkg/") }
+            launcher()!!.changed()
+            core.apps.reload(null)
+        }
+        pause(1000)
+        expect(onHome() == 0, "Weggenommen bleibt sie weg")
+        expect(!core.prefs.toJson().has("knownPackages"), "Die Paketliste geht nicht mit in die Sicherung")
+        main { core.prefs.newApps = false; core.noteNewApps() }
+    }
+
+    private fun iconPack() {
+        val pkg = ins.context.packageName
+        expect(IconPack.installed(app).any { it.first == pkg }, "Pack im Format von OnePlus wird erkannt: ${IconPack.installed(app)}")
+        main { core.prefs.iconPack = pkg; core.apps.resetIcons() }
+        pause(3000)
+        val gmail = core.apps.all.first { it.pkg == "com.google.android.gm" }
+        val b = core.apps.icon(gmail.key)!!
+        expect(b.getPixel(b.width / 2, b.height / 2) == android.graphics.Color.GREEN, "Icon aus dem Pack, auch bei umbenanntem Startpunkt")
+        main { core.prefs.iconPack = ""; core.apps.resetIcons() }
+        pause(2000)
+        realPack()
+    }
+
+    /** Nur wenn lokal ein echtes Pack in androidTest/assets liegt. Es gehört nicht ins Projekt. */
+    private fun realPack() {
+        if ("pack.apk" !in ins.context.assets.list("").orEmpty()) return note("   --    Kein echtes Icon-Pack zum Testen dabei")
+        val pkg = "com.oneplus.iconpack.onepluso2"
+        val file = java.io.File(app.getExternalFilesDir(null), "pack.apk")
+        ins.context.assets.open("pack.apk").use { i -> file.outputStream().use { i.copyTo(it) } }
+        shell("cp ${file.path} /data/local/tmp/pack.apk")
+        note("   --    " + shell("pm install -r /data/local/tmp/pack.apk").trim())
+        file.delete()
+        pause(2500)
+        expect(IconPack.installed(app).any { it.first == pkg }, "OnePlus-Pack wird gefunden: ${IconPack.installed(app)}")
+        val pack = core.icons.pack(pkg)!!
+        expect(pack.outline != null && pack.names.size > 900 && "ic_phone" in pack.names, "Umriss gelesen, ${pack.names.size} Icons zur Auswahl")
+        main { launcher()!!.home.workspace.goTo(0, false); core.prefs.iconPack = pkg; core.apps.resetIcons() }
+        pause(3500)
+        shot("oneplus_start")
+        val none = core.apps.all.filter { core.apps.icon(it.key) == null }
+        expect(none.isEmpty(), "Jede App hat ein Icon")
+        val gmail = core.apps.icon(core.apps.all.first { it.pkg == "com.google.android.gm" }.key)!!
+        expect(gmail.getPixel(gmail.width / 8, gmail.height / 8) ushr 24 == 0 && gmail.getPixel(gmail.width / 2, gmail.height / 14) ushr 24 > 200, "Apps ohne eigenes Icon werden rund wie das Pack")
+        main { launcher()!!.perform(Actions.DRAWER) }
+        pause(1200)
+        shot("oneplus_uebersicht")
+        home()
+        pause(800)
+        app.startActivity(SettingsActivity.page(app, SettingsActivity.ICONS).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK))
+        pause(1200)
+        tap(app.getString(R.string.icon_pack))
+        pause(700)
+        shot("oneplus_auswahl")
+        expect(find("OnePlus Oxygen Icon Pack") != null, "Steht in den Einstellungen zur Wahl")
+        back()
+        main { core.prefs.iconPack = ""; core.apps.resetIcons() }
+        shell("pm uninstall $pkg")
+        pause(2000)
+        home()
+    }
+
+    /** Über das Menü wie ein Mensch, dazu Suche unter beiden Namen und zurück zum alten. */
+    private fun renaming() {
+        val l = launcher()!!
+        val a = core.apps.all.first { it.pkg == "com.google.android.gm" }
+        fun type(text: String) {
+            main { l.rename(core.layout.newItem(Kind.APP).also { it.target = a.key }) }
+            pause(900)
+            val field = nodes().first { it.isEditable }
+            field.performAction(AccessibilityNodeInfo.ACTION_SET_TEXT, Bundle().apply { putCharSequence(AccessibilityNodeInfo.ACTION_ARGUMENT_SET_TEXT_CHARSEQUENCE, text) })
+            pause(400)
+            shot("umbenennen_${text.ifEmpty { "leer" }}")
+            tap(app.getString(android.R.string.ok))
+            pause(1500)
+        }
+        type("Posteingang")
+        expect(core.apps.find(a.key)!!.label == "Posteingang", "Neuer Name gilt")
+        expect(core.apps.search("postein", false).any { it.key == a.key } && core.apps.search("gmai", false).any { it.key == a.key }, "Suche findet alten und neuen Namen")
+        main { l.perform(Actions.DRAWER) }
+        pause(1000)
+        shot("umbenannt_uebersicht")
+        back()
+        pause(400)
+        type("")
+        expect(core.apps.find(a.key)!!.label == a.original, "Leer führt zum alten Namen zurück")
+    }
+
+    private fun shapes() {
+        val l = launcher()!!
+        val names = app.resources.getStringArray(R.array.icon_shapes)
+        expect(names.size == IconShape.COUNT, "Zu jeder Form gibt es einen Namen")
+        val gmail = core.apps.all.first { it.pkg == "com.google.android.gm" }
+        main { l.home.workspace.goTo(0, false) }
+        for (n in 1 until IconShape.COUNT) {
+            main { core.prefs.iconShape = n; l.applySettings(); core.apps.resetIcons() }
+            pause(2200)
+            val b = core.apps.icon(gmail.key)!!
+            val corner = b.getPixel(b.width / 9, b.height / 9) ushr 24
+            val middle = b.getPixel(b.width / 2, b.height / 14) ushr 24
+            expect(middle > 200 && (if (n == IconShape.SQUARE) corner > 200 else if (n == IconShape.ROUND) corner == 0 else true), "Form ${names[n]}: Ecke $corner, Mitte $middle")
+            shot("form_$n")
+        }
+        main { core.prefs.iconShape = 0; l.applySettings(); core.apps.resetIcons() }
+        app.startActivity(SettingsActivity.page(app, SettingsActivity.ICONS).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK))
+        pause(1200)
+        tap(names[IconShape.SOFT])
+        pause(700)
+        shot("form_einstellung")
+        expect(core.prefs.iconShape == IconShape.SOFT, "Antippen wählt die Form")
+        tap(names[0])
+        pause(400)
+        home()
+        pause(1500)
+    }
+
+    private fun searchLow() {
+        val l = launcher()!!
+        val d = app.resources.displayMetrics.density
+        fun bar() = nodes().filter { it.contentDescription?.toString() == app.getString(R.string.search) }.map(::bounds).maxBy { it.width() }
+        expect(bar().top < h / 4, "Suchleiste steht oben")
+        main { core.prefs.searchLow = true; l.applySettings() }
+        pause(700)
+        shot("suchleiste_unten")
+        expect(bar().top > h * 0.85f && bar().bottom <= h - l.insets.bottom, "Suchleiste steht unten: ${bar()}")
+        val y = bar().exactCenterY()
+        val t = down(24 * d, y)
+        glide(t, 24 * d, y, 100 * d, y - 90 * d, 180)
+        up(t, 100 * d, y - 90 * d)
+        pause(800)
+        shot("suchleiste_unten_faecher")
+        expect(l.overlays.top is FanOverlay, "Der Fächer geht auch über der Suchleiste auf")
+        back()
+        pause(500)
+        val m = bar()
+        up(down(m.exactCenterX(), m.exactCenterY()), m.exactCenterX(), m.exactCenterY())
+        pause(1000)
+        shot("suchleiste_unten_suche")
+        expect(l.overlays.top is SearchOverlay, "Antippen öffnet die Suche")
+        back()
+        pause(300)
+        home()
+        main { core.prefs.searchLow = false; l.applySettings() }
+        pause(500)
     }
 
     private fun fan() {

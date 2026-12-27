@@ -17,6 +17,8 @@ class Prefs(context: Context) {
     var effect by IntPref("effect", 0)
     var locked by BoolPref("locked", false)
     var searchBar by BoolPref("searchBar", true)
+    /** Suchleiste unter dem Dock statt oben. */
+    var searchLow by BoolPref("searchLow", false)
     var t9 by BoolPref("t9", false)
 
     /** 0 wie das System, 1 hell, 2 dunkel. */
@@ -39,6 +41,17 @@ class Prefs(context: Context) {
     var folderBlur by BoolPref("folderBlur", true)
     var folderPreview by IntPref("folderPreview", 3)
 
+    /** Apps nebeneinander im offenen Ordner. */
+    var folderCols by IntPref("folderCols", 4)
+
+    /** Neu installierte Apps landen von selbst auf dem Startbildschirm. */
+    var newApps by BoolPref("newApps", false)
+
+    /** Schon bekannte Pakete. Fehlt die Liste, ist noch nichts verglichen worden. Gehört zum Gerät, nicht in die Sicherung. */
+    var knownPackages: Set<String>?
+        get() = raw.getStringSet(KNOWN, null)?.toSet()
+        set(v) = raw.edit().apply { if (v == null) remove(KNOWN) else putStringSet(KNOWN, v) }.apply()
+
     var folderLoop by BoolPref("folderLoop", false)
 
     /** Gilt für alle Ordner: Inhalt oben (false) oder in Daumennähe (true). */
@@ -52,6 +65,8 @@ class Prefs(context: Context) {
     var labelScale by IntPref("labelScale", 100)
     var labelColor by IntPref("labelColor", 0)
     var iconPack by StringPref("iconPack", "")
+    /** Form der App-Symbole, siehe IconShape. */
+    var iconShape by IntPref("iconShape", 0)
     var themedIcons by BoolPref("themedIcons", false)
     var wallpaperScroll by IntPref("wallpaperScroll", 2)
     var wallpaperWide by BoolPref("wallpaperWide", false)
@@ -86,8 +101,14 @@ class Prefs(context: Context) {
     fun setIconOverride(component: String, value: String?) =
         raw.edit().apply { if (value == null) remove("icon_$component") else putString("icon_$component", value) }.apply()
 
+    /** Selbst vergebener Name einer App oder null. */
+    fun appName(component: String): String? = raw.getString("name_$component", null)
+    fun setAppName(component: String, value: String?) =
+        raw.edit().apply { if (value.isNullOrBlank()) remove("name_$component") else putString("name_$component", value) }.apply()
+
     fun toJson() = JSONObject().also { o ->
         raw.all.forEach { (k, v) ->
+            if (k == KNOWN) return@forEach
             when (v) {
                 is Set<*> -> o.put(k, org.json.JSONArray().also { a -> v.forEach { e -> a.put(e) } })
                 else -> o.put(k, v)
@@ -99,6 +120,7 @@ class Prefs(context: Context) {
     fun fromJson(o: JSONObject) {
         val e = raw.edit().clear()
         for (k in o.keys()) {
+            if (k == KNOWN) continue
             when (val v = o.get(k)) {
                 is Boolean -> e.putBoolean(k, v)
                 is Int -> e.putInt(k, v)
@@ -112,9 +134,11 @@ class Prefs(context: Context) {
         rows = rows.coerceIn(3, 10)
         dockSlots = dockSlots.coerceIn(3, 7)
         folderPreview = folderPreview.coerceIn(2, 3)
+        folderCols = folderCols.coerceIn(3, 6)
         iconScale = iconScale.coerceIn(70, 140)
         labelScale = labelScale.coerceIn(0, 140)
         theme = theme.coerceIn(0, 2)
+        iconShape = iconShape.coerceIn(0, 6)
         widgetCorners = widgetCorners.coerceIn(0, 40)
         fanArea = fanArea.coerceIn(40, 200)
         fanTravel = fanTravel.coerceIn(8, 120)
@@ -138,6 +162,7 @@ class Prefs(context: Context) {
         operator fun setValue(t: Any?, p: Any?, v: String) = raw.edit().putString(key, v).apply()
     }
     companion object {
+        private const val KNOWN = "knownPackages"
         const val FAN_AREA = 110
         const val FAN_TRAVEL = 12
     }

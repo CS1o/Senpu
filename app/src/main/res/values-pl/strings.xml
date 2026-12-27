@@ -219,6 +219,13 @@
     <string name="licenses">Licencje</string>
     <string name="license_text">Wolne oprogramowanie na licencji GPL w wersji 3 lub nowszej. Bez gwarancji.</string>
     <string name="source_code">Kod źródłowy</string>
+    <string name="folder_cols">Aplikacje w rzędzie</string>
+    <string name="new_apps">Nowe aplikacje na ekranie głównym</string>
+    <string name="new_apps_text">Nowo zainstalowane aplikacje same dostają tam ikonę</string>
+    <string name="rename_app_text">Zostaw puste, aby przywrócić pierwotną nazwę</string>
+    <string name="icon_shape">Kształt ikon</string>
+    <string name="search_low">Pasek wyszukiwania na dole</string>
+    <string name="search_low_text">Pod dokiem, bliżej kciuka</string>
     <string name="own_wallpaper">Tapeta Senpu</string>
     <string name="own_wallpaper_text">Ciemny wir pasujący do logo</string>
     <string name="import_from">Z którego launchera?</string>
@@ -314,6 +321,15 @@
         <item>Średnia</item>
         <item>Pogrubiona</item>
         <item>Bardzo gruba</item>
+    </string-array>
+    <string-array name="icon_shapes">
+        <item>System</item>
+        <item>Koło</item>
+        <item>Poduszka</item>
+        <item>Zaokrąglony</item>
+        <item>Kwadrat</item>
+        <item>Kropla</item>
+        <item>Liść</item>
     </string-array>
     <plurals name="badge_description">
         <item quantity="one">%1$s, %2$d powiadomienie</item>

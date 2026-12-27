@@ -54,6 +54,7 @@ import io.github.cs1o.senpu.service.Badges
 import io.github.cs1o.senpu.service.LockService
 import io.github.cs1o.senpu.service.ImportService
 import io.github.cs1o.senpu.ui.Popup
+import io.github.cs1o.senpu.ui.dp
 import io.github.cs1o.senpu.ui.Drag
 import io.github.cs1o.senpu.ui.EditPanel
 import io.github.cs1o.senpu.ui.Home
@@ -153,6 +154,7 @@ class Launcher : Activity(), Apps.Listener {
         Badges.listeners += badgeListener
         wallpaper.addOnColorsChangedListener(colorListener, root.handler ?: android.os.Handler(mainLooper))
         core.repairComponents()
+        core.noteNewApps()
         applySettings()
         home.workspace.goTo(layout.mainPage, false)
         state?.getInt("widget", -1)?.takeIf { it >= 0 }?.let { id -> widgets.getAppWidgetInfo(id)?.let { pendingWidget = PendingWidget(id, it) } }
@@ -192,6 +194,7 @@ class Launcher : Activity(), Apps.Listener {
             recreate()
             return
         }
+        apps.checkDay()
         home.refresh()
         root.post { importResult() }
     }
@@ -252,6 +255,10 @@ class Launcher : Activity(), Apps.Listener {
         style.apply(prefs.iconScale, prefs.labelScale)
         style.folderGrid = prefs.folderPreview
         style.badges = prefs.badges
+        if (style.shape != prefs.iconShape) {
+            style.shape = prefs.iconShape
+            actionIcons.clear()
+        }
         updateColors(wallpaper.getWallpaperColors(WallpaperManager.FLAG_SYSTEM))
         home.applySettings()
         core.save()
@@ -285,6 +292,7 @@ class Launcher : Activity(), Apps.Listener {
     override fun onAppsChanged(removedPackage: String?) {
         removedPackage?.let { core.dropPackage(it) }
         core.repairComponents()
+        core.noteNewApps()
         home.rebuild()
         overlays.refresh()
     }
@@ -467,6 +475,35 @@ class Launcher : Activity(), Apps.Listener {
 
     fun uninstall(pkg: String) = open(Intent(Intent.ACTION_DELETE, Uri.fromParts("package", pkg, null)))
     fun appInfo(component: ComponentName) = guarded { apps.launcherApps.startAppDetailsActivity(component, apps.user, null, null) }
+
+    /** Eigener Name für eine App, gilt überall im Launcher, oder für einen Ordner. */
+    fun rename(i: Item) {
+        val app = if (i.kind == Kind.APP) apps.find(i.target) ?: return else null
+        val input = android.widget.EditText(this).apply {
+            setText(app?.label ?: i.title)
+            hint = app?.original ?: getString(R.string.folder)
+            inputType = android.text.InputType.TYPE_CLASS_TEXT or android.text.InputType.TYPE_TEXT_FLAG_CAP_SENTENCES
+            filters = arrayOf(android.text.InputFilter.LengthFilter(40))
+            setSelection(text.length)
+        }
+        val box = android.widget.FrameLayout(this).apply { setPadding(dp(20), dp(8), dp(20), 0); addView(input) }
+        val popup = Popup(this).setTitle(R.string.rename)
+        if (app != null) popup.setMessage(R.string.rename_app_text)
+        popup.setView(box)
+            .setPositiveButton(android.R.string.ok) { _, _ ->
+                val name = input.text.toString().trim()
+                if (app == null) {
+                    i.title = name
+                    changed()
+                } else {
+                    prefs.setAppName(app.key, name.takeIf { it != app.original })
+                    apps.reload(null)
+                }
+            }
+            .setNegativeButton(android.R.string.cancel, null)
+            .withKeyboard().show()
+        input.requestFocus()
+    }
 
     fun hide(app: App) {
         prefs.hidden = prefs.hidden + app.key

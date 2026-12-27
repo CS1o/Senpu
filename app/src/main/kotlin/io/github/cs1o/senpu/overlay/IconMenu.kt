@@ -59,12 +59,16 @@ class IconMenu(private val host: Launcher, private val root: TouchRoot, anchor: 
         when (item.kind) {
             Kind.APP -> app?.let { a ->
                 entry(R.drawable.ic_info, R.string.app_info) { host.appInfo(a.component) }
+                entry(R.drawable.ic_edit, R.string.rename) { host.rename(item) }
                 entry(R.drawable.ic_image, R.string.change_icon) { host.startActivity(IconActivity.intent(host, a.key)) }
                 if (a.key in host.prefs.hidden) entry(R.drawable.ic_eye, R.string.unhide) { host.prefs.hidden = host.prefs.hidden - a.key; host.changed() }
                 else entry(R.drawable.ic_eye_off, R.string.hide) { host.hide(a) }
                 if (isNew) entry(R.drawable.ic_home, R.string.to_home) { host.addToHome(item); host.toast(R.string.added) }
             }
-            Kind.FOLDER -> entry(R.drawable.ic_layers, R.string.dissolve) { FolderOverlay.dissolve(host, item) }
+            Kind.FOLDER -> {
+                entry(R.drawable.ic_edit, R.string.rename) { host.rename(item) }
+                entry(R.drawable.ic_layers, R.string.dissolve) { FolderOverlay.dissolve(host, item) }
+            }
             Kind.WIDGET, Kind.CLOCK -> {
                 if (item.kind == Kind.CLOCK) entry(R.drawable.ic_edit, R.string.clock_look) { host.startActivity(SettingsActivity.page(host, SettingsActivity.CLOCK).ownTask()) }
                 entry(R.drawable.ic_resize, R.string.resize) { root.addView(ResizeFrame(host, item), LayoutParams(MATCH, MATCH)) }

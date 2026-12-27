@@ -10,8 +10,8 @@ android {
         applicationId = "io.github.cs1o.senpu"
         minSdk = 31
         targetSdk = 36
-        versionCode = 8
-        versionName = "1.7"
+        versionCode = 9
+        versionName = "1.8"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
@@ -43,6 +43,8 @@ tasks.configureEach {
     if (name.startsWith("connected") && name.endsWith("AndroidTest")) {
         val tool = adbTool
         doFirst {
+            // Steht der Emulator als Ziel fest, stört ein anderes angeschlossenes Gerät nicht
+            if (System.getenv("ANDROID_SERIAL").orEmpty().startsWith("emulator-")) return@doFirst
             val process = ProcessBuilder(tool.get().asFile.path, "devices").redirectErrorStream(true).start()
             val phones = process.inputStream.bufferedReader().readLines()
                 .filter { it.contains('\t') }

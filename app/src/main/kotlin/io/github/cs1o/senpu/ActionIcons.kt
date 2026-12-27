@@ -7,11 +7,14 @@ import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.LinearGradient
 import android.graphics.Paint
+import android.graphics.Path
 import android.graphics.PorterDuff
 import android.graphics.PorterDuffXfermode
 import android.graphics.RadialGradient
+import android.graphics.RectF
 import android.graphics.Shader
 import io.github.cs1o.senpu.data.Actions
+import io.github.cs1o.senpu.ui.IconShape
 import io.github.cs1o.senpu.ui.Palette
 
 /** Icons für die eingebauten Funktionen. */
@@ -41,7 +44,9 @@ object ActionIcons {
         val canvas = Canvas(b)
         val inset = size / 24f
         val r = size * 0.28f
-        canvas.drawRoundRect(inset, inset, size - inset, size - inset, r, r, Paint(Paint.ANTI_ALIAS_FLAG or Paint.DITHER_FLAG).apply {
+        val box = RectF(inset, inset, size - inset, size - inset)
+        val path = IconShape.path(c.core.prefs.iconShape, box) ?: Path().apply { addRoundRect(box, r, r, Path.Direction.CW) }
+        canvas.drawPath(path, Paint(Paint.ANTI_ALIAS_FLAG or Paint.DITHER_FLAG).apply {
             when {
                 !p.own -> color = if (on) p.accent else p.accentSoft
                 on -> shader = LinearGradient(0f, 0f, size.toFloat(), size.toFloat(), p.primary, null, Shader.TileMode.CLAMP)

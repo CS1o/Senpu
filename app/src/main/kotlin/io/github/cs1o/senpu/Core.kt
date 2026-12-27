@@ -136,6 +136,37 @@ class Core(private val context: Context) {
         save()
     }
 
+    /**
+     * Legt Apps, die seit dem letzten Vergleich dazugekommen sind, auf den Startbildschirm. Der Vergleich mit einer
+     * gespeicherten Liste findet auch, was installiert wurde, während Senpu nicht lief. Beim ersten Mal wird nur gemerkt.
+     */
+    fun noteNewApps(): Boolean {
+        if (!prefs.newApps) {
+            if (prefs.knownPackages != null) prefs.knownPackages = null
+            return false
+        }
+        val now = apps.all.map { it.pkg }.toSet()
+        if (now.isEmpty()) return false
+        val known = prefs.knownPackages
+        // Bei einem Update oder deaktiviert fehlt eine App kurz in der Liste, neu ist sie danach nicht
+        val still = known.orEmpty().filter { it in now || installed(it) }
+        val next = still.toSet() + now
+        if (next == known) return false
+        prefs.knownPackages = next
+        if (known == null) return false
+        val placed = (layout.items + layout.items.flatMap { it.children }).filter { it.kind == Kind.APP }.map { it.target.substringBefore('/') }.toSet()
+        val fresh = apps.visible(false).filter { it.pkg !in known && it.pkg !in placed && it.pkg != context.packageName }.distinctBy { it.pkg }
+        fresh.forEach { a -> Grid.addAnywhere(layout, layout.newItem(Kind.APP).also { it.target = a.key }, prefs.cols, prefs.rows, layout.mainPage) }
+        if (fresh.isNotEmpty()) save()
+        return fresh.isNotEmpty()
+    }
+
+    private fun installed(pkg: String) = try {
+        context.packageManager.getPackageInfo(pkg, 0) != null
+    } catch (_: android.content.pm.PackageManager.NameNotFoundException) {
+        false
+    }
+
     fun repairComponents() {
         val pkgs = apps.all.groupBy { it.pkg }
         for (i in layout.items + layout.items.flatMap { it.children }) {

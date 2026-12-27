@@ -219,6 +219,13 @@
     <string name="licenses">Licences</string>
     <string name="license_text">Logiciel libre sous GPL, version 3 ou ultérieure. Sans garantie.</string>
     <string name="source_code">Code source</string>
+    <string name="folder_cols">Applis par ligne</string>
+    <string name="new_apps">Nouvelles applis sur l’écran d’accueil</string>
+    <string name="new_apps_text">Les applis installées y reçoivent une icône</string>
+    <string name="rename_app_text">Laisser vide pour reprendre le nom d’origine</string>
+    <string name="icon_shape">Forme des icônes</string>
+    <string name="search_low">Barre de recherche en bas</string>
+    <string name="search_low_text">Sous le dock, plus près du pouce</string>
     <string name="own_wallpaper">Fond Senpu</string>
     <string name="own_wallpaper_text">Tourbillon sombre assorti au logo</string>
     <string name="import_from">Depuis quel launcher ?</string>
@@ -314,6 +321,15 @@
         <item>Moyenne</item>
         <item>Grasse</item>
         <item>Très grasse</item>
+    </string-array>
+    <string-array name="icon_shapes">
+        <item>Système</item>
+        <item>Rond</item>
+        <item>Coussin</item>
+        <item>Arrondi</item>
+        <item>Carré</item>
+        <item>Goutte</item>
+        <item>Feuille</item>
     </string-array>
     <plurals name="badge_description">
         <item quantity="one">%1$s, %2$d notification</item>

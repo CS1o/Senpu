@@ -13,12 +13,15 @@ import android.os.UserHandle
 import java.text.Collator
 import java.util.concurrent.Executors
 
-class App(val info: LauncherActivityInfo, val label: String) {
+/** [label] ist der angezeigte Name, [original] der von der App selbst. */
+class App(val info: LauncherActivityInfo, val label: String, val original: String = label) {
     val component: ComponentName = info.componentName
     val key: String = component.flattenToShortString()
     val pkg: String = component.packageName
     val folded: String = T9.fold(label)
     val digits: String = T9.digits(folded)
+    /** Umbenannte Apps findet die Suche auch unter dem alten Namen. */
+    val foldedOriginal: String? = if (original == label) null else T9.fold(original)
 
     /** Buchstabe für die Leiste rechts. */
     val letter: Char = folded.firstOrNull { it.isLetterOrDigit() }?.let { if (it in 'a'..'z') it.uppercaseChar() else '#' } ?: '#'
@@ -75,7 +78,10 @@ class Apps(private val context: Context, private val prefs: Prefs, private val i
     private fun query(): List<App> {
         val collator = Collator.getInstance()
         return launcherApps.getActivityList(null, user)
-            .map { App(it, it.label?.toString()?.trim().orEmpty().ifEmpty { it.componentName.packageName }) }
+            .map { info ->
+                val own = info.label?.toString()?.trim().orEmpty().ifEmpty { info.componentName.packageName }
+                App(info, prefs.appName(info.componentName.flattenToShortString()) ?: own, own)
+            }
             .distinctBy { it.key }
             .sortedWith { a, b -> collator.compare(a.label, b.label) }
     }
@@ -103,6 +109,19 @@ class Apps(private val context: Context, private val prefs: Prefs, private val i
     fun resetIcons() {
         cache.clear()
         icons.reset()
+        loadIcons()
+    }
+
+    private var day = java.time.LocalDate.now()
+
+    /** Kalender-Icons mit Tageszahl gelten nur für heute. */
+    fun checkDay() {
+        val now = java.time.LocalDate.now()
+        if (now == day) return
+        day = now
+        val old = all.filter { icons.isDaily(it) }
+        if (old.isEmpty()) return
+        old.forEach { cache -= it.key }
         loadIcons()
     }
 
@@ -148,7 +167,10 @@ class Apps(private val context: Context, private val prefs: Prefs, private val i
     fun search(text: String, t9: Boolean): List<App> {
         val needle = if (t9) text else T9.fold(text).trim()
         return visible(prefs.hiddenInSearch)
-            .mapNotNull { a -> T9.rank(if (t9) a.digits else a.folded, needle).takeIf { it >= 0 }?.let { a to it } }
+            .mapNotNull { a ->
+                val names = listOfNotNull(a.folded, a.foldedOriginal).map { if (t9) T9.digits(it) else it }
+                names.map { T9.rank(it, needle) }.filter { it >= 0 }.minOrNull()?.let { a to it }
+            }
             .sortedWith(compareBy({ it.second }, { -launches(it.first.key) }))
             .map { it.first }
     }

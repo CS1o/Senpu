@@ -219,6 +219,13 @@
     <string name="licenses">लाइसेंस</string>
     <string name="license_text">GPL संस्करण 3 या उसके बाद के तहत मुक्त सॉफ़्टवेयर। कोई वारंटी नहीं।</string>
     <string name="source_code">सोर्स कोड</string>
+    <string name="folder_cols">प्रति पंक्ति ऐप्लिकेशन</string>
+    <string name="new_apps">नए ऐप्लिकेशन होम स्क्रीन पर</string>
+    <string name="new_apps_text">नए इंस्टॉल किए गए ऐप्लिकेशन का आइकॉन वहाँ अपने आप आता है</string>
+    <string name="rename_app_text">मूल नाम के लिए खाली छोड़ें</string>
+    <string name="icon_shape">आइकॉन का आकार</string>
+    <string name="search_low">खोज बार नीचे</string>
+    <string name="search_low_text">डॉक के नीचे, अंगूठे के पास</string>
     <string name="own_wallpaper">Senpu वॉलपेपर</string>
     <string name="own_wallpaper_text">लोगो से मेल खाता गहरा भंवर</string>
     <string name="import_from">किस लॉन्चर से?</string>
@@ -314,6 +321,15 @@
         <item>मध्यम</item>
         <item>मोटा</item>
         <item>बहुत मोटा</item>
+    </string-array>
+    <string-array name="icon_shapes">
+        <item>सिस्टम</item>
+        <item>गोल</item>
+        <item>कुशन</item>
+        <item>गोल कोने</item>
+        <item>चौकोर</item>
+        <item>बूंद</item>
+        <item>पत्ती</item>
     </string-array>
     <plurals name="badge_description">
         <item quantity="one">%1$s, %2$d सूचना</item>

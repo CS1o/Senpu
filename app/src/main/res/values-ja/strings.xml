@@ -219,6 +219,13 @@
     <string name="licenses">ライセンス</string>
     <string name="license_text">GPL バージョン 3 以降の自由ソフトウェアです。無保証です。</string>
     <string name="source_code">ソースコード</string>
+    <string name="folder_cols">1行のアプリ数</string>
+    <string name="new_apps">新しいアプリをホーム画面に追加</string>
+    <string name="new_apps_text">インストールしたアプリのアイコンを自動で置きます</string>
+    <string name="rename_app_text">空欄にすると元の名前に戻ります</string>
+    <string name="icon_shape">アイコンの形</string>
+    <string name="search_low">検索バーを下に置く</string>
+    <string name="search_low_text">ドックの下、親指の近く</string>
     <string name="own_wallpaper">Senpuの壁紙</string>
     <string name="own_wallpaper_text">ロゴに合う暗い旋風</string>
     <string name="import_from">どのランチャーから？</string>
@@ -314,6 +321,15 @@
         <item>中</item>
         <item>太字</item>
         <item>極太</item>
+    </string-array>
+    <string-array name="icon_shapes">
+        <item>システム</item>
+        <item>丸</item>
+        <item>クッション</item>
+        <item>角丸</item>
+        <item>四角</item>
+        <item>しずく</item>
+        <item>葉</item>
     </string-array>
     <plurals name="badge_description">
         <item quantity="other">%1$s、通知%2$d件</item>

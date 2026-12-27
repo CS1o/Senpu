@@ -2,6 +2,16 @@
 
 The app is called Senpu since 1.5. The versions before that were private test versions.
 
+## 1.8 (2026-12-27)
+
+- Folders: choose how many apps fit in a row, from 3 to 6
+- Newly installed apps can be placed on the home screen automatically, off by default
+- Rename apps in the menu of an icon, the search still finds the old name
+- Icon shapes: round, cushion, rounded, square, drop or leaf
+- Search bar can sit below the dock
+- Icon packs: calendar icons show the current day
+- More icon packs are found, including those from OnePlus. If a pack knows only an older version of an app, its icon is used anyway
+
 ## 1.7 (2026-12-27)
 
 - Released under the GNU GPL, version 3 or later. License texts and source code link in the settings

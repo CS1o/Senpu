@@ -161,8 +161,10 @@ class SettingsActivity : Screen() {
         pick(R.string.effect, resources.getStringArray(R.array.effects).toList(), prefs.effect) { prefs.effect = it; touched() }
         toggle(R.string.loop, R.string.loop_text, prefs.loop) { prefs.loop = it; touched() }
         toggle(R.string.lock_icons, R.string.lock_icons_text, prefs.locked) { prefs.locked = it }
+        toggle(R.string.new_apps, R.string.new_apps_text, prefs.newApps) { prefs.newApps = it; core.noteNewApps() }
         section(R.string.search)
-        toggle(R.string.search_bar, 0, prefs.searchBar) { prefs.searchBar = it; touched() }
+        toggle(R.string.search_bar, 0, prefs.searchBar) { prefs.searchBar = it; touched(); build() }
+        if (prefs.searchBar) toggle(R.string.search_low, R.string.search_low_text, prefs.searchLow) { prefs.searchLow = it; touched() }
         toggle(R.string.t9, R.string.t9_text, prefs.t9) { prefs.t9 = it; touched() }
         section(R.string.dock)
         slider(R.string.dock_slots, 3, 7, prefs.dockSlots, "") { prefs.dockSlots = it; touched() }
@@ -202,10 +204,12 @@ class SettingsActivity : Screen() {
         preview()
         slider(R.string.icon_size, 70, 140, prefs.iconScale, " %") { prefs.iconScale = it; touched(); updatePreview() }
         slider(R.string.label_size, 0, 140, prefs.labelScale, " %") { prefs.labelScale = it; touched(); updatePreview() }
+        section(R.string.icon_shape)
+        add(ShapeRow(this, p, prefs.iconShape) { prefs.iconShape = it; touched(true); redraw() })
         section(0)
         val packs = listOf("" to getString(R.string.pack_none)) + IconPack.installed(this)
-        pick(R.string.icon_pack, packs.map { it.second }, packs.indexOfFirst { it.first == prefs.iconPack }.coerceAtLeast(0)) { prefs.iconPack = packs[it].first; touched(true) }
-        if (Build.VERSION.SDK_INT >= 33) toggle(R.string.themed_icons, R.string.themed_icons_text, prefs.themedIcons) { prefs.themedIcons = it; touched(true) }
+        pick(R.string.icon_pack, packs.map { it.second }, packs.indexOfFirst { it.first == prefs.iconPack }.coerceAtLeast(0)) { prefs.iconPack = packs[it].first; touched(true); redraw() }
+        if (Build.VERSION.SDK_INT >= 33) toggle(R.string.themed_icons, R.string.themed_icons_text, prefs.themedIcons) { prefs.themedIcons = it; touched(true); redraw() }
         pick(R.string.label_color, resources.getStringArray(R.array.label_colors).toList(), prefs.labelColor) { prefs.labelColor = it; touched() }
         toggle(R.string.badges, if (Badges.allowed(this)) R.string.badges_text else R.string.badges_permission, prefs.badges && Badges.allowed(this)) {
             prefs.badges = it
@@ -219,6 +223,7 @@ class SettingsActivity : Screen() {
         pick(R.string.drawer_style, resources.getStringArray(R.array.drawer_styles).toList(), prefs.drawerStyle) { prefs.drawerStyle = it }
         section(R.string.folders)
         pick(R.string.folder_preview, listOf("2 × 2", "3 × 3"), prefs.folderPreview - 2) { prefs.folderPreview = it + 2; touched() }
+        slider(R.string.folder_cols, 3, 6, prefs.folderCols, "") { prefs.folderCols = it; touched() }
         toggle(R.string.folder_loop, R.string.folder_loop_text, prefs.folderLoop) { prefs.folderLoop = it }
         section(R.string.hidden_apps)
         action(R.string.hide_apps, resources.getQuantityString(R.plurals.hidden_count, prefs.hidden.size, prefs.hidden.size)) { hiddenDialog() }
@@ -447,12 +452,16 @@ class SettingsActivity : Screen() {
     private var previewRow: LinearLayout? = null
 
     private fun preview() {
-        val r = row { setPadding(dp(12), dp(12), dp(12), 0) }
+        val r = row {
+            setPadding(dp(12), dp(12), dp(12), dp(8))
+            // Farbiger Grund, sonst verschwindet die Form weißer Icons auf der weißen Karte
+            background = android.graphics.drawable.InsetDrawable(rounded(p.accentSoft, dp(20f).toFloat()), dp(10))
+        }
         core.apps.all.take(4).forEach { a ->
             r.addView(IconView(this, previewStyle).apply {
                 surfaceColor = p.text
                 label = a.label
-                bitmap = core.apps.icon(a.key)
+                bitmap = (if (core.iconsChanged) null else core.apps.icon(a.key)) ?: core.icons.forApp(a)
                 isClickable = false
                 isLongClickable = false
             }, LinearLayout.LayoutParams(0, dp(112), 1f))
@@ -460,6 +469,13 @@ class SettingsActivity : Screen() {
         previewRow = r
         add(r)
         updatePreview()
+    }
+
+    /** Die Vorschau zeigt Pack und Form sofort, der Startbildschirm lädt sie beim Zurückkehren. */
+    private fun redraw() {
+        core.icons.reset()
+        val shown = core.apps.all.take(4)
+        previewRow?.let { r -> for (i in 0 until minOf(r.childCount, shown.size)) (r.getChildAt(i) as IconView).bitmap = core.icons.forApp(shown[i]) }
     }
 
     private fun updatePreview() {
@@ -583,6 +599,8 @@ class SettingsActivity : Screen() {
             val text = String(out.toByteArray(), Charsets.UTF_8)
             core.replaceLayout(core.store.restore(text, prefs))
             core.layoutReplaced = true
+            // Namen und Sichtbarkeit stammen jetzt aus der Sicherung
+            core.apps.reload(null)
             touched(true)
             toast(R.string.restore_done)
             build()

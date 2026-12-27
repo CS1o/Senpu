@@ -219,6 +219,13 @@
     <string name="licenses">Licenties</string>
     <string name="license_text">Vrije software onder de GPL, versie 3 of nieuwer. Zonder garantie.</string>
     <string name="source_code">Broncode</string>
+    <string name="folder_cols">Apps per rij</string>
+    <string name="new_apps">Nieuwe apps op het startscherm</string>
+    <string name="new_apps_text">Pas geïnstalleerde apps krijgen daar vanzelf een pictogram</string>
+    <string name="rename_app_text">Laat leeg voor de oorspronkelijke naam</string>
+    <string name="icon_shape">Pictogramvorm</string>
+    <string name="search_low">Zoekbalk onderaan</string>
+    <string name="search_low_text">Onder het dock, dichter bij je duim</string>
     <string name="own_wallpaper">Senpu-achtergrond</string>
     <string name="own_wallpaper_text">Donkere werveling die bij het logo past</string>
     <string name="import_from">Van welke launcher?</string>
@@ -314,6 +321,15 @@
         <item>Medium</item>
         <item>Vet</item>
         <item>Extra vet</item>
+    </string-array>
+    <string-array name="icon_shapes">
+        <item>Systeem</item>
+        <item>Rond</item>
+        <item>Kussen</item>
+        <item>Afgerond</item>
+        <item>Vierkant</item>
+        <item>Druppel</item>
+        <item>Blad</item>
     </string-array>
     <plurals name="badge_description">
         <item quantity="one">%1$s, %2$d melding</item>

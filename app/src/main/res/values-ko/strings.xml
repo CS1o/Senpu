@@ -219,6 +219,13 @@
     <string name="licenses">라이선스</string>
     <string name="license_text">GPL 버전 3 이상을 따르는 자유 소프트웨어입니다. 보증은 없습니다.</string>
     <string name="source_code">소스 코드</string>
+    <string name="folder_cols">한 줄의 앱 수</string>
+    <string name="new_apps">새 앱을 홈 화면에 추가</string>
+    <string name="new_apps_text">새로 설치한 앱의 아이콘이 자동으로 놓입니다</string>
+    <string name="rename_app_text">비워 두면 원래 이름을 씁니다</string>
+    <string name="icon_shape">아이콘 모양</string>
+    <string name="search_low">검색창을 아래에</string>
+    <string name="search_low_text">독 아래, 엄지에 더 가깝게</string>
     <string name="own_wallpaper">Senpu 배경화면</string>
     <string name="own_wallpaper_text">로고와 어울리는 어두운 소용돌이</string>
     <string name="import_from">어느 런처에서 가져올까요?</string>
@@ -314,6 +321,15 @@
         <item>중간</item>
         <item>굵게</item>
         <item>아주 굵게</item>
+    </string-array>
+    <string-array name="icon_shapes">
+        <item>시스템</item>
+        <item>원형</item>
+        <item>쿠션</item>
+        <item>둥근 사각형</item>
+        <item>사각형</item>
+        <item>물방울</item>
+        <item>잎</item>
     </string-array>
     <plurals name="badge_description">
         <item quantity="other">%1$s, 알림 %2$d개</item>

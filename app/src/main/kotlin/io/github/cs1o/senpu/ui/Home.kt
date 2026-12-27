@@ -49,16 +49,24 @@ class Home(private val host: Launcher) : FrameLayout(host), DropTarget {
         clipChildren = false
         column.clipChildren = false
         column.clipToPadding = false
-        column.addView(searchBar, LinearLayout.LayoutParams(MATCH, dp(48)).apply { setMargins(dp(16), dp(8), dp(16), dp(4)) })
         column.addView(workspace, LinearLayout.LayoutParams(MATCH, 0, 1f))
         column.addView(indicator, LinearLayout.LayoutParams(MATCH, dp(18)))
         column.addView(dock, LinearLayout.LayoutParams(MATCH, dp(84)))
+        placeSearch()
         addView(topShade, LayoutParams(MATCH, 0, Gravity.TOP))
         addView(column, LayoutParams(MATCH, MATCH))
         workspace.onPosition = { onPosition(it) }
         workspace.onPageSettled = { host.takeIf { editing }?.let { onEditPage?.invoke() } }
         dock.setPadding(dp(10), 0, dp(10), 0)
         dock.hintColor = host.style.labelColor
+    }
+
+    /** Oben über den Seiten oder ganz unten unter dem Dock. */
+    private fun placeSearch() {
+        val low = host.prefs.searchLow
+        if (searchBar.parent != null && column.indexOfChild(searchBar) == (if (low) column.childCount - 1 else 0)) return
+        searchBar.removeSelf()
+        column.addView(searchBar, if (low) -1 else 0, LinearLayout.LayoutParams(MATCH, dp(48)).apply { setMargins(dp(16), if (low) dp(4) else dp(8), dp(16), if (low) dp(10) else dp(4)) })
     }
 
     var onEditPage: (() -> Unit)? = null
@@ -104,6 +112,7 @@ class Home(private val host: Launcher) : FrameLayout(host), DropTarget {
         workspace.effect = Effect.entries.getOrElse(p.effect) { Effect.CLASSIC }
         searchBar.visibility = if (p.searchBar) VISIBLE else GONE
         searchBar.t9 = p.t9
+        placeSearch()
         dock.cols = p.dockSlots
         dock.layoutParams = (dock.layoutParams as LinearLayout.LayoutParams).apply {
             height = host.style.iconSize + dp(22) + if (p.dockLabels) (host.style.textSize * 1.4f).toInt() + host.style.gap else 0
@@ -228,7 +237,7 @@ class Home(private val host: Launcher) : FrameLayout(host), DropTarget {
 
     /** Beim Ziehen liegen „Entfernen“ und „Deinstallieren“ über der Suchleiste. */
     fun hideSearch(on: Boolean) {
-        if (!editing) searchBar.animate().alpha(if (on) 0f else 1f).setDuration(150).start()
+        if (!editing && !host.prefs.searchLow) searchBar.animate().alpha(if (on) 0f else 1f).setDuration(150).start()
     }
 
     // --- Gesten --------------------------------------------------------------------------

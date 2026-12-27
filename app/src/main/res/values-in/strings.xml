@@ -219,6 +219,13 @@
     <string name="licenses">Lisensi</string>
     <string name="license_text">Perangkat lunak bebas di bawah GPL, versi 3 atau lebih baru. Tanpa garansi.</string>
     <string name="source_code">Kode sumber</string>
+    <string name="folder_cols">Aplikasi per baris</string>
+    <string name="new_apps">Aplikasi baru di layar utama</string>
+    <string name="new_apps_text">Aplikasi yang baru dipasang mendapat ikon di sana</string>
+    <string name="rename_app_text">Kosongkan untuk memakai nama asli</string>
+    <string name="icon_shape">Bentuk ikon</string>
+    <string name="search_low">Bilah pencarian di bawah</string>
+    <string name="search_low_text">Di bawah dock, lebih dekat ke ibu jari</string>
     <string name="own_wallpaper">Wallpaper Senpu</string>
     <string name="own_wallpaper_text">Pusaran gelap yang serasi dengan logo</string>
     <string name="import_from">Dari launcher mana?</string>
@@ -314,6 +321,15 @@
         <item>Sedang</item>
         <item>Tebal</item>
         <item>Sangat tebal</item>
+    </string-array>
+    <string-array name="icon_shapes">
+        <item>Sistem</item>
+        <item>Bulat</item>
+        <item>Bantal</item>
+        <item>Membulat</item>
+        <item>Kotak</item>
+        <item>Tetes</item>
+        <item>Daun</item>
     </string-array>
     <plurals name="badge_description">
         <item quantity="other">%1$s, %2$d notifikasi</item>

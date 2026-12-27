@@ -9,7 +9,6 @@ import android.graphics.Color
 import android.graphics.Paint
 import android.graphics.RectF
 import android.graphics.Typeface
-import android.text.InputType
 import android.text.TextPaint
 import android.text.TextUtils
 import android.view.Gravity
@@ -18,7 +17,6 @@ import android.view.VelocityTracker
 import android.view.View
 import android.view.ViewConfiguration
 import android.view.ViewGroup
-import android.widget.EditText
 import android.widget.FrameLayout
 import android.widget.HorizontalScrollView
 import android.widget.LinearLayout
@@ -116,23 +114,7 @@ class FolderOverlay(host: Launcher, start: Item) : Overlay(host), DropTarget {
     }
 
     private fun rename() {
-        val f = current ?: return
-        val input = EditText(host).apply {
-            setText(f.title)
-            hint = host.getString(R.string.folder)
-            inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_FLAG_CAP_SENTENCES
-            setSelection(text.length)
-            filters = arrayOf(android.text.InputFilter.LengthFilter(40))
-        }
-        val box = FrameLayout(host).apply { setPadding(dp(20), dp(8), dp(20), 0); addView(input) }
-        Popup(host).setTitle(R.string.rename).setView(box)
-            .setPositiveButton(android.R.string.ok) { _, _ ->
-                f.title = input.text.toString().trim()
-                host.changed()
-            }
-            .setNegativeButton(android.R.string.cancel, null)
-            .withKeyboard().show()
-        input.requestFocus()
+        host.rename(current ?: return)
     }
 
     private fun sort() {
@@ -201,7 +183,7 @@ class FolderOverlay(host: Launcher, start: Item) : Overlay(host), DropTarget {
 /** Inhalt eines Ordners. Rutscht als Ganzes nach oben oder unten und scrollt, wenn er zu lang ist. */
 @SuppressLint("ViewConstructor")
 private class FolderPage(private val host: Launcher, private val folder: Item, private val owner: FolderOverlay) : ViewGroup(host) {
-    private val columns = 4
+    private val columns get() = host.prefs.folderCols
     private val cellH = host.style.iconSize + (host.style.textSize * 1.4f).toInt() + dp(30)
     private var offset = Float.NaN
     private var order = ArrayList<Item>()

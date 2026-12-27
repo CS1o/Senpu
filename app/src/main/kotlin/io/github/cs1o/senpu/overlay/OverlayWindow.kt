@@ -65,6 +65,7 @@ class OverlayWindow(private val host: Launcher) {
     private var keyboard = 0
 
     val isEmpty get() = stack.isEmpty()
+    val top: Overlay? get() = stack.lastOrNull()
     val blurs get() = host.prefs.folderBlur && host.windowManager.isCrossWindowBlurEnabled
 
     fun show(o: Overlay) {

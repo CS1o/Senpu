@@ -219,6 +219,13 @@
     <string name="licenses">许可证</string>
     <string name="license_text">基于 GPL 第 3 版或更高版本的自由软件，不提供任何担保。</string>
     <string name="source_code">源代码</string>
+    <string name="folder_cols">每行应用数</string>
+    <string name="new_apps">新应用显示在主屏幕</string>
+    <string name="new_apps_text">新安装的应用会自动在主屏幕上放置图标</string>
+    <string name="rename_app_text">留空则恢复原名</string>
+    <string name="icon_shape">图标形状</string>
+    <string name="search_low">搜索栏置于底部</string>
+    <string name="search_low_text">在底栏下方，更靠近拇指</string>
     <string name="own_wallpaper">Senpu 壁纸</string>
     <string name="own_wallpaper_text">与标志相配的深色旋风</string>
     <string name="import_from">从哪个启动器迁移？</string>
@@ -314,6 +321,15 @@
         <item>中等</item>
         <item>粗</item>
         <item>特粗</item>
+    </string-array>
+    <string-array name="icon_shapes">
+        <item>系统</item>
+        <item>圆形</item>
+        <item>枕形</item>
+        <item>圆角</item>
+        <item>方形</item>
+        <item>水滴</item>
+        <item>叶形</item>
     </string-array>
     <plurals name="badge_description">
         <item quantity="other">%1$s，%2$d 条通知</item>

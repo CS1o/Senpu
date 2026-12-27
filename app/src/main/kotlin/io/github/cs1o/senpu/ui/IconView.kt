@@ -23,6 +23,7 @@ class IconStyle(context: Context) {
     var shadow = true
     var badges = true
     var folderGrid = 3
+    var shape = IconShape.SYSTEM
     var badgeColor = 0
     var badgeText = 0
     var mark = 0
@@ -117,9 +118,10 @@ class IconView(context: Context, val style: IconStyle) : View(context) {
         val dark = surfaceColor == null && style.labelColor != Color.WHITE
         fill.color = if (dark) Color.BLACK.alpha(0.16f) else Color.WHITE.alpha(0.26f)
         val r = box.width() * 0.3f
-        c.drawRoundRect(box, r, r, fill)
+        val path = IconShape.path(style.shape, box)
+        if (path == null) c.drawRoundRect(box, r, r, fill) else c.drawPath(path, fill)
         val n = style.folderGrid
-        val pad = box.width() * 0.13f
+        val pad = box.width() * IconShape.folderPadding(style.shape)
         val gap = box.width() * (if (n == 2) 0.07f else 0.05f)
         val cell = (box.width() - 2 * pad - (n - 1) * gap) / n
         val left = box.left + pad
