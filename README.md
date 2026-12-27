@@ -6,7 +6,7 @@
 
 <p align="center"><b>旋風</b> · <i>whirlwind</i></p>
 
-<p align="center">A home screen for Android with a menu that unfolds from the corner like a fan.<br>No ads, no tracking, no internet permission.</p>
+<p align="center">A nice Launcher for Android with a menu that unfolds from the corner like a fan.<br>No ads, no tracking, no internet permission.</p>
 
 ---
 
