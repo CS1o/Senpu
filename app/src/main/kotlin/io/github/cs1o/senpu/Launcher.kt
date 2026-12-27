@@ -48,6 +48,7 @@ import io.github.cs1o.senpu.overlay.T9Overlay
 import io.github.cs1o.senpu.overlay.WidgetPicker
 import io.github.cs1o.senpu.screen.Auth
 import io.github.cs1o.senpu.screen.SettingsActivity
+import io.github.cs1o.senpu.screen.SettingsActivity.Companion.ownTask
 import io.github.cs1o.senpu.service.Badges
 import io.github.cs1o.senpu.service.LockService
 import io.github.cs1o.senpu.service.ImportService
@@ -404,7 +405,7 @@ class Launcher : Activity(), Apps.Listener {
             Actions.PANEL -> overlays.show(PanelOverlay(this))
             Actions.FAN -> overlays.show(FanOverlay(this, false))
             Actions.HIDDEN -> openHidden()
-            Actions.SETTINGS -> startActivity(Intent(this, SettingsActivity::class.java))
+            Actions.SETTINGS -> startActivity(Intent(this, SettingsActivity::class.java).ownTask())
             else -> if (action.startsWith(Actions.APP)) apps.find(action.substring(Actions.APP.length))?.let { launch(it, null) } ?: toast(R.string.app_missing)
         }
     }
@@ -638,7 +639,7 @@ class Launcher : Activity(), Apps.Listener {
             ) { _, i ->
                 when (i) {
                     0 -> ImportService.ask(this, old)
-                    1 -> startActivity(SettingsActivity.page(this, SettingsActivity.SYSTEM))
+                    1 -> startActivity(SettingsActivity.page(this, SettingsActivity.SYSTEM).ownTask())
                     else -> default()
                 }
             }

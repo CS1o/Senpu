@@ -15,6 +15,7 @@ import io.github.cs1o.senpu.data.Actions
 import io.github.cs1o.senpu.data.Kind
 import io.github.cs1o.senpu.overlay.NewFolderOverlay
 import io.github.cs1o.senpu.overlay.ShortcutPicker
+import io.github.cs1o.senpu.screen.SettingsActivity.Companion.ownTask
 import io.github.cs1o.senpu.screen.WallpaperActivity
 
 /** Leiste im Bearbeitungsmodus: Seiten verwalten, Widgets, Verknüpfungen, Hintergrund und Effekte. */
@@ -141,7 +142,7 @@ class EditPanel(private val host: Launcher, start: Int) : FrameLayout(host) {
                 listOfNotNull(Actions.DRAWER, Actions.T9.takeIf { host.prefs.t9 }, Actions.SEARCH, Actions.LOCK, Actions.HIDDEN, Actions.SETTINGS).forEach { own(it) }
             }
             2 -> {
-                tile(R.drawable.ic_image, host.getString(R.string.own_picture)) { host.startActivity(Intent(host, WallpaperActivity::class.java)) }
+                tile(R.drawable.ic_image, host.getString(R.string.own_picture)) { host.startActivity(Intent(host, WallpaperActivity::class.java).ownTask()) }
                 tile(R.drawable.ic_layers, host.getString(R.string.system_wallpaper)) {
                     host.guarded { host.startActivity(Intent.createChooser(Intent(Intent.ACTION_SET_WALLPAPER), host.getString(R.string.wallpaper))) }
                 }

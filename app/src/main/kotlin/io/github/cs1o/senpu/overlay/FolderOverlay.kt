@@ -7,6 +7,7 @@ import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.Paint
 import android.graphics.RectF
+import android.graphics.Typeface
 import android.text.InputType
 import android.text.TextPaint
 import android.text.TextUtils
@@ -31,6 +32,7 @@ import io.github.cs1o.senpu.ui.EASE_OUT
 import io.github.cs1o.senpu.ui.IconView
 import io.github.cs1o.senpu.ui.MATCH
 import io.github.cs1o.senpu.ui.Pager
+import io.github.cs1o.senpu.ui.Palette
 import io.github.cs1o.senpu.ui.alpha
 import io.github.cs1o.senpu.ui.column
 import io.github.cs1o.senpu.ui.dp
@@ -44,7 +46,7 @@ import kotlin.math.roundToInt
 @SuppressLint("ViewConstructor")
 class FolderOverlay(host: Launcher, start: Item) : Overlay(host), DropTarget {
     private var folders = host.layout.folders()
-    private val titles = FolderTitle(host) { rename() }
+    private val titles = FolderTitle(host, p) { rename() }
     private val pager = Pager(host).apply { selfTouch = true; loop = host.prefs.folderLoop }
     private val pageOf get() = pager.pages.getOrNull(pager.current) as? FolderPage
     private val current get() = folders.getOrNull(pager.current)
@@ -56,8 +58,7 @@ class FolderOverlay(host: Launcher, start: Item) : Overlay(host), DropTarget {
         val buttons = host.row {
             gravity = Gravity.CENTER
             setPadding(dp(8), 0, dp(8), 0)
-            val fill = Color.WHITE.alpha(0.18f)
-            fun b(text: Int, click: () -> Unit) = addView(host.pill(host.getString(text), fill, Color.WHITE) { click() }, LinearLayout.LayoutParams(-2, -2).apply { setMargins(dp(5), 0, dp(5), 0) })
+            fun b(text: Int, click: () -> Unit) = addView(host.pill(host.getString(text), p.accentSoft, p.onAccentSoft) { click() }, LinearLayout.LayoutParams(-2, -2).apply { setMargins(dp(5), 0, dp(5), 0) })
             b(R.string.add_apps) { addApps() }
             b(R.string.sort) { sort() }
             b(R.string.dissolve) { current?.let { close(); dissolve(host, it) } }
@@ -415,16 +416,21 @@ private class FolderPage(private val host: Launcher, private val folder: Item, p
     }
 }
 
-/** Name des aktuellen Ordners. Beim Wischen blendet er aus und der nächste ein, Nachbarn stehen nie daneben. */
+/** Name des aktuellen Ordners auf einer Fläche in den Farben der App, lesbar auf jedem Hintergrundbild. Beim Wischen blendet er aus und der nächste ein, Nachbarn stehen nie daneben. */
 @SuppressLint("ViewConstructor")
-private class FolderTitle(context: Context, onTap: () -> Unit) : View(context) {
+private class FolderTitle(context: Context, private val p: Palette, onTap: () -> Unit) : View(context) {
     var titles: List<String> = emptyList()
         set(v) { field = v; contentDescription = current; invalidate() }
     var position = 0f
         set(v) { field = v; contentDescription = current; invalidate() }
     /** Bei Endlos-Wechsel läuft die Position über den Rand hinaus. */
     private val current get() = if (titles.isEmpty()) "" else titles[Math.floorMod(position.roundToInt(), titles.size)]
-    private val paint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.WHITE; textAlign = Paint.Align.CENTER; textSize = context.sp(26f) }
+    private val paint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
+        textAlign = Paint.Align.CENTER
+        textSize = context.sp(24f)
+        typeface = Typeface.create(Typeface.DEFAULT, 600, false)
+    }
+    private val fill = Paint(Paint.ANTI_ALIAS_FLAG)
 
     init {
         setOnClickListener { onTap() }
@@ -432,8 +438,15 @@ private class FolderTitle(context: Context, onTap: () -> Unit) : View(context) {
 
     override fun onDraw(c: Canvas) {
         val d = position.roundToInt() - position
-        paint.alpha = (255 * (1f - 2f * abs(d))).toInt().coerceIn(0, 255)
-        val text = TextUtils.ellipsize(current, paint, (width - dp(48)).toFloat(), TextUtils.TruncateAt.END)
-        c.drawText(text, 0, text.length, width / 2f + d * width * 0.4f, height / 2f + context.sp(9f), paint)
+        val seen = (1f - 2f * abs(d)).coerceIn(0f, 1f)
+        val text = TextUtils.ellipsize(current, paint, (width - dp(96)).toFloat(), TextUtils.TruncateAt.END)
+        if (text.isEmpty()) return
+        val x = width / 2f + d * width * 0.4f
+        val half = paint.measureText(text, 0, text.length) / 2f + dp(22)
+        val h = minOf(height / 2f, context.sp(24f))
+        fill.color = p.card.alpha(seen)
+        c.drawRoundRect(x - half, height / 2f - h, x + half, height / 2f + h, h, h, fill)
+        paint.color = p.accent.alpha(seen)
+        c.drawText(text, 0, text.length, x, height / 2f - (paint.ascent() + paint.descent()) / 2f, paint)
     }
 }

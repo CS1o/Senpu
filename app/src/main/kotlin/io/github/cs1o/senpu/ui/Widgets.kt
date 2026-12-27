@@ -5,14 +5,23 @@ import android.appwidget.AppWidgetHostView
 import android.appwidget.AppWidgetProviderInfo
 import android.content.Context
 import android.graphics.Canvas
+import android.graphics.Color
 import android.graphics.Paint
+import android.graphics.Path
+import android.graphics.Rect
+import android.graphics.RectF
 import android.graphics.Typeface
+import android.graphics.drawable.ColorDrawable
 import android.view.Gravity
 import android.view.MotionEvent
 import android.view.View
 import android.view.ViewConfiguration
 import android.view.ViewGroup
+import android.widget.AdapterView
+import android.widget.ImageView
 import android.widget.LinearLayout
+import android.widget.RemoteViews
+import android.widget.ScrollView
 import android.widget.TextClock
 import android.widget.TextView
 import io.github.cs1o.senpu.R
@@ -60,6 +69,59 @@ class WidgetView(context: Context) : AppWidgetHostView(context) {
     override fun onDetachedFromWindow() {
         removeCallbacks(longPress)
         super.onDetachedFromWindow()
+    }
+
+    // --- Runde Ecken ---------------------------------------------------------------------
+
+    private val shape = Path()
+
+    override fun onLayout(changed: Boolean, l: Int, t: Int, r: Int, b: Int) {
+        super.onLayout(changed, l, t, r, b)
+        corners()
+    }
+
+    override fun updateAppWidget(content: RemoteViews?) {
+        super.updateAppWidget(content)
+        post { corners() }
+    }
+
+    /**
+     * Rundet die sichtbare Fläche ab, nicht den Rand der Ansicht, denn viele Widgets lassen außen Platz.
+     * Ecken ohne Fläche bleiben frei, sonst würde bei durchsichtigen Widgets Text angeschnitten.
+     */
+    fun corners() {
+        shape.rewind()
+        val r = dp(context.core.prefs.widgetCorners).toFloat()
+        if (r > 0 && childCount > 0) {
+            val solid = ArrayList<Rect>()
+            val all = Rect()
+            (0 until childCount).forEach { collect(getChildAt(it), all, solid) }
+            fun at(x: Int, y: Int) = if (solid.any { s -> abs(x - (if (x == all.left) s.left else s.right)) <= 2 && abs(y - (if (y == all.top) s.top else s.bottom)) <= 2 }) r else 0f
+            val radii = listOf(at(all.left, all.top), at(all.right, all.top), at(all.right, all.bottom), at(all.left, all.bottom))
+            if (radii.any { it > 0 }) shape.addRoundRect(RectF(all), radii.flatMap { listOf(it, it) }.toFloatArray(), Path.Direction.CW)
+        }
+        invalidate()
+    }
+
+    private fun collect(v: View, all: Rect, solid: MutableList<Rect>) {
+        if (v.visibility != VISIBLE || v.width == 0 || v.height == 0) return
+        val here = Rect(0, 0, v.width, v.height)
+        offsetDescendantRectToMyCoords(v, here)
+        if (!here.intersect(0, 0, width, height)) return
+        val back = v.background
+        val filled = back != null && !(back is ColorDrawable && Color.alpha(back.color) == 0) || v is ImageView && v.drawable != null
+        if (filled) solid += Rect(here)
+        // Listen scrollen, dort zählt nur ihre eigene Fläche
+        if (filled || v !is ViewGroup || v is AdapterView<*> || v is ScrollView) all.union(here)
+        if (v is ViewGroup && v !is AdapterView<*> && v !is ScrollView) for (i in 0 until v.childCount) collect(v.getChildAt(i), all, solid)
+    }
+
+    override fun dispatchDraw(c: Canvas) {
+        if (shape.isEmpty) return super.dispatchDraw(c)
+        val s = c.save()
+        c.clipPath(shape)
+        super.dispatchDraw(c)
+        c.restoreToCount(s)
     }
 }
 

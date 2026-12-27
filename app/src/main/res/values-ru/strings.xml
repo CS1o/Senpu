@@ -212,6 +212,10 @@
     <string name="fan_area_text">Как далеко от угла можно начинать жест</string>
     <string name="fan_travel">Длина жеста</string>
     <string name="fan_travel_text">Сколько нужно провести, чтобы веер открылся</string>
+    <string name="fan_reset">Сбросить по умолчанию</string>
+    <string name="fan_reset_text">Радиус %1$d, длина жеста %2$d</string>
+    <string name="widget_corners">Скруглённые углы</string>
+    <string name="widget_corners_text">Скругляет угловатые виджеты. 0 оставляет их без изменений</string>
     <string name="own_wallpaper">Обои Senpu</string>
     <string name="own_wallpaper_text">Тёмный вихрь в стиле логотипа</string>
     <string name="import_from">Из какого лаунчера?</string>

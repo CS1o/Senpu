@@ -35,6 +35,7 @@ import io.github.cs1o.senpu.screen.WallpaperActivity
 import io.github.cs1o.senpu.service.Badges
 import io.github.cs1o.senpu.service.LockService
 import io.github.cs1o.senpu.ui.Effect
+import io.github.cs1o.senpu.ui.WidgetView
 import org.junit.Assume
 import org.junit.Test
 import java.io.File
@@ -70,7 +71,7 @@ class DurchlaufTest {
         shell("wm dismiss-keyguard")
         val steps: List<Pair<String, () -> Unit>> = listOf(
             "start" to ::start, "effekte" to ::effects, "uebersicht" to ::drawer, "t9" to ::t9, "suche" to ::search,
-            "neuerordner" to ::newFolder, "ordner" to ::folders, "ziehen" to ::dragging, "iconmenue" to ::iconMenu, "bearbeiten" to ::edit, "widgets" to ::widgets,
+            "neuerordner" to ::newFolder, "ordner" to ::folders, "ziehen" to ::dragging, "iconmenue" to ::iconMenu, "bearbeiten" to ::edit, "widgets" to ::widgets, "ecken" to ::corners, "kuerzlich" to ::recents,
             "faecher" to ::fan, "bedienfeld" to ::panel, "versteckt" to ::hidden, "einstellungen" to ::settings, "hintergrund" to ::wallpaper,
             "zaehler" to ::badges, "sicherung" to ::backup, "dunkel" to ::dark, "umzug" to ::moving, "sprachen" to ::languages, "sperren" to ::lock, "affe" to ::monkey,
         )
@@ -616,6 +617,78 @@ class DurchlaufTest {
         }
     }
 
+    /** Eckige Fläche wird rund, durchsichtiges Widget bleibt unangetastet, 0 schaltet ab. Auch als Bild beim Ziehen. */
+    private fun corners() {
+        val l = launcher()!!
+        fun corner(dp: Int, inset: Int, solid: Boolean): Pair<Int, Int> = on(l) {
+            core.prefs.widgetCorners = dp
+            val v = WidgetView(l)
+            val inner = android.widget.FrameLayout(l)
+            // Ohne Fläche: zwei Punkte in den Ecken, die nicht verschwinden dürfen
+            if (solid) inner.setBackgroundColor(android.graphics.Color.RED)
+            else inner.addView(object : android.view.View(l) {
+                override fun onDraw(c: android.graphics.Canvas) = c.drawColor(android.graphics.Color.RED)
+            })
+            v.addView(inner, android.widget.FrameLayout.LayoutParams(-1, -1).apply { setMargins(inset, inset, inset, inset) })
+            v.measure(android.view.View.MeasureSpec.makeMeasureSpec(400, android.view.View.MeasureSpec.EXACTLY), android.view.View.MeasureSpec.makeMeasureSpec(400, android.view.View.MeasureSpec.EXACTLY))
+            v.layout(0, 0, 400, 400)
+            val b = Bitmap.createBitmap(400, 400, Bitmap.Config.ARGB_8888)
+            v.draw(android.graphics.Canvas(b))
+            b.getPixel(inset + 2, inset + 2) to b.getPixel(200, inset + 2)
+        }
+        val red = android.graphics.Color.RED
+        val before = core.prefs.widgetCorners
+        expect(before == 20, "Voreinstellung 20")
+        expect(corner(20, 0, true) == (0 to red), "Eckiges Widget wird rund")
+        expect(corner(20, 40, true) == (0 to red), "Auch mit Rand außen herum")
+        expect(corner(20, 0, false) == (red to red), "Ohne eigene Fläche wird nichts abgeschnitten")
+        expect(corner(0, 0, true) == (red to red), "0 lässt es eckig")
+        main { core.prefs.widgetCorners = 40; l.applySettings() }
+        pause(600)
+        main { core.layout.items.lastOrNull { it.kind == Kind.WIDGET }?.let { l.home.workspace.goTo(it.page, false) } }
+        pause(600)
+        shot("widget_ecken_40")
+        main { core.prefs.widgetCorners = 0; l.applySettings() }
+        pause(600)
+        shot("widget_ecken_0")
+        main { core.prefs.widgetCorners = before; l.applySettings() }
+    }
+
+    /** Die Einstellungen stehen als eigene Karte unter „Kürzlich geöffnet“ und kommen dort zurück, wo man war. */
+    private fun recents() {
+        fun tasks() = app.getSystemService(android.app.ActivityManager::class.java).appTasks.map { it.taskInfo }
+            .filter { it.baseIntent.flags and Intent.FLAG_ACTIVITY_EXCLUDE_FROM_RECENTS == 0 && it.baseActivity?.className == SettingsActivity::class.java.name }
+        main { launcher()!!.perform(Actions.SETTINGS) }
+        pause(1500)
+        tap(app.getString(R.string.fan))
+        pause(1200)
+        home()
+        expect(launcher() != null, "Startbildschirm ist vorn")
+        expect(tasks().size == 1, "Einstellungen sind eine eigene Aufgabe")
+        ui.performGlobalAction(AccessibilityService.GLOBAL_ACTION_RECENTS)
+        pause(2500)
+        shot("kuerzlich")
+        val m = app.resources.displayMetrics
+        val t = down(m.widthPixels / 2f, m.heightPixels * 0.45f)
+        up(t, m.widthPixels / 2f, m.heightPixels * 0.45f)
+        pause(1500)
+        shot("kuerzlich_zurueck")
+        expect(resumed() is SettingsActivity, "Antippen führt zurück in die Einstellungen")
+        expect(find(app.getString(R.string.fan_area)) != null, "Und zwar auf dieselbe Seite")
+        // Zurücksetzen
+        main { core.prefs.fanArea = 40; core.prefs.fanTravel = 120 }
+        tap(app.getString(R.string.fan_reset))
+        pause(500)
+        shot("faecher_zurueckgesetzt")
+        expect(core.prefs.fanArea == 110 && core.prefs.fanTravel == 12, "Radius und Wischweg wieder wie am Anfang")
+        home()
+        main { launcher()!!.perform(Actions.SETTINGS) }
+        pause(1200)
+        expect(find(app.getString(R.string.look)) != null, "Vom Startbildschirm aus beginnt es bei der Übersicht")
+        expect(tasks().size == 1, "Es bleibt bei einer Karte")
+        home()
+    }
+
     private fun fan() {
         val l = launcher()!!
         val d = app.resources.displayMetrics.density
@@ -950,6 +1023,17 @@ class DurchlaufTest {
         back()
         pause(500)
         shot("senpu_start_dunkel")
+        for ((name, dynamic) in listOf("dunkel_ordner" to false, "dunkel_ordner_dynamisch" to true)) {
+            main { core.prefs.dynamicColors = dynamic; launcher()!!.recreate() }
+            pause(2500)
+            tap("Alltag")
+            pause(900)
+            shot(name)
+            back()
+            pause(500)
+        }
+        main { core.prefs.dynamicColors = false; launcher()!!.recreate() }
+        pause(2500)
         val l0 = launcher()!!
         main { core.prefs.fanSection = 1; l0.perform(Actions.FAN) }
         pause(900)
@@ -1142,6 +1226,11 @@ class DurchlaufTest {
 
     /** Zufällige Eingaben. Findet Abstürze, an die niemand gedacht hat. */
     private fun monkey() {
+        // Ohne Sperrdienst, sonst schaltet ein zufälliger Doppeltipp den Bildschirm aus und der Rest hängt
+        main { core.prefs.setGesture(Gesture.DOUBLE_TAP, Gesture.DOUBLE_TAP.default) }
+        shell("settings delete secure enabled_accessibility_services")
+        shell("settings put secure accessibility_enabled 0")
+        pause(1000)
         val r = shell("monkey -p ${app.packageName} -c android.intent.category.HOME -c android.intent.category.LAUNCHER -s 42 --throttle 15 --pct-syskeys 0 --pct-appswitch 5 --kill-process-after-error 4000")
         note("Affe: " + r.lines().takeLast(6).joinToString(" | "))
         shell("input keyevent KEYCODE_WAKEUP")

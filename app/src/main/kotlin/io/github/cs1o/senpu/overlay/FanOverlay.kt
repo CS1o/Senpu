@@ -28,6 +28,7 @@ import io.github.cs1o.senpu.data.Actions
 import io.github.cs1o.senpu.data.Fan
 import io.github.cs1o.senpu.data.Tools
 import io.github.cs1o.senpu.screen.FavoritesActivity
+import io.github.cs1o.senpu.screen.SettingsActivity.Companion.ownTask
 import io.github.cs1o.senpu.ui.EASE_OUT
 import io.github.cs1o.senpu.ui.MATCH
 import io.github.cs1o.senpu.ui.Palette
@@ -88,7 +89,7 @@ class FanOverlay(host: Launcher, private val fromLeft: Boolean) : Overlay(host) 
 
     private fun pickFavorites() {
         close()
-        host.open(FavoritesActivity.intent(host, fromLeft))
+        host.open(FavoritesActivity.intent(host, fromLeft).ownTask())
     }
 
     private fun glyph(res: Int, on: Boolean) = icons.getOrPut(if (on) -res else res) { ActionIcons.bitmap(host, p, res, on, host.core.icons.size) }

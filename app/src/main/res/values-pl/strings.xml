@@ -212,6 +212,10 @@
     <string name="fan_area_text">Jak daleko od rogu można zacząć gest</string>
     <string name="fan_travel">Droga przesunięcia</string>
     <string name="fan_travel_text">Jak daleko trzeba przesunąć, aby wachlarz się otworzył</string>
+    <string name="fan_reset">Przywróć domyślne</string>
+    <string name="fan_reset_text">Promień %1$d, droga %2$d</string>
+    <string name="widget_corners">Zaokrąglone rogi</string>
+    <string name="widget_corners_text">Zaokrągla kanciaste widżety. 0 pozostawia je bez zmian</string>
     <string name="own_wallpaper">Tapeta Senpu</string>
     <string name="own_wallpaper_text">Ciemny wir pasujący do logo</string>
     <string name="import_from">Z którego launchera?</string>

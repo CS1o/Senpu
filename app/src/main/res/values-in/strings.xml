@@ -212,6 +212,10 @@
     <string name="fan_area_text">Seberapa jauh dari sudut gerakan boleh dimulai</string>
     <string name="fan_travel">Jarak geser</string>
     <string name="fan_travel_text">Seberapa jauh Anda harus menggeser hingga kipas terbuka</string>
+    <string name="fan_reset">Kembalikan ke default</string>
+    <string name="fan_reset_text">Radius %1$d, jarak geser %2$d</string>
+    <string name="widget_corners">Sudut membulat</string>
+    <string name="widget_corners_text">Membulatkan widget yang bersudut. 0 membiarkannya apa adanya</string>
     <string name="own_wallpaper">Wallpaper Senpu</string>
     <string name="own_wallpaper_text">Pusaran gelap yang serasi dengan logo</string>
     <string name="import_from">Dari launcher mana?</string>

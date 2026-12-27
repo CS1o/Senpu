@@ -55,11 +55,13 @@ class Prefs(context: Context) {
     var wallpaperScroll by IntPref("wallpaperScroll", 2)
     var wallpaperWide by BoolPref("wallpaperWide", false)
     var badges by BoolPref("badges", true)
+    /** Eckige Widgets abrunden, in dp. 0 lässt sie, wie sie sind. */
+    var widgetCorners by IntPref("widgetCorners", 20)
     var fan by BoolPref("fan", true)
     /** So weit um die Ecke darf der Finger aufsetzen, in dp. */
-    var fanArea by IntPref("fanArea", 110)
+    var fanArea by IntPref("fanArea", FAN_AREA)
     /** So weit muss er wischen, bis der Fächer aufgeht, in dp. */
-    var fanTravel by IntPref("fanTravel", 12)
+    var fanTravel by IntPref("fanTravel", FAN_TRAVEL)
     private var favoritesLeft by StringPref("favoritesLeft", "")
     private var favoritesRight by StringPref("favoritesRight", "")
 
@@ -112,6 +114,7 @@ class Prefs(context: Context) {
         iconScale = iconScale.coerceIn(70, 140)
         labelScale = labelScale.coerceIn(0, 140)
         theme = theme.coerceIn(0, 2)
+        widgetCorners = widgetCorners.coerceIn(0, 40)
         fanArea = fanArea.coerceIn(40, 200)
         fanTravel = fanTravel.coerceIn(8, 120)
         clockWeight = clockWeight.coerceIn(100, 900)
@@ -132,6 +135,10 @@ class Prefs(context: Context) {
     private inner class StringPref(val key: String, val def: String) {
         operator fun getValue(t: Any?, p: Any?): String = raw.getString(key, def)!!
         operator fun setValue(t: Any?, p: Any?, v: String) = raw.edit().putString(key, v).apply()
+    }
+    companion object {
+        const val FAN_AREA = 110
+        const val FAN_TRAVEL = 12
     }
 }
 

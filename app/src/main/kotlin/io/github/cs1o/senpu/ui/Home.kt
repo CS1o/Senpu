@@ -109,6 +109,7 @@ class Home(private val host: Launcher) : FrameLayout(host), DropTarget {
         }
         exclusion()
         rebuild()
+        views.values.forEach { (it as? WidgetView)?.corners() }
     }
 
     fun restyle() {

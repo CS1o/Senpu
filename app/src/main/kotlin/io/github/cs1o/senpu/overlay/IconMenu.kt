@@ -17,6 +17,7 @@ import io.github.cs1o.senpu.data.Item
 import io.github.cs1o.senpu.data.Kind
 import io.github.cs1o.senpu.screen.IconActivity
 import io.github.cs1o.senpu.screen.SettingsActivity
+import io.github.cs1o.senpu.screen.SettingsActivity.Companion.ownTask
 import io.github.cs1o.senpu.ui.EASE_OUT
 import io.github.cs1o.senpu.ui.MATCH
 import io.github.cs1o.senpu.ui.TouchRoot
@@ -64,7 +65,7 @@ class IconMenu(private val host: Launcher, private val root: TouchRoot, anchor: 
             }
             Kind.FOLDER -> entry(R.drawable.ic_layers, R.string.dissolve) { FolderOverlay.dissolve(host, item) }
             Kind.WIDGET, Kind.CLOCK -> {
-                if (item.kind == Kind.CLOCK) entry(R.drawable.ic_edit, R.string.clock_look) { host.startActivity(SettingsActivity.page(host, SettingsActivity.CLOCK)) }
+                if (item.kind == Kind.CLOCK) entry(R.drawable.ic_edit, R.string.clock_look) { host.startActivity(SettingsActivity.page(host, SettingsActivity.CLOCK).ownTask()) }
                 entry(R.drawable.ic_resize, R.string.resize) { root.addView(ResizeFrame(host, item), LayoutParams(MATCH, MATCH)) }
                 val info = if (item.kind == Kind.WIDGET) host.widgets.getAppWidgetInfo(item.widgetId) else null
                 if (info?.configure != null && info.widgetFeatures and android.appwidget.AppWidgetProviderInfo.WIDGET_FEATURE_RECONFIGURABLE != 0) {

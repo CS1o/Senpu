@@ -212,6 +212,10 @@
     <string name="fan_area_text">Hoe ver van de hoek het vegen mag beginnen</string>
     <string name="fan_travel">Veegafstand</string>
     <string name="fan_travel_text">Hoe ver je moet vegen tot de waaier opengaat</string>
+    <string name="fan_reset">Standaardwaarden herstellen</string>
+    <string name="fan_reset_text">Straal %1$d, veegafstand %2$d</string>
+    <string name="widget_corners">Afgeronde hoeken</string>
+    <string name="widget_corners_text">Rondt hoekige widgets af. 0 laat ze ongewijzigd</string>
     <string name="own_wallpaper">Senpu-achtergrond</string>
     <string name="own_wallpaper_text">Donkere werveling die bij het logo past</string>
     <string name="import_from">Van welke launcher?</string>

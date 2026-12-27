@@ -2,7 +2,7 @@
   <img src="docs/images/logo.svg" width="140" alt="Senpu logo: a whirl of six blades from violet to ice blue">
 </p>
 
-# Senpu 1.5
+# Senpu 1.6
 
 A home screen for Android 12 and newer with a menu that unfolds from the corner like a fan. No ads, no tracking, no internet permission.
 

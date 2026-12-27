@@ -317,6 +317,10 @@
     <string name="fan_area_text">How far from the corner the swipe may start</string>
     <string name="fan_travel">Swipe distance</string>
     <string name="fan_travel_text">How far you have to swipe until the fan opens</string>
+    <string name="fan_reset">Reset to default</string>
+    <string name="fan_reset_text">Radius %1$d, swipe distance %2$d</string>
+    <string name="widget_corners">Rounded corners</string>
+    <string name="widget_corners_text">Rounds off square widgets. 0 leaves them unchanged</string>
     <string name="own_wallpaper">Senpu wallpaper</string>
     <string name="own_wallpaper_text">Dark whirl that matches the logo</string>
 </resources>

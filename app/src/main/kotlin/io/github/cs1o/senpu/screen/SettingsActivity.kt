@@ -12,6 +12,7 @@ import android.os.Build
 import android.os.Bundle
 import android.provider.Settings
 import android.view.View
+import android.view.WindowManager
 import android.widget.LinearLayout
 import android.widget.ScrollView
 import android.widget.SeekBar
@@ -25,6 +26,7 @@ import io.github.cs1o.senpu.data.Actions
 import io.github.cs1o.senpu.data.Gesture
 import io.github.cs1o.senpu.data.Kind
 import io.github.cs1o.senpu.data.IconPack
+import io.github.cs1o.senpu.data.Prefs
 import io.github.cs1o.senpu.service.Badges
 import io.github.cs1o.senpu.service.ImportService
 import io.github.cs1o.senpu.service.LockService
@@ -161,6 +163,8 @@ class SettingsActivity : Screen() {
         section(R.string.dock)
         slider(R.string.dock_slots, 3, 7, prefs.dockSlots, "") { prefs.dockSlots = it; touched() }
         toggle(R.string.dock_labels, 0, prefs.dockLabels) { prefs.dockLabels = it; touched() }
+        section(R.string.widgets)
+        slider(R.string.widget_corners, 0, 40, prefs.widgetCorners, "", R.string.widget_corners_text) { prefs.widgetCorners = it; touched() }
         section(R.string.move)
         OldHome.find(this)?.let { old ->
             action(R.string.start_import, getString(R.string.start_import_text, OldHome.label(this, old))) {
@@ -254,6 +258,12 @@ class SettingsActivity : Screen() {
         section(0)
         slider(R.string.fan_area, 40, 200, prefs.fanArea, "", R.string.fan_area_text, { z.show(it) }) { prefs.fanArea = it; z.area = it; touched() }
         slider(R.string.fan_travel, 8, 120, prefs.fanTravel, "", R.string.fan_travel_text, { z.show(it) }) { prefs.fanTravel = it; z.travel = it; touched() }
+        action(R.string.fan_reset, getString(R.string.fan_reset_text, Prefs.FAN_AREA, Prefs.FAN_TRAVEL)) {
+            prefs.fanArea = Prefs.FAN_AREA
+            prefs.fanTravel = Prefs.FAN_TRAVEL
+            touched()
+            build()
+        }
         z.area = prefs.fanArea
         z.travel = prefs.fanTravel
         z.flash()
@@ -482,14 +492,23 @@ class SettingsActivity : Screen() {
         }.show()
     }
 
+    private var secret: android.app.Dialog? = null
+
+    override fun onStop() {
+        if (prefs.hiddenLock) secret?.dismiss()
+        super.onStop()
+    }
+
     private fun hiddenDialog() {
         val show = {
             val apps = core.apps.all
             val chosen = prefs.hidden.toMutableSet()
-            Popup(this).setTitle(R.string.hide_apps)
+            secret = Popup(this).setTitle(R.string.hide_apps)
                 .setMultiChoiceItems(apps.map { it.label }.toTypedArray(), BooleanArray(apps.size) { apps[it].key in chosen }) { _, i, on -> if (on) chosen += apps[i].key else chosen -= apps[i].key }
                 .setPositiveButton(R.string.done) { _, _ -> prefs.hidden = chosen; touched(); build() }
                 .setNegativeButton(android.R.string.cancel, null).show()
+            // Weder als Vorschaubild noch beim Zurückkehren darf die Liste ohne Prüfung sichtbar sein
+            if (prefs.hiddenLock) secret?.window?.addFlags(WindowManager.LayoutParams.FLAG_SECURE)
             Unit
         }
         if (prefs.hiddenLock) Auth.ask(this, show) else show()
@@ -564,6 +583,12 @@ class SettingsActivity : Screen() {
         )
 
         fun page(c: Context, page: String): Intent = Intent(c, SettingsActivity::class.java).putExtra("page", page)
+
+        /**
+         * Vom Startbildschirm aus. Dessen eigene Aufgabe steht nie unter „Kürzlich geöffnet“,
+         * deshalb bekommen die Einstellungen eine eigene und sind von dort wieder erreichbar.
+         */
+        fun Intent.ownTask(): Intent = addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)
 
         private const val REQ_SAVE = 1
         private const val REQ_LOAD = 2

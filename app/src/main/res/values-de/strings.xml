@@ -317,6 +317,10 @@
     <string name="fan_area_text">So weit um die Ecke darf das Wischen beginnen</string>
     <string name="fan_travel">Wischweg</string>
     <string name="fan_travel_text">So weit musst du wischen, bis der Fächer aufgeht</string>
+    <string name="fan_reset">Auf Standard zurücksetzen</string>
+    <string name="fan_reset_text">Radius %1$d, Wischweg %2$d</string>
+    <string name="widget_corners">Abgerundete Ecken</string>
+    <string name="widget_corners_text">Rundet eckige Widgets ab. 0 lässt sie unverändert</string>
     <string name="own_wallpaper">Senpu-Hintergrund</string>
     <string name="own_wallpaper_text">Dunkler Wirbel passend zum Logo</string>
 </resources>

@@ -212,6 +212,10 @@
     <string name="fan_area_text">कोने से कितनी दूर तक जेस्चर शुरू हो सकता है</string>
     <string name="fan_travel">स्वाइप की दूरी</string>
     <string name="fan_travel_text">पंखा खुलने तक कितना स्वाइप करना है</string>
+    <string name="fan_reset">डिफ़ॉल्ट पर रीसेट करें</string>
+    <string name="fan_reset_text">त्रिज्या %1$d, स्वाइप की दूरी %2$d</string>
+    <string name="widget_corners">गोल कोने</string>
+    <string name="widget_corners_text">चौकोर विजेट के कोने गोल करता है। 0 पर वे वैसे ही रहते हैं</string>
     <string name="own_wallpaper">Senpu वॉलपेपर</string>
     <string name="own_wallpaper_text">लोगो से मेल खाता गहरा भंवर</string>
     <string name="import_from">किस लॉन्चर से?</string>

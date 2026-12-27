@@ -2,6 +2,14 @@
 
 The app is called Senpu since 1.5. The versions before that were private test versions.
 
+## 1.6 (2026-12-27)
+
+- Settings show up in the recent apps, so you get back to the page you left
+- Fan menu: button to reset start area and swipe distance
+- Widgets: adjustable rounded corners
+- Folders: name and buttons follow the color settings
+- The list of hidden apps closes when you leave the settings
+
 ## 1.5 (2026-12-27)
 
 - New name, logo and colors. The app has a new package name, so it installs next to the old one. Save your layout in the old app, restore it in Senpu

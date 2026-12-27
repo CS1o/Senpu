@@ -212,6 +212,10 @@
     <string name="fan_area_text">Distance autour du coin où le geste peut commencer</string>
     <string name="fan_travel">Distance de glissement</string>
     <string name="fan_travel_text">Distance à glisser pour ouvrir l’éventail</string>
+    <string name="fan_reset">Rétablir les valeurs par défaut</string>
+    <string name="fan_reset_text">Rayon %1$d, distance %2$d</string>
+    <string name="widget_corners">Coins arrondis</string>
+    <string name="widget_corners_text">Arrondit les widgets carrés. 0 les laisse inchangés</string>
     <string name="own_wallpaper">Fond Senpu</string>
     <string name="own_wallpaper_text">Tourbillon sombre assorti au logo</string>
     <string name="import_from">Depuis quel launcher ?</string>

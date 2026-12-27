@@ -212,6 +212,10 @@
     <string name="fan_area_text">المسافة من الزاوية التي يمكن أن تبدأ فيها الإيماءة</string>
     <string name="fan_travel">مسافة السحب</string>
     <string name="fan_travel_text">المسافة التي يجب سحبها حتى تُفتح المروحة</string>
+    <string name="fan_reset">إعادة التعيين إلى الافتراضي</string>
+    <string name="fan_reset_text">نصف القطر %1$d، مسافة السحب %2$d</string>
+    <string name="widget_corners">زوايا مستديرة</string>
+    <string name="widget_corners_text">يجعل زوايا الأدوات المربعة مستديرة. القيمة 0 تتركها كما هي</string>
     <string name="own_wallpaper">خلفية Senpu</string>
     <string name="own_wallpaper_text">دوامة داكنة تناسب الشعار</string>
     <string name="import_from">من أي مشغّل؟</string>

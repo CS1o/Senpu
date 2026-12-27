@@ -212,6 +212,10 @@
     <string name="fan_area_text">Hareketin köşeden ne kadar uzakta başlayabileceği</string>
     <string name="fan_travel">Kaydırma mesafesi</string>
     <string name="fan_travel_text">Yelpazenin açılması için ne kadar kaydırman gerektiği</string>
+    <string name="fan_reset">Varsayılana sıfırla</string>
+    <string name="fan_reset_text">Yarıçap %1$d, kaydırma mesafesi %2$d</string>
+    <string name="widget_corners">Yuvarlak köşeler</string>
+    <string name="widget_corners_text">Köşeli widget’ları yuvarlatır. 0 olduğu gibi bırakır</string>
     <string name="own_wallpaper">Senpu duvar kâğıdı</string>
     <string name="own_wallpaper_text">Logoya uygun koyu girdap</string>
     <string name="import_from">Hangi launcher’dan?</string>

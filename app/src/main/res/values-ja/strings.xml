@@ -212,6 +212,10 @@
     <string name="fan_area_text">隅からどこまで離れてスワイプを始められるか</string>
     <string name="fan_travel">スワイプの距離</string>
     <string name="fan_travel_text">扇が開くまでにスワイプする距離</string>
+    <string name="fan_reset">初期値に戻す</string>
+    <string name="fan_reset_text">半径 %1$d、スワイプの距離 %2$d</string>
+    <string name="widget_corners">角を丸くする</string>
+    <string name="widget_corners_text">四角いウィジェットの角を丸くします。0 では変わりません</string>
     <string name="own_wallpaper">Senpuの壁紙</string>
     <string name="own_wallpaper_text">ロゴに合う暗い旋風</string>
     <string name="import_from">どのランチャーから？</string>

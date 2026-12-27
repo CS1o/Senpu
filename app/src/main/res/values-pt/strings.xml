@@ -212,6 +212,10 @@
     <string name="fan_area_text">Até que distância do canto o gesto pode começar</string>
     <string name="fan_travel">Distância</string>
     <string name="fan_travel_text">Quanto é preciso deslizar para o leque abrir</string>
+    <string name="fan_reset">Repor predefinições</string>
+    <string name="fan_reset_text">Raio %1$d, distância %2$d</string>
+    <string name="widget_corners">Cantos arredondados</string>
+    <string name="widget_corners_text">Arredonda widgets quadrados. 0 deixa-os como estão</string>
     <string name="own_wallpaper">Papel de parede Senpu</string>
     <string name="own_wallpaper_text">Redemoinho escuro que combina com o logo</string>
     <string name="import_from">De qual launcher?</string>
