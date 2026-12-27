@@ -10,11 +10,11 @@
 
 ---
 
+> **Made with AI.** The code, the texts and the logo were made by an AI (Claude by Anthropic). The idea, the features, the decisions and the testing on real devices come from people.
+
 <p align="center">
   <img src="docs/images/screenshots.png" width="900" alt="Five screenshots: the home screen, the fan menu with favorites, a new folder with suggested apps, the fan menu with tools in dark mode, and the settings">
 </p>
-
-> **Made with AI.** The code, the texts and the logo were made by an AI (Claude by Anthropic). The idea, the features, the decisions and the testing on real devices come from people.
 
 ## Features
 
