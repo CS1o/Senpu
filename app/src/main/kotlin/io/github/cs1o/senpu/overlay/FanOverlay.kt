@@ -49,6 +49,7 @@ import kotlin.math.sqrt
 @SuppressLint("ViewConstructor")
 class FanOverlay(host: Launcher, private val fromLeft: Boolean) : Overlay(host) {
     override val dim = 0.3f
+    private val labels = host.prefs.fanLabels
     private class Entry(val label: String, val icon: () -> Bitmap?, val on: () -> Boolean = { false }, val stay: Boolean = false, val run: () -> Unit)
 
     private val tools = Tools(host) { build(); wheel.invalidate() }
@@ -273,9 +274,11 @@ class FanOverlay(host: Launcher, private val fromLeft: Boolean) : Overlay(host) 
                     image.alpha = (255 * o * seen).toInt()
                     c.drawBitmap(it, null, box, image)
                 }
-                text.color = p.text.alpha(o * o * seen)
-                val t = TextUtils.ellipsize(e.label, text, 66 * unit, TextUtils.TruncateAt.END)
-                c.drawText(t, 0, t.length, px, py + 38 * unit, text)
+                if (labels) {
+                    text.color = p.text.alpha(o * o * seen)
+                    val t = TextUtils.ellipsize(e.label, text, 66 * unit, TextUtils.TruncateAt.END)
+                    c.drawText(t, 0, t.length, px, py + 38 * unit, text)
+                }
             }
         }
 

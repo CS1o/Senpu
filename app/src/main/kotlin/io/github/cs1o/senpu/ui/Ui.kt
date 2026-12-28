@@ -61,6 +61,14 @@ class Palette(c: Context, prefs: Prefs = c.core.prefs) {
     val accentSoft = pick(c, android.R.color.system_accent1_100, android.R.color.system_accent2_700, 0xFFE4DEFF, 0xFF332A73)
     val onAccentSoft = pick(c, android.R.color.system_accent1_900, android.R.color.system_accent1_100, 0xFF1E1060, 0xFFE3DDFF)
 
+    /** Tönung der großen Ebenen (App-Übersicht und Ordner), damit beide gleich wirken: dunkles Theme kräftiger, helles luftiger. Ohne Weichzeichner deckend, damit der Text lesbar bleibt. */
+    fun overlayTint(blur: Boolean): Float = when {
+        !blur -> if (oled) 1f else 0.97f
+        oled -> 0.62f
+        dark -> 0.80f
+        else -> 0.42f
+    }
+
     /** Farben der Klingen, von der kürzesten bis zur längsten. */
     val ramp: IntArray = when {
         own && dark -> NIGHT_RAMP

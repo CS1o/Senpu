@@ -33,11 +33,13 @@
     <string name="to_home">Ajouter à l’écran d’accueil</string>
     <string name="added">Ajoutée à l’écran d’accueil</string>
     <string name="dissolve">Dissoudre</string>
+    <string name="dissolve_confirm">Dissoudre ce dossier ? Ses applis retournent à l’écran d’accueil.</string>
     <string name="resize">Redimensionner</string>
     <string name="configure">Configurer</string>
     <string name="pin_shortcut">Ajouter comme icône</string>
     <string name="no_room">Pas de place ici</string>
     <string name="close">Fermer</string>
+    <string name="cancel">Annuler</string>
     <string name="delete">Supprimer</string>
     <string name="done">OK</string>
     <string name="back">Retour</string>
@@ -214,6 +216,8 @@
     <string name="fan_travel_text">Distance à glisser pour ouvrir l’éventail</string>
     <string name="fan_reset">Rétablir les valeurs par défaut</string>
     <string name="fan_reset_text">Rayon %1$d, distance %2$d</string>
+    <string name="fan_labels">Afficher les noms des applis</string>
+    <string name="fan_labels_text">Les noms sous les icônes de l’éventail</string>
     <string name="widget_corners">Coins arrondis</string>
     <string name="widget_corners_text">Arrondit les widgets carrés. 0 les laisse inchangés</string>
     <string name="licenses">Licences</string>

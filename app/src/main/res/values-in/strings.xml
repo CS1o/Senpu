@@ -33,11 +33,13 @@
     <string name="to_home">Tambahkan ke layar utama</string>
     <string name="added">Ditambahkan ke layar utama</string>
     <string name="dissolve">Bubarkan</string>
+    <string name="dissolve_confirm">Bubarkan folder ini? Aplikasinya kembali ke layar utama.</string>
     <string name="resize">Ubah ukuran</string>
     <string name="configure">Siapkan</string>
     <string name="pin_shortcut">Tambahkan sebagai ikon</string>
     <string name="no_room">Tidak ada tempat di sini</string>
     <string name="close">Tutup</string>
+    <string name="cancel">Batal</string>
     <string name="delete">Hapus</string>
     <string name="done">Selesai</string>
     <string name="back">Kembali</string>
@@ -214,6 +216,8 @@
     <string name="fan_travel_text">Seberapa jauh Anda harus menggeser hingga kipas terbuka</string>
     <string name="fan_reset">Kembalikan ke default</string>
     <string name="fan_reset_text">Radius %1$d, jarak geser %2$d</string>
+    <string name="fan_labels">Tampilkan nama aplikasi</string>
+    <string name="fan_labels_text">Nama di bawah ikon pada kipas</string>
     <string name="widget_corners">Sudut membulat</string>
     <string name="widget_corners_text">Membulatkan widget yang bersudut. 0 membiarkannya apa adanya</string>
     <string name="licenses">Lisensi</string>

@@ -33,11 +33,13 @@
     <string name="to_home">Aggiungi alla schermata Home</string>
     <string name="added">Aggiunta alla schermata Home</string>
     <string name="dissolve">Dividi cartella</string>
+    <string name="dissolve_confirm">Dividere questa cartella? Le sue app tornano alla schermata Home.</string>
     <string name="resize">Ridimensiona</string>
     <string name="configure">Configura</string>
     <string name="pin_shortcut">Aggiungi come icona</string>
     <string name="no_room">Qui non c’è spazio</string>
     <string name="close">Chiudi</string>
+    <string name="cancel">Annulla</string>
     <string name="delete">Elimina</string>
     <string name="done">Fine</string>
     <string name="back">Indietro</string>
@@ -214,6 +216,8 @@
     <string name="fan_travel_text">Quanto devi scorrere perché il ventaglio si apra</string>
     <string name="fan_reset">Ripristina valori predefiniti</string>
     <string name="fan_reset_text">Raggio %1$d, distanza %2$d</string>
+    <string name="fan_labels">Mostra i nomi delle app</string>
+    <string name="fan_labels_text">Nomi sotto le icone nel ventaglio</string>
     <string name="widget_corners">Angoli arrotondati</string>
     <string name="widget_corners_text">Arrotonda i widget squadrati. 0 li lascia invariati</string>
     <string name="licenses">Licenze</string>

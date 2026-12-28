@@ -255,6 +255,7 @@ class SettingsActivity : Screen() {
     private fun fan() {
         section(0)
         toggle(R.string.fan, R.string.fan_text, prefs.fan) { prefs.fan = it; touched() }
+        toggle(R.string.fan_labels, R.string.fan_labels_text, prefs.fanLabels) { prefs.fanLabels = it; touched() }
         section(R.string.favorites)
         for ((title, left) in listOf(R.string.fan_favorites_left to true, R.string.fan_favorites_right to false)) {
             val names = prefs.favorites(left).mapNotNull { core.apps.find(it)?.label }

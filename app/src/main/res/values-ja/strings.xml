@@ -33,11 +33,13 @@
     <string name="to_home">ホーム画面に追加</string>
     <string name="added">ホーム画面に追加しました</string>
     <string name="dissolve">フォルダを解除</string>
+    <string name="dissolve_confirm">このフォルダを解除しますか？中のアプリはホーム画面に戻ります。</string>
     <string name="resize">サイズを変更</string>
     <string name="configure">設定する</string>
     <string name="pin_shortcut">アイコンとして追加</string>
     <string name="no_room">ここには空きがありません</string>
     <string name="close">閉じる</string>
+    <string name="cancel">キャンセル</string>
     <string name="delete">削除</string>
     <string name="done">完了</string>
     <string name="back">戻る</string>
@@ -214,6 +216,8 @@
     <string name="fan_travel_text">扇が開くまでにスワイプする距離</string>
     <string name="fan_reset">初期値に戻す</string>
     <string name="fan_reset_text">半径 %1$d、スワイプの距離 %2$d</string>
+    <string name="fan_labels">アプリ名を表示</string>
+    <string name="fan_labels_text">扇の中のアイコンの下に名前</string>
     <string name="widget_corners">角を丸くする</string>
     <string name="widget_corners_text">四角いウィジェットの角を丸くします。0 では変わりません</string>
     <string name="licenses">ライセンス</string>

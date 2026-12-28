@@ -33,11 +33,13 @@
     <string name="to_home">Aan startscherm toevoegen</string>
     <string name="added">Aan startscherm toegevoegd</string>
     <string name="dissolve">Map opheffen</string>
+    <string name="dissolve_confirm">Deze map opheffen? De apps gaan terug naar het startscherm.</string>
     <string name="resize">Formaat wijzigen</string>
     <string name="configure">Instellen</string>
     <string name="pin_shortcut">Als pictogram toevoegen</string>
     <string name="no_room">Hier is geen plaats</string>
     <string name="close">Sluiten</string>
+    <string name="cancel">Annuleren</string>
     <string name="delete">Verwijderen</string>
     <string name="done">Klaar</string>
     <string name="back">Terug</string>
@@ -214,6 +216,8 @@
     <string name="fan_travel_text">Hoe ver je moet vegen tot de waaier opengaat</string>
     <string name="fan_reset">Standaardwaarden herstellen</string>
     <string name="fan_reset_text">Straal %1$d, veegafstand %2$d</string>
+    <string name="fan_labels">App-namen tonen</string>
+    <string name="fan_labels_text">Namen onder de iconen in de waaier</string>
     <string name="widget_corners">Afgeronde hoeken</string>
     <string name="widget_corners_text">Rondt hoekige widgets af. 0 laat ze ongewijzigd</string>
     <string name="licenses">Licenties</string>

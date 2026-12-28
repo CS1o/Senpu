@@ -33,11 +33,13 @@
     <string name="to_home">На главный экран</string>
     <string name="added">Добавлено на главный экран</string>
     <string name="dissolve">Расформировать</string>
+    <string name="dissolve_confirm">Расформировать эту папку? Её приложения вернутся на главный экран.</string>
     <string name="resize">Изменить размер</string>
     <string name="configure">Настроить</string>
     <string name="pin_shortcut">Добавить как значок</string>
     <string name="no_room">Здесь нет места</string>
     <string name="close">Закрыть</string>
+    <string name="cancel">Отмена</string>
     <string name="delete">Удалить</string>
     <string name="done">Готово</string>
     <string name="back">Назад</string>
@@ -214,6 +216,8 @@
     <string name="fan_travel_text">Сколько нужно провести, чтобы веер открылся</string>
     <string name="fan_reset">Сбросить по умолчанию</string>
     <string name="fan_reset_text">Радиус %1$d, длина жеста %2$d</string>
+    <string name="fan_labels">Показывать названия приложений</string>
+    <string name="fan_labels_text">Названия под значками в веере</string>
     <string name="widget_corners">Скруглённые углы</string>
     <string name="widget_corners_text">Скругляет угловатые виджеты. 0 оставляет их без изменений</string>
     <string name="licenses">Лицензии</string>

@@ -33,11 +33,13 @@
     <string name="to_home">إضافة إلى الشاشة الرئيسية</string>
     <string name="added">أُضيف إلى الشاشة الرئيسية</string>
     <string name="dissolve">تفكيك المجلد</string>
+    <string name="dissolve_confirm">تفكيك هذا المجلد؟ تعود تطبيقاته إلى الشاشة الرئيسية.</string>
     <string name="resize">تغيير الحجم</string>
     <string name="configure">إعداد</string>
     <string name="pin_shortcut">إضافة كأيقونة</string>
     <string name="no_room">لا يوجد مكان هنا</string>
     <string name="close">إغلاق</string>
+    <string name="cancel">إلغاء</string>
     <string name="delete">حذف</string>
     <string name="done">تم</string>
     <string name="back">رجوع</string>
@@ -214,6 +216,8 @@
     <string name="fan_travel_text">المسافة التي يجب سحبها حتى تُفتح المروحة</string>
     <string name="fan_reset">إعادة التعيين إلى الافتراضي</string>
     <string name="fan_reset_text">نصف القطر %1$d، مسافة السحب %2$d</string>
+    <string name="fan_labels">إظهار أسماء التطبيقات</string>
+    <string name="fan_labels_text">الأسماء تحت الأيقونات في المروحة</string>
     <string name="widget_corners">زوايا مستديرة</string>
     <string name="widget_corners_text">يجعل زوايا الأدوات المربعة مستديرة. القيمة 0 تتركها كما هي</string>
     <string name="licenses">التراخيص</string>

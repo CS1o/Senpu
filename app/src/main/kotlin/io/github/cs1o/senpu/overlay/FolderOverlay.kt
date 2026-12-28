@@ -6,8 +6,12 @@ import android.annotation.SuppressLint
 import android.content.Context
 import android.graphics.Canvas
 import android.graphics.Color
+import android.graphics.LinearGradient
 import android.graphics.Paint
+import android.graphics.PorterDuff
+import android.graphics.PorterDuffXfermode
 import android.graphics.RectF
+import android.graphics.Shader
 import android.graphics.Typeface
 import android.text.TextPaint
 import android.text.TextUtils
@@ -44,6 +48,8 @@ import kotlin.math.roundToInt
 /** Offene Ordner. Seitlich wischen führt zum nächsten Ordner, herunterziehen holt die Icons zum Daumen, und zwar in allen Ordnern. */
 @SuppressLint("ViewConstructor")
 class FolderOverlay(host: Launcher, start: Item) : Overlay(host), DropTarget {
+    // Gleiche Tönung wie die App-Übersicht, damit beide gleich durchscheinen
+    override val dim = 0.2f
     private var folders = host.layout.folders()
     private val titles = FolderTitle(host, p) { rename() }
     private val pager = Pager(host).apply { selfTouch = true; loop = host.prefs.folderLoop }
@@ -52,6 +58,7 @@ class FolderOverlay(host: Launcher, start: Item) : Overlay(host), DropTarget {
 
     init {
         setOnClickListener { close() }
+        setBackgroundColor(p.surface.alpha(p.overlayTint(host.overlays.blurs)))
         val body = host.column()
         body.addView(titles, LinearLayout.LayoutParams(MATCH, dp(60)).apply { topMargin = dp(28) })
         val buttons = host.row {
@@ -60,7 +67,7 @@ class FolderOverlay(host: Launcher, start: Item) : Overlay(host), DropTarget {
             fun b(text: Int, click: () -> Unit) = addView(host.pill(host.getString(text), p.accentSoft, p.onAccentSoft) { click() }, LinearLayout.LayoutParams(-2, -2).apply { setMargins(dp(5), 0, dp(5), 0) })
             b(R.string.add_apps) { addApps() }
             b(R.string.sort) { sort() }
-            b(R.string.dissolve) { current?.let { close(); dissolve(host, it) } }
+            b(R.string.dissolve) { confirmDissolve() }
         }
         // Lange Übersetzungen passen nicht immer nebeneinander, dann lässt sich die Reihe schieben
         body.addView(HorizontalScrollView(host).apply {
@@ -142,6 +149,17 @@ class FolderOverlay(host: Launcher, start: Item) : Overlay(host), DropTarget {
         })
     }
 
+    /** Erst nachfragen, damit ein Fehlklick den Ordner nicht gleich auflöst. */
+    private fun confirmDissolve() {
+        val f = current ?: return
+        Popup(host)
+            .setTitle(R.string.dissolve)
+            .setMessage(R.string.dissolve_confirm)
+            .setPositiveButton(R.string.dissolve) { _, _ -> close(); dissolve(host, f) }
+            .setNegativeButton(R.string.cancel, null)
+            .show()
+    }
+
     // --- Umsortieren per Ziehen -------------------------------------------------------------
 
     override fun hover(item: Item, x: Float, y: Float): Boolean {
@@ -199,8 +217,15 @@ private class FolderPage(private val host: Launcher, private val folder: Item, p
     private var tracker: VelocityTracker? = null
     private var animator: ValueAnimator? = null
 
+    // Weicher Rand oben und unten, damit Icons beim Scrollen und Überziehen ausblenden statt hart abzuschneiden
+    private val fadeH = dp(30).toFloat()
+    private val eraser = PorterDuffXfermode(PorterDuff.Mode.DST_OUT)
+    private val topFadePaint = Paint()
+    private val bottomFadePaint = Paint()
+
     init {
         bind()
+        setWillNotDraw(false)
     }
 
     private val rowsNeeded get() = (order.size + columns - 1) / columns
@@ -270,6 +295,36 @@ private class FolderPage(private val host: Launcher, private val folder: Item, p
     private fun slide(v: Float) {
         offset = v
         for (i in 0 until childCount) getChildAt(i).translationY = v
+        invalidate()
+    }
+
+    override fun onSizeChanged(w: Int, h: Int, ow: Int, oh: Int) {
+        topFadePaint.shader = LinearGradient(0f, 0f, 0f, fadeH, Color.BLACK, Color.TRANSPARENT, Shader.TileMode.CLAMP).also { topFadePaint.xfermode = eraser }
+        bottomFadePaint.shader = LinearGradient(0f, h - fadeH, 0f, h.toFloat(), Color.TRANSPARENT, Color.BLACK, Shader.TileMode.CLAMP).also { bottomFadePaint.xfermode = eraser }
+    }
+
+    /** Wie weit oben bzw. unten noch Inhalt verdeckt ist, von dort blendet er aus. */
+    private fun topFade() = if (offset.isNaN()) 0f else (-offset / fadeH).coerceIn(0f, 1f)
+    private fun bottomFade() = if (offset.isNaN()) 0f else ((offset + contentH - height) / fadeH).coerceIn(0f, 1f)
+
+    override fun dispatchDraw(canvas: Canvas) {
+        val top = topFade()
+        val bottom = bottomFade()
+        if (top <= 0f && bottom <= 0f) {
+            super.dispatchDraw(canvas)
+            return
+        }
+        val layer = canvas.saveLayer(0f, 0f, width.toFloat(), height.toFloat(), null)
+        super.dispatchDraw(canvas)
+        if (top > 0f) {
+            topFadePaint.alpha = (top * 255).toInt()
+            canvas.drawRect(0f, 0f, width.toFloat(), fadeH, topFadePaint)
+        }
+        if (bottom > 0f) {
+            bottomFadePaint.alpha = (bottom * 255).toInt()
+            canvas.drawRect(0f, height - fadeH, width.toFloat(), height.toFloat(), bottomFadePaint)
+        }
+        canvas.restoreToCount(layer)
     }
 
     override fun canScrollVertically(direction: Int) = true

@@ -34,11 +34,13 @@
     <string name="to_home">Add to home screen</string>
     <string name="added">Added to home screen</string>
     <string name="dissolve">Dissolve</string>
+    <string name="dissolve_confirm">Dissolve this folder? Its apps move back to the home screen.</string>
     <string name="resize">Resize</string>
     <string name="configure">Set up</string>
     <string name="pin_shortcut">Add as icon</string>
     <string name="no_room">No room here</string>
     <string name="close">Close</string>
+    <string name="cancel">Cancel</string>
     <string name="delete">Delete</string>
     <string name="done">Done</string>
     <string name="back">Back</string>
@@ -319,6 +321,8 @@
     <string name="fan_travel_text">How far you have to swipe until the fan opens</string>
     <string name="fan_reset">Reset to default</string>
     <string name="fan_reset_text">Radius %1$d, swipe distance %2$d</string>
+    <string name="fan_labels">Show app names</string>
+    <string name="fan_labels_text">Names under the icons in the fan</string>
     <string name="widget_corners">Rounded corners</string>
     <string name="widget_corners_text">Rounds off square widgets. 0 leaves them unchanged</string>
     <string name="licenses">Licenses</string>

@@ -33,11 +33,13 @@
     <string name="to_home">홈 화면에 추가</string>
     <string name="added">홈 화면에 추가됨</string>
     <string name="dissolve">폴더 해제</string>
+    <string name="dissolve_confirm">이 폴더를 해제할까요? 안의 앱은 홈 화면으로 돌아갑니다.</string>
     <string name="resize">크기 조절</string>
     <string name="configure">설정하기</string>
     <string name="pin_shortcut">아이콘으로 추가</string>
     <string name="no_room">여기에는 공간이 없습니다</string>
     <string name="close">닫기</string>
+    <string name="cancel">취소</string>
     <string name="delete">삭제</string>
     <string name="done">완료</string>
     <string name="back">뒤로</string>
@@ -214,6 +216,8 @@
     <string name="fan_travel_text">부채가 열릴 때까지 밀어야 하는 거리</string>
     <string name="fan_reset">기본값으로 재설정</string>
     <string name="fan_reset_text">반경 %1$d, 스와이프 거리 %2$d</string>
+    <string name="fan_labels">앱 이름 표시</string>
+    <string name="fan_labels_text">부채꼴 안 아이콘 아래 이름</string>
     <string name="widget_corners">둥근 모서리</string>
     <string name="widget_corners_text">각진 위젯의 모서리를 둥글게 합니다. 0이면 그대로 둡니다</string>
     <string name="licenses">라이선스</string>

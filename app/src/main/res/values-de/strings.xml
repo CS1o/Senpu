@@ -34,11 +34,13 @@
     <string name="to_home">Auf den Startbildschirm</string>
     <string name="added">Auf dem Startbildschirm abgelegt</string>
     <string name="dissolve">Auflösen</string>
+    <string name="dissolve_confirm">Diesen Ordner auflösen? Die Apps wandern zurück auf den Startbildschirm.</string>
     <string name="resize">Größe ändern</string>
     <string name="configure">Einrichten</string>
     <string name="pin_shortcut">Als Icon ablegen</string>
     <string name="no_room">Hier ist kein Platz</string>
     <string name="close">Schließen</string>
+    <string name="cancel">Abbrechen</string>
     <string name="delete">Löschen</string>
     <string name="done">Fertig</string>
     <string name="back">Zurück</string>
@@ -319,6 +321,8 @@
     <string name="fan_travel_text">So weit musst du wischen, bis der Fächer aufgeht</string>
     <string name="fan_reset">Auf Standard zurücksetzen</string>
     <string name="fan_reset_text">Radius %1$d, Wischweg %2$d</string>
+    <string name="fan_labels">App-Namen zeigen</string>
+    <string name="fan_labels_text">Namen unter den Icons im Fächer</string>
     <string name="widget_corners">Abgerundete Ecken</string>
     <string name="widget_corners_text">Rundet eckige Widgets ab. 0 lässt sie unverändert</string>
     <string name="licenses">Lizenzen</string>

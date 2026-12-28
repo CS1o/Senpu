@@ -78,6 +78,8 @@ class Prefs(context: Context) {
     var fanArea by IntPref("fanArea", FAN_AREA)
     /** So weit muss er wischen, bis der Fächer aufgeht, in dp. */
     var fanTravel by IntPref("fanTravel", FAN_TRAVEL)
+    /** App-Namen im Fächer zeigen. Aus spart Platz, wenn der Platz knapp ist und die Namen sich überlappen. */
+    var fanLabels by BoolPref("fanLabels", true)
     private var favoritesLeft by StringPref("favoritesLeft", "")
     private var favoritesRight by StringPref("favoritesRight", "")
 

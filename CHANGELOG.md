@@ -2,6 +2,13 @@
 
 The app is called Senpu since 1.5. The versions before that were private test versions.
 
+## 1.9 (2026-12-28)
+
+- Fan menu: option to hide the app names, for when they overlap. Settings, Fan menu, "Show app names"
+- Folders: a folder is only dissolved after you confirm, so a wrong tap no longer empties it
+- Folders: apps fade softly at the top and bottom edge while scrolling instead of cutting off hard
+- Folders and the app list now share the same backdrop: more tinted on a dark theme, lighter on a light theme
+
 ## 1.8 (2026-12-27)
 
 - Folders: choose how many apps fit in a row, from 3 to 6

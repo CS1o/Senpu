@@ -54,7 +54,7 @@ abstract class Sheet(host: Launcher) : Overlay(host) {
     protected open val pullToClose get() = true
 
     init {
-        setBackgroundColor(p.surface.alpha(if (!host.overlays.blurs) (if (p.oled) 1f else 0.97f) else if (p.oled) 0.62f else 0.80f))
+        setBackgroundColor(p.surface.alpha(p.overlayTint(host.overlays.blurs)))
         addView(body, LayoutParams(MATCH, MATCH))
     }
 

@@ -33,11 +33,13 @@
     <string name="to_home">होम स्क्रीन पर जोड़ें</string>
     <string name="added">होम स्क्रीन पर जोड़ा गया</string>
     <string name="dissolve">फ़ोल्डर तोड़ें</string>
+    <string name="dissolve_confirm">इस फ़ोल्डर को तोड़ें? इसके ऐप्लिकेशन वापस होम स्क्रीन पर चले जाएंगे।</string>
     <string name="resize">आकार बदलें</string>
     <string name="configure">सेट अप करें</string>
     <string name="pin_shortcut">आइकॉन के रूप में जोड़ें</string>
     <string name="no_room">यहां जगह नहीं है</string>
     <string name="close">बंद करें</string>
+    <string name="cancel">रद्द करें</string>
     <string name="delete">मिटाएं</string>
     <string name="done">हो गया</string>
     <string name="back">वापस</string>
@@ -214,6 +216,8 @@
     <string name="fan_travel_text">पंखा खुलने तक कितना स्वाइप करना है</string>
     <string name="fan_reset">डिफ़ॉल्ट पर रीसेट करें</string>
     <string name="fan_reset_text">त्रिज्या %1$d, स्वाइप की दूरी %2$d</string>
+    <string name="fan_labels">ऐप्लिकेशन के नाम दिखाएँ</string>
+    <string name="fan_labels_text">पंखे में आइकन के नीचे नाम</string>
     <string name="widget_corners">गोल कोने</string>
     <string name="widget_corners_text">चौकोर विजेट के कोने गोल करता है। 0 पर वे वैसे ही रहते हैं</string>
     <string name="licenses">लाइसेंस</string>

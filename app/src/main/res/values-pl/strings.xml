@@ -33,11 +33,13 @@
     <string name="to_home">Dodaj do ekranu głównego</string>
     <string name="added">Dodano do ekranu głównego</string>
     <string name="dissolve">Rozwiąż folder</string>
+    <string name="dissolve_confirm">Rozwiązać ten folder? Jego aplikacje wrócą na ekran główny.</string>
     <string name="resize">Zmień rozmiar</string>
     <string name="configure">Skonfiguruj</string>
     <string name="pin_shortcut">Dodaj jako ikonę</string>
     <string name="no_room">Brak miejsca</string>
     <string name="close">Zamknij</string>
+    <string name="cancel">Anuluj</string>
     <string name="delete">Usuń</string>
     <string name="done">Gotowe</string>
     <string name="back">Wstecz</string>
@@ -214,6 +216,8 @@
     <string name="fan_travel_text">Jak daleko trzeba przesunąć, aby wachlarz się otworzył</string>
     <string name="fan_reset">Przywróć domyślne</string>
     <string name="fan_reset_text">Promień %1$d, droga %2$d</string>
+    <string name="fan_labels">Pokaż nazwy aplikacji</string>
+    <string name="fan_labels_text">Nazwy pod ikonami w wachlarzu</string>
     <string name="widget_corners">Zaokrąglone rogi</string>
     <string name="widget_corners_text">Zaokrągla kanciaste widżety. 0 pozostawia je bez zmian</string>
     <string name="licenses">Licencje</string>
